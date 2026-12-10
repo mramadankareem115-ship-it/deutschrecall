@@ -1,0 +1,632 @@
+# Source for data/breakdowns.json — hand-written; regenerate with: npm run breakdowns
+#
+# Entry:   Lemma = part + part + ...   [| note]
+#   -s-              linking letter(s) (Fugenelement), shown greyed out
+#   an~              separable prefix        be*   inseparable prefix
+#   Schul[Schule]    part as spelled in the word [dictionary form]
+#   Stelle!          don't link this part to its card (different sense)
+# Meanings come from the LEXICON below first, then from the word's own card in the CSV.
+
+## ENTRIES
+
+# Food & meals
+Mittagspause = Mittag + -s- + Pause
+Abendessen = Abend + Essen
+Mittagessen = Mittag + Essen
+Mittagstisch = Mittag + -s- + Tisch
+Fleischspezialität = Fleisch + Spezialität
+Fischspezialität = Fisch + Spezialität
+Lebensmittel = Leben + -s- + Mittel
+Lebensmittelimport = Lebensmittel + Import
+Meeresfrüchte = Meer + -es- + Früchte[Frucht]
+Gemüseladen = Gemüse + Laden
+Feinkost = fein + Kost
+Kochrezept = Koch[kochen] + Rezept
+Kochbuch = Koch[kochen] + Buch
+Kochkurs = Koch[kochen] + Kurs
+Kaffeetrinken = Kaffee + Trinken[trinken]
+Trinkgeld = Trink[trinken] + Geld
+Spezialitätenrestaurant = Spezialität + -en- + Restaurant
+Küchenspezialist = Küche + -n- + Spezialist
+
+# Time
+Wochenende = Woche + -n- + Ende
+Wochenendangebot = Wochenend[Wochenende] + Angebot
+Samstagabend = Samstag + Abend
+Samstagmittag = Samstag + Mittag
+Samstagnachmittag = Samstag + Nachmittag
+Samstagmorgen = Samstag + Morgen
+Sonntagmittag = Sonntag + Mittag
+Sonntagmorgen = Sonntag + Morgen
+Montagabend = Montag + Abend
+Dienstagabend = Dienstag + Abend
+Mittwochvormittag = Mittwoch + Vormittag
+Freitagnachmittag = Freitag + Nachmittag
+Vormittag = vor + Mittag
+Nachmittag = nach + Mittag
+Geburtstag = Geburt + -s- + Tag
+Geburtstagsparty = Geburtstag + -s- + Party
+Feiertag = Feier + Tag
+Ruhetag = Ruhe + Tag
+Neujahrsnacht = Neujahr + -s- + Nacht
+Urlaubszeit = Urlaub + -s- + Zeit
+Arbeitszeit = Arbeit + -s- + Zeit
+Öffnungszeit = Öffnung + -s- + Zeit
+Sprechzeit = Sprech[sprechen] + Zeit
+Sprechstunde = Sprech[sprechen] + Stunde
+Fahrzeit = Fahr[fahren] + Zeit
+Kassenzeit = Kasse + -n- + Zeit
+Unterrichtszeit = Unterricht + -s- + Zeit
+Unterrichtsstunde = Unterricht + -s- + Stunde
+Stundenlohn = Stunde + -n- + Lohn
+Winterferien = Winter + Ferien
+Weihnachtsferien = Weihnacht[Weihnachten] + -s- + Ferien
+Ferienjob = Ferien + Job
+Ferienwohnung = Ferien + Wohnung
+Ferienregion = Ferien + Region
+Freizeitangebot = Freizeit + Angebot
+
+# Home
+Einzimmerwohnung = ein + Zimmer + Wohnung
+3-Zimmer-Wohnung = 3 + Zimmer + Wohnung
+Esszimmer = Ess[essen] + Zimmer
+Schlafzimmer = Schlaf[schlafen] + Zimmer
+Wohnzimmer = Wohn[wohnen] + Zimmer
+Kinderzimmer = Kind + -er- + Zimmer
+Badezimmer = Bade[baden] + Zimmer
+Einzelzimmer = Einzel[einzeln] + Zimmer
+Doppelzimmer = Doppel + Zimmer
+Fremdenzimmer = Fremde + -n- + Zimmer
+Raucherzimmer = Raucher + Zimmer
+Luxuszimmer = Luxus + Zimmer
+Quadratmeter = Quadrat + Meter
+Erdgeschoss = Erd[Erde] + Geschoss
+Kühlschrank = Kühl[kühlen] + Schrank
+Eisschrank = Eis + Schrank
+Kühl-/Eisschrank-Kombination = Kühl[Kühlschrank] + Eisschrank + Kombination | "Kühl-" is short for Kühlschrank: a fridge and freezer in one unit.
+Kleiderschrank = Kleider[Kleid] + Schrank
+Holztisch = Holz + Tisch
+Nachttisch = Nacht + Tisch
+Klappstuhl = Klapp[klappen] + Stuhl
+Kiefernholz = Kiefer + -n- + Holz
+Badmöbel = Bad + Möbel
+Möbelgeschäft = Möbel + Geschäft
+Möbelprogramm = Möbel + Programm
+Wohnwelt = Wohn[wohnen] + Welt
+Probewohnen = Probe + Wohnen[wohnen]
+Mitbewohner = mit + Bewohner
+Mitbewohnerin = mit + Bewohnerin
+Studentenwohnheim = Student + -en- + Wohnheim
+Einweihungsparty = Einweihung + -s- + Party
+Umzugskarton = Umzug + -s- + Karton
+Neubau = neu + Bau
+Altbau = alt + Bau
+Nebenkosten = neben + Kosten | Costs on top of the rent: heating, water, rubbish…
+Tiefgarage = tief + Garage
+Haushaltsauflösung = Haushalt + -s- + Auflösung
+Heizungssystem = Heizung + -s- + System
+Heiztechnik = Heiz[heizen] + Technik
+Solaranlage = Solar + Anlage
+Solarinstallation = Solar + Installation
+Ehepaar = Ehe + Paar
+
+# Town & travel
+Innenstadt = innen + Stadt
+Stadtrand = Stadt + Rand
+Stadtbesichtigung = Stadt + Besichtigung
+Stadtbummel = Stadt + Bummel
+Stadtgeschichte = Stadt + Geschichte
+Altstadtbistro = Altstadt + Bistro
+Hauptstraße = Haupt + Straße
+Hauptbahnhof = Haupt + Bahnhof
+Bahnhof = Bahn + Hof
+S-Bahnhof = S-Bahn + Hof
+S-Bahn-Linie = S-Bahn + Linie
+Bushaltestelle = Bus + Haltestelle
+Haltestelle = Halte[halten] + Stelle#place!
+Minibus = Mini + Bus
+Zugverbindung = Zug + Verbindung
+Fahrplan = Fahr[fahren] + Plan
+Fahrrad = Fahr[fahren] + Rad
+Radtour = Rad + Tour
+Weiterfahrt = weiter + Fahrt
+Abfahrt = ab + Fahrt
+Abflug = ab + Flug
+Anreise = an + Reise
+Ausland = aus + Land
+Flughafen = Flug + Hafen
+Flugzeug = Flug + Zeug
+Flugticket = Flug + Ticket
+Flugreise = Flug + Reise
+Bahnreise = Bahn + Reise
+Busreise = Bus + Reise
+Schiffsreise = Schiff + -s- + Reise
+Sprachreise = Sprach[Sprache] + Reise
+Studienreise = Studien[Studium] + Reise
+Abenteuerreise = Abenteuer + Reise
+Pauschalreise = pauschal + Reise
+Reisebüro = Reise + Büro
+Reiseführer = Reise + Führer
+Reiseinfo = Reise + Info
+Parkplatz = Park[parken] + Platz
+Parkplatzpreis = Parkplatz + Preis
+Spielplatz = Spiel + Platz
+Übernachtungsmöglichkeit = Übernachtung + -s- + Möglichkeit
+Führerschein = Führer + Schein
+Mittelmeer = Mittel + Meer
+Mittelmeerraum = Mittelmeer + Raum
+Partnerregion = Partner + Region
+Elefantenhaus = Elefant + -en- + Haus
+Liegewiese = Liege[liegen] + Wiese
+Schlosspark = Schloss + Park
+Wetterzentrale = Wetter + Zentrale
+Wetterinfo = Wetter + Info
+
+# Shops & services
+Kaufhaus = Kauf[kaufen] + Haus
+Kaufpark = Kauf[kaufen] + Park
+Supermarkt = super + Markt
+Superangebot = super + Angebot
+Sonderangebot = Sonder + Angebot
+Neueröffnung = neu + Eröffnung
+Verkaufsaktion = Verkauf + -s- + Aktion
+Sommerschlussverkauf = Sommer + Schluss + Verkauf
+Kleidergeschäft = Kleider[Kleid] + Geschäft
+Schaufenster = Schau[schauen] + Fenster
+Outdoor-Laden = Outdoor + Laden
+Zeitungsladen = Zeitung + -s- + Laden
+Computerladen = Computer + Laden
+Computerhändler = Computer + Händler
+Computerlösung = Computer + Lösung
+Computerprofi = Computer + Profi
+Friseursalon = Friseur + Salon
+Notdienst = Not + Dienst
+Reparatur-Notdienst = Reparatur + Notdienst
+24-h-Notdienst = 24-h + Notdienst
+Notfall = Not + Fall
+Notrufnummer = Notruf + Nummer
+Firmenservice = Firmen[Firma] + Service
+Lederwaren = Leder + Waren
+Sommermode = Sommer + Mode
+Turnschuh = Turn[turnen] + Schuh
+Gruppenkarte = Gruppe + -n- + Karte
+Eintrittskarte = Eintritt + -s- + Karte
+Kartenbestellung = Karte + -n- + Bestellung
+Ticketbestellung = Ticket + Bestellung
+Bildbearbeitung = Bild + Bearbeitung
+Fotokamera = Foto + Kamera
+Mobiltelefon = mobil + Telefon
+Fernsehgerät = Fernseh[fernsehen] + Gerät
+Fernsehantenne = Fernseh[fernsehen] + Antenne
+Farbfernseher = Farb[Farbe] + Fernseher
+Kombiverstärker = Kombi + Verstärker
+Videotext = Video + Text
+Musik-CD = Musik + CD
+
+# Work, school & courses
+Traumberuf = Traum + Beruf
+Traumjob = Traum + Job
+Berufsfeld = Beruf + -s- + Feld
+Stellenangebot = Stelle + -n- + Angebot
+Schnellsuche = schnell + Suche
+Job-Schnellsuche = Job + Schnellsuche
+Arztpraxis = Arzt + Praxis
+Zahnarzt = Zahn + Arzt
+Arzttür = Arzt + Tür
+Krankenhaus = krank + -en- + Haus
+Rückenschmerzen = Rücken + Schmerzen[Schmerz]
+Sprachschule = Sprach[Sprache] + Schule
+Musikschule = Musik + Schule
+Volkshochschule = Volk + -s- + Hochschule
+Sprachinstitut = Sprach[Sprache] + Institut
+Sprachkurs = Sprach[Sprache] + Kurs
+Deutschkurs = Deutsch + Kurs
+Griechischkurs = Griechisch + Kurs
+Spanischkurs = Spanisch + Kurs
+Griechischlehrer = Griechisch + Lehrer
+Griechischlehrerin = Griechisch + Lehrerin
+Polnischunterricht = Polnisch + Unterricht
+Gitarrenunterricht = Gitarre + -n- + Unterricht
+Gitarrenstunde = Gitarre + -n- + Stunde
+Individualkurs = Individual + Kurs
+Gruppenkurs = Gruppe + -n- + Kurs
+Kursleiter = Kurs + Leiter
+Kursleiterin = Kurs + Leiterin
+Kursteilnehmer = Kurs + Teilnehmer
+Kursteilnehmerin = Kurs + Teilnehmerin
+Einstufungstest = Einstufung + -s- + Test
+Probestunde = Probe + Stunde
+Lehrbuch = Lehr[lehren] + Buch
+Schulbuch = Schul[Schule] + Buch
+Sachbuch = Sach[Sache] + Buch
+Schulprojekt = Schul[Schule] + Projekt
+Hausaufgabe = Haus + Aufgabe
+Exkursionsprogramm = Exkursion + -s- + Programm
+Kulturprogramm = Kultur + Programm
+
+# Sport & free time
+Fitnessstudio = Fitness + Studio
+Fitnessstunde = Fitness + Stunde
+Fitnesstrainer = Fitness + Trainer
+Fitnesskleidung = Fitness + Kleidung
+Schwimmbad = Schwimm[schwimmen] + Bad
+Sportart = Sport + Art
+Sportartikel = Sport + Artikel
+Sportgerät = Sport + Gerät
+Sporttyp = Sport + Typ
+Ski-Ausrüstung = Ski + Ausrüstung
+Pilateskurs = Pilates + Kurs
+Yogakurs = Yoga + Kurs
+Tennisclub = Tennis + Club
+Tenniskurs = Tennis + Kurs
+Kletterkurs = Kletter[klettern] + Kurs
+Kletterclub = Kletter[klettern] + Club
+Alpinclub = alpin + Club
+Clubraum = Club + Raum
+Gastraum = Gast + Raum
+Fußball = Fuß + Ball
+Fußballspiel = Fußball + Spiel
+Fußballspieler = Fußball + Spieler
+Spielbericht = Spiel + Bericht
+Länderspiel = Länder[Land] + Spiel
+Bundesliga = Bund + -es- + Liga
+Spielecke = Spiel + Ecke
+Sommerfest = Sommer + Fest
+Kino-Fan = Kino + Fan
+Kinoprogramm = Kino + Programm
+Kinokritik = Kino + Kritik
+Waldkino = Wald + Kino
+Filmwelt = Film + Welt
+Filmtheater = Film + Theater
+Filmpalast = Film + Palast
+Theatervorstellung = Theater + Vorstellung
+Fotokurs = Foto + Kurs
+Campingsachen = Camping + Sachen[Sache]
+Schlafsack = Schlaf[schlafen] + Sack
+Wirtshaus = Wirt + -s- + Haus
+5-Sterne-Hotel = 5 + Sterne[Stern] + Hotel
+Raucherzone = Raucher + Zone
+Bauarbeiten = Bau + Arbeiten[Arbeit]
+Renovierungsarbeit = Renovierung + -s- + Arbeit
+
+# Adjectives & adverbs
+supergünstig = super + günstig
+rauchfrei = Rauch + frei
+kostenlos = Kosten + los
+kinderlos = Kind + -er- + los
+preiswert = Preis + wert
+energiesparend = Energie + sparend[sparen]
+wunderschön = Wunder + schön
+sechsjährig = sechs + jährig[Jahr]
+regelmäßig = Regel + mäßig
+deutsch-polnisch = deutsch + polnisch
+ausverkauft = aus~ + verkauft[verkaufen]
+weltweit = Welt + weit
+überall = über + all
+zweimal = zwei + mal
+
+# Separable verbs
+anrufen = an~ + rufen
+ankreuzen = an~ + kreuzen
+anfangen = an~ + fangen | The parts don't add up: an + fangen ("to catch") means "to begin". Ich fange um 8 Uhr an.
+ankommen = an~ + kommen
+ansehen = an~ + sehen
+anzeigen = an~ + zeigen
+anbieten = an~ + bieten
+ausprobieren = aus~ + probieren
+ausleihen = aus~ + leihen
+auswählen = aus~ + wählen
+abstellen = ab~ + stellen
+abholen = ab~ + holen
+abgeben = ab~ + geben
+einkaufen = ein~ + kaufen
+einladen = ein~ + laden
+umziehen = um~ + ziehen
+umsteigen = um~ + steigen
+mitbringen = mit~ + bringen
+mitkommen = mit~ + kommen
+zurückfahren = zurück~ + fahren
+zurückkommen = zurück~ + kommen
+vorstellen = vor~ + stellen
+wegkommen = weg~ + kommen
+weiterfliegen = weiter~ + fliegen
+aufhören = auf~ + hören | The parts don't add up: auf + hören ("to hear") means "to stop". Der Regen hört auf.
+leidtun = leid~ + tun | Es tut mir leid. = I'm sorry.
+kennenlernen = kennen~ + lernen
+
+# Inseparable prefix verbs
+bestellen = be* + stellen
+besuchen = be* + suchen
+bezahlen = be* + zahlen
+beantworten = be* + antworten
+benutzen = be* + nutzen
+verkaufen = ver* + kaufen
+vermieten = ver* + mieten
+erleben = er* + leben
+erreichen = er* + reichen
+übernachten = über* + nachten[Nacht]
+überweisen = über* + weisen
+
+## LEXICON
+# base | article | arabic | english       (article "-" = none)
+
+# prefixes
+an~ | - | على / إلى | on / at / to
+aus~ | - | خارج | out
+ab~ | - | بعيدًا / من | off / away
+ein~ | - | إلى الداخل | in / into
+um~ | - | حول / تغيير | around / change
+mit~ | - | مع | along / with
+zurück~ | - | رجوعًا | back
+vor~ | - | أمام / قبل | in front / before
+weg~ | - | بعيدًا | away
+weiter~ | - | إلى الأمام / مواصلة | further / onward
+auf~ | - | فوق / إلى أعلى | up / on
+leid~ | - | أسف | sorrow / sorry
+kennen~ | - | يعرف | to know
+be* | - | بادئة غير منفصلة | inseparable prefix (verb takes a direct object)
+ver* | - | بادئة غير منفصلة | inseparable prefix (here: to others / away)
+er* | - | بادئة غير منفصلة | inseparable prefix (here: reaching a result)
+über* | - | بادئة غير منفصلة (فوق / عبر) | inseparable prefix (over / across)
+
+# small words used as parts
+ein | - | واحد | one
+3 | - | ثلاثة | three
+5 | - | خمسة | five
+24-h | - | ٢٤ ساعة | 24 hours
+vor | - | قبل | before
+nach | - | بعد | after
+ab | - | من / مغادرة | off / away (from)
+an | - | إلى / وصول | to / arriving
+aus | - | خارج | out / abroad
+mit | - | مع | with / co-
+neben | - | بجانب / إضافي | beside / extra
+über | - | فوق / كل | over / all over
+all | - | كل | all
+innen | - | في الداخل | inside
+super | - | ممتاز / جدًا | super / very
+sechs | - | ستة | six
+zwei | - | اثنان | two
+mal | - | مرة | time(s)
+los | - | بدون | without / -less
+wert | - | يستحق / قيمة | worth
+weit | - | واسع / بعيد | wide
+frei | - | خالٍ من | free (of)
+weiter | - | إلى الأمام | further / on
+neu | - | جديد | new
+alt | - | قديم | old
+tief | - | عميق / تحت الأرض | deep / low
+fein | - | فاخر / راقٍ | fine
+mobil | - | متنقل | mobile
+schnell | - | سريع | fast / quick
+krank | - | مريض | sick
+pauschal | - | شامل / إجمالي | all-inclusive / flat-rate
+alpin | - | جبلي (الألب) | alpine
+deutsch | - | ألماني | German
+polnisch | - | بولندي | Polish
+Deutsch | das | اللغة الألمانية | German (language)
+Griechisch | das | اللغة اليونانية | Greek (language)
+Individual | - | فردي | individual
+Sonder | - | خاص | special
+Haupt | - | رئيسي | main
+Mini | - | صغير | mini
+Solar | - | شمسي | solar
+Kombi | - | مُركّب / مدمج | combination
+Einzel[einzeln] | - | فردي / مفرد | single
+Doppel | - | مزدوج | double
+
+# verbs used as parts
+rufen | - | ينادي / يتصل | to call
+kreuzen | - | يضع علامة × | to cross / mark with a cross
+fangen | - | يمسك / يصطاد | to catch
+zeigen | - | يُظهر / يعرض | to show
+probieren | - | يجرّب | to try
+leihen | - | يستعير / يُعير | to lend / borrow
+wählen | - | يختار | to choose
+stellen | - | يضع (واقفًا) | to put / place
+holen | - | يُحضر / يجلب | to fetch
+laden | - | يدعو / يحمّل | to invite / load
+ziehen | - | يسحب / ينتقل | to pull / move
+steigen | - | يصعد / يركب | to climb / get on
+tun | - | يفعل | to do
+suchen | - | يبحث | to look for
+zahlen | - | يدفع | to pay
+nutzen | - | يستخدم | to use
+mieten | - | يستأجر | to rent
+leben | - | يعيش | to live
+reichen | - | يصل / يكفي | to reach / be enough
+weisen | - | يوجّه / يشير | to point / direct
+nachten[Nacht] | - | ليل (يقضي الليل) | night (spend the night)
+Koch[kochen] | - | طبخ | cooking (to cook)
+Kauf[kaufen] | - | شراء | buying (to buy)
+Trink[trinken] | - | شرب | drinking (to drink)
+Ess[essen] | - | أكل | eating (to eat)
+Schlaf[schlafen] | - | نوم | sleeping (to sleep)
+Wohn[wohnen] | - | سكن | living (to live)
+Bade[baden] | - | استحمام | bathing (to bathe)
+Sprech[sprechen] | - | كلام | speaking (to speak)
+Fahr[fahren] | - | قيادة / سفر | driving (to drive / travel)
+Park[parken] | - | ركن السيارة | parking (to park)
+Halte[halten] | - | توقف | stopping (to stop)
+Liege[liegen] | - | استلقاء | lying (to lie)
+Schau[schauen] | - | نظر / عرض | looking (to look)
+Turn[turnen] | - | رياضة / جمباز | gymnastics (to do gym)
+Kletter[klettern] | - | تسلق | climbing (to climb)
+Schwimm[schwimmen] | - | سباحة | swimming (to swim)
+Klapp[klappen] | - | طي | folding (to fold)
+Kühl[kühlen] | - | تبريد | cooling (to cool)
+Heiz[heizen] | - | تدفئة | heating (to heat)
+Lehr[lehren] | - | تعليم | teaching (to teach)
+Fernseh[fernsehen] | - | تلفاز | TV (to watch TV)
+
+# nouns used as parts
+Mittag | der | الظهر | midday / noon
+Pause | die | استراحة | break
+Essen | das | طعام / وجبة | meal / food
+Tisch | der | طاولة | table
+Mittel | das | وسيلة / مادة | means / substance
+Früchte[Frucht] | die | ثمار / فواكه | fruits (plural)
+Meer | das | بحر | sea
+Kost | die | طعام / غذاء | food / fare
+Rezept | das | وصفة | recipe
+Trinken[trinken] | das | الشرب | drinking
+Geld | das | مال | money
+Spezialist | der | متخصص | specialist
+Ende | das | نهاية | end
+Abend | der | مساء | evening
+Morgen | der | صباح | morning
+Geburt | die | ولادة | birth
+Feier | die | احتفال | celebration
+Ruhe | die | راحة / هدوء | rest / quiet
+Neujahr | das | رأس السنة | New Year
+Kasse | die | الخزينة / شباك الدفع | cash desk / till
+Lohn | der | أجر | wage
+Winter | der | شتاء | winter
+Weihnachten | - | عيد الميلاد | Christmas
+Region | die | منطقة | region
+Freizeit | die | وقت الفراغ | free time
+Kind | das | طفل | child
+Fremde | der | غريب / ضيف | stranger / guest
+Raucher | der | مدخّن | smoker
+Luxus | der | فخامة | luxury
+Quadrat | das | مربع | square
+Meter | der | متر | metre
+Erde | die | أرض | earth / ground
+Geschoss | das | طابق | floor / storey
+Schrank | der | خزانة | cupboard
+Eis | das | ثلج | ice
+Kühlschrank | der | ثلاجة | fridge
+Kleider[Kleid] | die | ملابس | clothes (plural of das Kleid)
+Holz | das | خشب | wood
+Stuhl | der | كرسي | chair
+Kiefer | die | شجر الصنوبر | pine
+Probe | die | تجربة | trial / test
+Wohnen[wohnen] | das | السكن | living / housing
+Bewohner | der | ساكن / مقيم | resident
+Bewohnerin | die | ساكنة / مقيمة | resident (female)
+Wohnheim | das | سكن داخلي | dormitory / hostel
+Einweihung | die | افتتاح / تدشين | inauguration / housewarming
+Karton | der | صندوق كرتون | cardboard box
+Bau | der | بناء / مبنى | building / construction
+Kosten | die | تكاليف | costs (plural)
+Garage | die | جراج | garage
+Haushalt | der | أسرة / بيت | household
+Auflösung | die | تصفية / حل | clearing out / dissolution
+System | das | نظام | system
+Technik | die | تقنية | technology
+Anlage | die | منظومة / جهاز | system / installation
+Ehe | die | زواج | marriage
+Paar | das | زوج | couple / pair
+Stadt | die | مدينة | town / city
+Rand | der | طرف / حافة | edge
+Besichtigung | die | زيارة / جولة | sightseeing / viewing
+Bummel | der | تمشية | stroll
+Geschichte | die | تاريخ | history
+Altstadt | die | المدينة القديمة | old town
+Bistro | das | مطعم صغير | bistro
+Hof | der | فناء / ساحة | yard / court
+Stelle#place | die | مكان / موضع | place / spot
+Verbindung | die | وصلة / اتصال | connection
+Fahrt | die | رحلة / مشوار | ride / trip
+Flug | der | رحلة طيران | flight
+Hafen | der | ميناء | port / harbour
+Zeug | das | أداة / شيء | stuff / gear
+Studium | das | دراسة جامعية | studies
+Abenteuer | das | مغامرة | adventure
+Führer | der | مرشد / دليل | guide / leader
+Übernachtung | die | مبيت | overnight stay
+Möglichkeit | die | إمكانية / خيار | possibility / option
+Schein | der | شهادة / ورقة رسمية | certificate / slip
+Raum | der | منطقة / غرفة | area / room
+Elefant | der | فيل | elephant
+Wiese | die | مرج / عشب | meadow / lawn
+Zentrale | die | مركز رئيسي | headquarters / centre
+Markt | der | سوق | market
+Angebot | das | عرض | offer
+Eröffnung | die | افتتاح | opening
+Aktion | die | حملة / عرض | campaign / promotion
+Schluss | der | نهاية | end / close
+Verkauf | der | بيع | sale
+Fenster | das | نافذة | window
+Outdoor | - | في الهواء الطلق | outdoor
+Laden | der | محل | shop
+Händler | der | تاجر | dealer
+Lösung | die | حل | solution
+Profi | der | محترف | pro / expert
+Friseur | der | حلاق / مصفف شعر | hairdresser
+Salon | der | صالون | salon
+Not | die | طوارئ / شدة | emergency / need
+Dienst | der | خدمة | service / duty
+Fall | der | حالة | case
+Notruf | der | نداء طوارئ | emergency call
+Nummer | die | رقم | number
+Leder | das | جلد | leather
+Waren | die | بضائع | goods (plural)
+Mode | die | موضة | fashion
+Bestellung | die | طلب / حجز | order
+Bild | das | صورة | picture / image
+Bearbeitung | die | معالجة / تعديل | editing / processing
+Farbe | die | لون | colour
+Verstärker | der | مُضخّم صوت | amplifier
+Video | das | فيديو | video
+Antenne | die | هوائي | antenna
+Gerät | das | جهاز | device / appliance
+Traum | der | حلم | dream
+Feld | das | مجال / حقل | field
+Suche | die | بحث | search
+Zahn | der | سن | tooth
+Rücken | der | ظهر | back
+Schmerzen[Schmerz] | die | آلام | pains (plural of der Schmerz)
+Sprache | die | لغة | language
+Volk | das | شعب | people / nation
+Hochschule | die | جامعة / معهد عالٍ | college / university
+Institut | das | معهد | institute
+Lehrerin | die | معلمة | teacher (female)
+Gitarre | die | جيتار | guitar
+Leiter | der | مدير / قائد | leader / head
+Leiterin | die | مديرة / قائدة | leader / head (female)
+Teilnehmerin | die | مشاركة | participant (female)
+Einstufung | die | تصنيف / تحديد المستوى | placement / grading
+Sache | die | شيء / موضوع | thing / matter
+Sachen[Sache] | die | أغراض / أشياء | things (plural)
+Schule | die | مدرسة | school
+Arbeiten[Arbeit] | die | أعمال | works (plural)
+Renovierung | die | تجديد / ترميم | renovation
+Pilates | - | بيلاتس | Pilates
+Yoga | das | يوغا | yoga
+Tennis | das | تنس | tennis
+Ski | der | تزلج | ski
+Fuß | der | قدم | foot
+Ball | der | كرة | ball
+Spiel | das | لعب / مباراة | game / play
+Bericht | der | تقرير | report
+Land | das | بلد / دولة | country
+Länder[Land] | die | دول | countries (plural of das Land)
+Bund | der | اتحاد | federation
+Liga | die | دوري | league
+Ecke | die | ركن / زاوية | corner
+Fan | der | معجب / مشجع | fan
+Kritik | die | نقد | review / criticism
+Palast | der | قصر | palace
+Camping | das | تخييم | camping
+Sack | der | كيس | bag / sack
+Wirt | der | صاحب حانة | innkeeper / landlord
+Sterne[Stern] | die | نجوم | stars (plural)
+Zone | die | منطقة | zone
+Rauch | der | دخان | smoke
+Energie | die | طاقة | energy
+sparend[sparen] | - | موفّر | saving
+Wunder | das | معجزة / عجيب | wonder
+jährig[Jahr] | - | ...سنوات من العمر | -year-old
+Regel | die | قاعدة | rule
+mäßig | - | وفق / بشكل | according to (-ly)
+verkauft[verkaufen] | - | مُباع | sold
+Welt | die | عالم | world
+Import | der | استيراد | import
+Spezialität | die | تخصص / طبق مميز | speciality
+Firmen[Firma] | die | شركات | companies (plural of die Firma)
+CD | die | قرص مدمج | CD
+Art | die | نوع | type / kind
+Typ | der | نوع / شخصية | type
+Öffnung | die | فتح | opening
+Leben | das | حياة | life

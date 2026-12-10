@@ -1,0 +1,1277 @@
+DR-00008  die Mittagspause  =  Mittag + -s- + Pause
+      der Mittag "midday / noon" الظهر
+      (-s-)
+      die Pause "break" استراحة
+      rule: The last part decides the article: die Pause → die Mittagspause.
+DR-00012  das Abendessen  =  Abend + Essen
+      der Abend "evening" مساء →DR-00566
+      das Essen "meal / food" طعام / وجبة →DR-00278
+      rule: The last part decides the article: das Essen → das Abendessen.
+DR-00015  das Wochenende  =  Woche + -n- + Ende
+      die Woche "week" أسبوع →DR-00040
+      (-n-)
+      das Ende "end" نهاية
+      rule: The last part decides the article: das Ende → das Wochenende.
+DR-00035  der Geburtstag  =  Geburt + -s- + Tag
+      die Geburt "birth" ولادة
+      (-s-)
+      der Tag "day" يوم →DR-00388
+      rule: The last part decides the article: der Tag → der Geburtstag.
+DR-00036  der Samstagabend  =  Samstag + Abend
+      der Samstag "Saturday" السبت →DR-00016
+      der Abend "evening" مساء →DR-00566
+      rule: The last part decides the article: der Abend → der Samstagabend.
+DR-00038  der Sonntagmittag  =  Sonntag + Mittag
+      der Sonntag "Sunday" الأحد →DR-00156
+      der Mittag "midday / noon" الظهر
+      rule: The last part decides the article: der Mittag → der Sonntagmittag.
+DR-00053  der Outdoor-Laden  =  Outdoor + Laden
+      Outdoor "outdoor" في الهواء الطلق
+      der Laden "shop" محل →DR-00948
+      rule: The last part decides the article: der Laden → der Outdoor-Laden.
+DR-00055  die Campingsachen  =  Camping + Sachen
+      das Camping "camping" تخييم
+      die Sachen [Sache] "things (plural)" أغراض / أشياء
+      rule: The last part decides the article: die Sachen → die Campingsachen.
+DR-00056  der Schlafsack  =  Schlaf + Sack
+      Schlaf [schlafen] "sleeping (to sleep)" نوم →DR-00196
+      der Sack "bag / sack" كيس
+      rule: The last part decides the article: der Sack → der Schlafsack.
+DR-00058  das Fahrrad  =  Fahr + Rad
+      Fahr [fahren] "driving (to drive / travel)" قيادة / سفر →DR-00174
+      das Rad "wheel / bicycle" عجلة / دراجة →DR-00142
+      rule: The last part decides the article: das Rad → das Fahrrad.
+DR-00070  die Fleischspezialität  =  Fleisch + Spezialität
+      das Fleisch "meat" لحم →DR-00068
+      die Spezialität "speciality" تخصص / طبق مميز →DR-00069
+      rule: The last part decides the article: die Spezialität → die Fleischspezialität.
+DR-00071  die Fischspezialität  =  Fisch + Spezialität
+      der Fisch "fish" سمك →DR-00017
+      die Spezialität "speciality" تخصص / طبق مميز →DR-00069
+      rule: The last part decides the article: die Spezialität → die Fischspezialität.
+DR-00072  der Mittelmeerraum  =  Mittelmeer + Raum
+      das Mittelmeer "Mediterranean Sea" البحر المتوسط →DR-01042
+      der Raum "area / room" منطقة / غرفة
+      rule: The last part decides the article: der Raum → der Mittelmeerraum.
+DR-00073  die Öffnungszeit  =  Öffnung + -s- + Zeit
+      die Öffnung "opening" فتح
+      (-s-)
+      die Zeit "time" وقت →DR-00041
+      rule: The last part decides the article: die Zeit → die Öffnungszeit.
+DR-00075  das Lebensmittel  =  Leben + -s- + Mittel
+      das Leben "life" حياة
+      (-s-)
+      das Mittel "means / substance" وسيلة / مادة
+      rule: The last part decides the article: das Mittel → das Lebensmittel.
+DR-00076  der Lebensmittelimport  =  Lebensmittel + Import
+      das Lebensmittel "food / groceries" مادة غذائية →DR-00075
+      der Import "import" استيراد
+      rule: The last part decides the article: der Import → der Lebensmittelimport.
+DR-00077  die Meeresfrüchte  =  Meer + -es- + Früchte
+      das Meer "sea" بحر
+      (-es-)
+      die Früchte [Frucht] "fruits (plural)" ثمار / فواكه
+      rule: The last part decides the article: die Früchte → die Meeresfrüchte.
+DR-00079  bestellen  =  be + stellen   [inseparable]
+      be- "inseparable prefix (verb takes a direct object)" بادئة غير منفصلة
+      stellen "to put / place" يضع (واقفًا)
+DR-00081  der Deutschkurs  =  Deutsch + Kurs
+      das Deutsch "German (language)" اللغة الألمانية
+      der Kurs "course" دورة →DR-00652
+      rule: The last part decides the article: der Kurs → der Deutschkurs.
+DR-00085  supergünstig  =  super + günstig
+      super "super / very" ممتاز / جدًا →DR-00676
+      günstig "inexpensive / affordable" بسعر مناسب →DR-00084
+DR-00087  die Einzimmerwohnung  =  ein + Zimmer + Wohnung
+      ein "one" واحد
+      das Zimmer "room" غرفة →DR-00082
+      die Wohnung "apartment" شقة →DR-00086
+      rule: The last part decides the article: die Wohnung → die Einzimmerwohnung.
+DR-00089  überall  =  über + all
+      über "over / all over" فوق / كل
+      all "all" كل
+DR-00095  anrufen  =  an + rufen   [separable]
+      an- "on / at / to" على / إلى
+      rufen "to call" ينادي / يتصل
+DR-00105  die Arbeitszeit  =  Arbeit + -s- + Zeit
+      die Arbeit "work / job" عمل →DR-00006
+      (-s-)
+      die Zeit "time" وقت →DR-00041
+      rule: The last part decides the article: die Zeit → die Arbeitszeit.
+DR-00108  der Kühlschrank  =  Kühl + Schrank
+      Kühl [kühlen] "cooling (to cool)" تبريد
+      der Schrank "cupboard" خزانة
+      rule: The last part decides the article: der Schrank → der Kühlschrank.
+DR-00113  das Superangebot  =  super + Angebot
+      super "super / very" ممتاز / جدًا →DR-00676
+      das Angebot "offer" عرض →DR-00090
+      rule: The last part decides the article: das Angebot → das Superangebot.
+DR-00114  der Küchenspezialist  =  Küche + -n- + Spezialist
+      die Küche "kitchen" مطبخ →DR-00115
+      (-n-)
+      der Spezialist "specialist" متخصص
+      rule: The last part decides the article: der Spezialist → der Küchenspezialist.
+DR-00119  das Kochrezept  =  Koch + Rezept
+      Koch [kochen] "cooking (to cook)" طبخ →DR-00023
+      das Rezept "recipe" وصفة
+      rule: The last part decides the article: das Rezept → das Kochrezept.
+DR-00122  ausprobieren  =  aus + probieren   [separable]
+      aus- "out" خارج
+      probieren "to try" يجرّب
+DR-00129  die Sprachschule  =  Sprach + Schule
+      die Sprach [Sprache] "language" لغة →DR-00710
+      die Schule "school" مدرسة →DR-00240
+      rule: The last part decides the article: die Schule → die Sprachschule.
+DR-00130  der Griechischlehrer  =  Griechisch + Lehrer
+      das Griechisch "Greek (language)" اللغة اليونانية
+      der Lehrer "teacher" معلم / مدرس →DR-00736
+      rule: The last part decides the article: der Lehrer → der Griechischlehrer.
+DR-00131  die Griechischlehrerin  =  Griechisch + Lehrerin
+      das Griechisch "Greek (language)" اللغة اليونانية
+      die Lehrerin "teacher (female)" معلمة
+      rule: The last part decides the article: die Lehrerin → die Griechischlehrerin.
+DR-00133  die Volkshochschule  =  Volk + -s- + Hochschule
+      das Volk "people / nation" شعب
+      (-s-)
+      die Hochschule "college / university" جامعة / معهد عالٍ
+      rule: The last part decides the article: die Hochschule → die Volkshochschule.
+DR-00134  der Kursleiter  =  Kurs + Leiter
+      der Kurs "course" دورة →DR-00652
+      der Leiter "leader / head" مدير / قائد
+      rule: The last part decides the article: der Leiter → der Kursleiter.
+DR-00135  die Kursleiterin  =  Kurs + Leiterin
+      der Kurs "course" دورة →DR-00652
+      die Leiterin "leader / head (female)" مديرة / قائدة
+      rule: The last part decides the article: die Leiterin → die Kursleiterin.
+DR-00136  der Griechischkurs  =  Griechisch + Kurs
+      das Griechisch "Greek (language)" اللغة اليونانية
+      der Kurs "course" دورة →DR-00652
+      rule: The last part decides the article: der Kurs → der Griechischkurs.
+DR-00139  der Sprachkurs  =  Sprach + Kurs
+      die Sprach [Sprache] "language" لغة →DR-00710
+      der Kurs "course" دورة →DR-00652
+      rule: The last part decides the article: der Kurs → der Sprachkurs.
+DR-00143  abstellen  =  ab + stellen   [separable]
+      ab- "off / away" بعيدًا / من
+      stellen "to put / place" يضع (واقفًا)
+DR-00146  der Zahnarzt  =  Zahn + Arzt
+      der Zahn "tooth" سن
+      der Arzt "doctor" طبيب →DR-00329
+      rule: The last part decides the article: der Arzt → der Zahnarzt.
+DR-00147  die Sprechstunde  =  Sprech + Stunde
+      Sprech [sprechen] "speaking (to speak)" كلام →DR-00218
+      die Stunde "hour / lesson" ساعة / حصة →DR-00688
+      rule: The last part decides the article: die Stunde → die Sprechstunde.
+DR-00149  der Vormittag  =  vor + Mittag
+      vor "before" قبل
+      der Mittag "midday / noon" الظهر
+      rule: The last part decides the article: der Mittag → der Vormittag.
+DR-00151  das Kaufhaus  =  Kauf + Haus
+      Kauf [kaufen] "buying (to buy)" شراء →DR-00163
+      das Haus "house" منزل →DR-00561
+      rule: The last part decides the article: das Haus → das Kaufhaus.
+DR-00158  einkaufen  =  ein + kaufen   [separable]
+      ein- "in / into" إلى الداخل
+      kaufen "to buy" يشتري →DR-00163
+DR-00160  die Neueröffnung  =  neu + Eröffnung
+      neu "new" جديد →DR-00109
+      die Eröffnung "opening" افتتاح
+      rule: The last part decides the article: die Eröffnung → die Neueröffnung.
+DR-00164  ausleihen  =  aus + leihen   [separable]
+      aus- "out" خارج
+      leihen "to lend / borrow" يستعير / يُعير
+DR-00185  ankreuzen  =  an + kreuzen   [separable]
+      an- "on / at / to" على / إلى
+      kreuzen "to cross / mark with a cross" يضع علامة ×
+DR-00190  das Esszimmer  =  Ess + Zimmer
+      Ess [essen] "eating (to eat)" أكل →DR-00019
+      das Zimmer "room" غرفة →DR-00082
+      rule: The last part decides the article: das Zimmer → das Esszimmer.
+DR-00191  das Schlafzimmer  =  Schlaf + Zimmer
+      Schlaf [schlafen] "sleeping (to sleep)" نوم →DR-00196
+      das Zimmer "room" غرفة →DR-00082
+      rule: The last part decides the article: das Zimmer → das Schlafzimmer.
+DR-00192  das Wohnzimmer  =  Wohn + Zimmer
+      Wohn [wohnen] "living (to live)" سكن →DR-00380
+      das Zimmer "room" غرفة →DR-00082
+      rule: The last part decides the article: das Zimmer → das Wohnzimmer.
+DR-00194  der Quadratmeter  =  Quadrat + Meter
+      das Quadrat "square" مربع
+      der Meter "metre" متر
+      rule: The last part decides the article: der Meter → der Quadratmeter.
+DR-00212  der Traumberuf  =  Traum + Beruf
+      der Traum "dream" حلم
+      der Beruf "profession" مهنة →DR-00504
+      rule: The last part decides the article: der Beruf → der Traumberuf.
+DR-00214  der Ferienjob  =  Ferien + Job
+      die Ferien "holidays" إجازة دراسية →DR-00216
+      der Job "job" وظيفة →DR-00210
+      rule: The last part decides the article: der Job → der Ferienjob.
+DR-00220  anfangen  =  an + fangen   [separable]
+      an- "on / at / to" على / إلى
+      fangen "to catch" يمسك / يصطاد
+      note: The parts don't add up: an + fangen ("to catch") means "to begin". Ich fange um 8 Uhr an.
+DR-00223  besuchen  =  be + suchen   [inseparable]
+      be- "inseparable prefix (verb takes a direct object)" بادئة غير منفصلة
+      suchen "to look for" يبحث →DR-00062
+DR-00241  die Musikschule  =  Musik + Schule
+      die Musik "music" موسيقى →DR-00401
+      die Schule "school" مدرسة →DR-00240
+      rule: The last part decides the article: die Schule → die Musikschule.
+DR-00255  der Spielplatz  =  Spiel + Platz
+      das Spiel "game / play" لعب / مباراة
+      der Platz "square / place" ميدان / مكان →DR-00476
+      rule: The last part decides the article: der Platz → der Spielplatz.
+DR-00264  das Einzelzimmer  =  Einzel + Zimmer
+      Einzel [einzeln] "single" فردي / مفرد →DR-00303
+      das Zimmer "room" غرفة →DR-00082
+      rule: The last part decides the article: das Zimmer → das Einzelzimmer.
+DR-00265  das Doppelzimmer  =  Doppel + Zimmer
+      Doppel "double" مزدوج
+      das Zimmer "room" غرفة →DR-00082
+      rule: The last part decides the article: das Zimmer → das Doppelzimmer.
+DR-00266  die Spielecke  =  Spiel + Ecke
+      das Spiel "game / play" لعب / مباراة
+      die Ecke "corner" ركن / زاوية
+      rule: The last part decides the article: die Ecke → die Spielecke.
+DR-00267  der Parkplatz  =  Park + Platz
+      Park [parken] "parking (to park)" ركن السيارة →DR-00322
+      der Platz "square / place" ميدان / مكان →DR-00476
+      rule: The last part decides the article: der Platz → der Parkplatz.
+DR-00271  das Wirtshaus  =  Wirt + -s- + Haus
+      der Wirt "innkeeper / landlord" صاحب حانة
+      (-s-)
+      das Haus "house" منزل →DR-00561
+      rule: The last part decides the article: das Haus → das Wirtshaus.
+DR-00273  das Fremdenzimmer  =  Fremde + -n- + Zimmer
+      der Fremde "stranger / guest" غريب / ضيف
+      (-n-)
+      das Zimmer "room" غرفة →DR-00082
+      rule: The last part decides the article: das Zimmer → das Fremdenzimmer.
+DR-00274  der Gastraum  =  Gast + Raum
+      der Gast "guest" ضيف →DR-00407
+      der Raum "area / room" منطقة / غرفة
+      rule: The last part decides the article: der Raum → der Gastraum.
+DR-00275  das Raucherzimmer  =  Raucher + Zimmer
+      der Raucher "smoker" مدخّن
+      das Zimmer "room" غرفة →DR-00082
+      rule: The last part decides the article: das Zimmer → das Raucherzimmer.
+DR-00287  der Notdienst  =  Not + Dienst
+      die Not "emergency / need" طوارئ / شدة
+      der Dienst "service / duty" خدمة
+      rule: The last part decides the article: der Dienst → der Notdienst.
+DR-00289  der Feiertag  =  Feier + Tag
+      die Feier "celebration" احتفال
+      der Tag "day" يوم →DR-00388
+      rule: The last part decides the article: der Tag → der Feiertag.
+DR-00290  das Sonderangebot  =  Sonder + Angebot
+      Sonder "special" خاص
+      das Angebot "offer" عرض →DR-00090
+      rule: The last part decides the article: das Angebot → das Sonderangebot.
+DR-00291  die Verkaufsaktion  =  Verkauf + -s- + Aktion
+      der Verkauf "sale" بيع →DR-00555
+      (-s-)
+      die Aktion "campaign / promotion" حملة / عرض
+      rule: The last part decides the article: die Aktion → die Verkaufsaktion.
+DR-00297  die Hauptstraße  =  Haupt + Straße
+      Haupt "main" رئيسي
+      die Straße "street" شارع →DR-00644
+      rule: The last part decides the article: die Straße → die Hauptstraße.
+DR-00301  preiswert  =  Preis + wert
+      der Preis "price" سعر →DR-00117
+      wert "worth" يستحق / قيمة
+DR-00308  der Flughafen  =  Flug + Hafen
+      der Flug "flight" رحلة طيران →DR-00309
+      der Hafen "port / harbour" ميناء
+      rule: The last part decides the article: der Hafen → der Flughafen.
+DR-00310  der Abflug  =  ab + Flug
+      ab "off / away (from)" من / مغادرة →DR-00416
+      der Flug "flight" رحلة طيران →DR-00309
+      rule: The last part decides the article: der Flug → der Abflug.
+DR-00312  die Anreise  =  an + Reise
+      an "to / arriving" إلى / وصول
+      die Reise "trip / journey" رحلة →DR-00715
+      rule: The last part decides the article: die Reise → die Anreise.
+DR-00316  das Reisebüro  =  Reise + Büro
+      die Reise "trip / journey" رحلة →DR-00715
+      das Büro "office" مكتب →DR-00007
+      rule: The last part decides the article: das Büro → das Reisebüro.
+DR-00317  der Parkplatzpreis  =  Parkplatz + Preis
+      der Parkplatz "parking space" مكان انتظار سيارات →DR-00267
+      der Preis "price" سعر →DR-00117
+      rule: The last part decides the article: der Preis → der Parkplatzpreis.
+DR-00328  die Arztpraxis  =  Arzt + Praxis
+      der Arzt "doctor" طبيب →DR-00329
+      die Praxis "medical practice" عيادة →DR-00148
+      rule: The last part decides the article: die Praxis → die Arztpraxis.
+DR-00332  der Notfall  =  Not + Fall
+      die Not "emergency / need" طوارئ / شدة
+      der Fall "case" حالة
+      rule: The last part decides the article: der Fall → der Notfall.
+DR-00340  das Kleidergeschäft  =  Kleider + Geschäft
+      die Kleider [Kleid] "clothes (plural of das Kleid)" ملابس
+      das Geschäft "shop / store" متجر / محل →DR-00645
+      rule: The last part decides the article: das Geschäft → das Kleidergeschäft.
+DR-00353  die Raucherzone  =  Raucher + Zone
+      der Raucher "smoker" مدخّن
+      die Zone "zone" منطقة
+      rule: The last part decides the article: die Zone → die Raucherzone.
+DR-00355  rauchfrei  =  Rauch + frei
+      der Rauch "smoke" دخان
+      frei "free (of)" خالٍ من →DR-00658
+DR-00359  das Sommerfest  =  Sommer + Fest
+      der Sommer "summer" الصيف →DR-00080
+      das Fest "celebration" احتفال →DR-00360
+      rule: The last part decides the article: das Fest → das Sommerfest.
+DR-00362  das Kulturprogramm  =  Kultur + Programm
+      die Kultur "culture" ثقافة →DR-00493
+      das Programm "programme" برنامج →DR-00261
+      rule: The last part decides the article: das Programm → das Kulturprogramm.
+DR-00363  der Kursteilnehmer  =  Kurs + Teilnehmer
+      der Kurs "course" دورة →DR-00652
+      der Teilnehmer "participant" مشارك →DR-00660
+      rule: The last part decides the article: der Teilnehmer → der Kursteilnehmer.
+DR-00364  die Kursteilnehmerin  =  Kurs + Teilnehmerin
+      der Kurs "course" دورة →DR-00652
+      die Teilnehmerin "participant (female)" مشاركة
+      rule: The last part decides the article: die Teilnehmerin → die Kursteilnehmerin.
+DR-00369  das Schaufenster  =  Schau + Fenster
+      Schau [schauen] "looking (to look)" نظر / عرض →DR-00720
+      das Fenster "window" نافذة →DR-00950
+      rule: The last part decides the article: das Fenster → das Schaufenster.
+DR-00370  der Gemüseladen  =  Gemüse + Laden
+      das Gemüse "vegetables" خضروات →DR-00018
+      der Laden "shop" محل →DR-00948
+      rule: The last part decides the article: der Laden → der Gemüseladen.
+DR-00372  die Feinkost  =  fein + Kost
+      fein "fine" فاخر / راقٍ
+      die Kost "food / fare" طعام / غذاء
+      rule: The last part decides the article: die Kost → die Feinkost.
+DR-00374  umziehen  =  um + ziehen   [separable]
+      um- "around / change" حول / تغيير
+      ziehen "to pull / move" يسحب / ينتقل →DR-00252
+DR-00379  leidtun  =  leid + tun   [separable]
+      leid- "sorrow / sorry" أسف
+      tun "to do" يفعل
+      note: Es tut mir leid. = I'm sorry.
+DR-00382  der Montagabend  =  Montag + Abend
+      der Montag "Monday" الاثنين →DR-00345
+      der Abend "evening" مساء →DR-00566
+      rule: The last part decides the article: der Abend → der Montagabend.
+DR-00383  zurückfahren  =  zurück + fahren   [separable]
+      zurück- "back" رجوعًا
+      fahren "to drive / travel" يذهب بمركبة / يقود →DR-00174
+DR-00391  die Einweihungsparty  =  Einweihung + -s- + Party
+      die Einweihung "inauguration / housewarming" افتتاح / تدشين
+      (-s-)
+      die Party "party" حفلة →DR-00397
+      rule: The last part decides the article: die Party → die Einweihungsparty.
+DR-00400  die Musik-CD  =  Musik + CD
+      die Musik "music" موسيقى →DR-00401
+      die CD "CD" قرص مدمج
+      rule: The last part decides the article: die CD → die Musik-CD.
+DR-00404  das Erdgeschoss  =  Erd + Geschoss
+      die Erd [Erde] "earth / ground" أرض
+      das Geschoss "floor / storey" طابق
+      rule: The last part decides the article: das Geschoss → das Erdgeschoss.
+DR-00408  mitbringen  =  mit + bringen   [separable]
+      mit- "along / with" مع
+      bringen "to bring" يحضر / يجلب →DR-00398
+DR-00409  der Samstagmittag  =  Samstag + Mittag
+      der Samstag "Saturday" السبت →DR-00016
+      der Mittag "midday / noon" الظهر
+      rule: The last part decides the article: der Mittag → der Samstagmittag.
+DR-00412  der Mittagstisch  =  Mittag + -s- + Tisch
+      der Mittag "midday / noon" الظهر
+      (-s-)
+      der Tisch "table" طاولة →DR-00649
+      rule: The last part decides the article: der Tisch → der Mittagstisch.
+DR-00413  der Nachmittag  =  nach + Mittag
+      nach "after" بعد
+      der Mittag "midday / noon" الظهر
+      rule: The last part decides the article: der Mittag → der Nachmittag.
+DR-00415  der Bahnhof  =  Bahn + Hof
+      die Bahn "railway / train" قطار / سكة حديد →DR-00314
+      der Hof "yard / court" فناء / ساحة
+      rule: The last part decides the article: der Hof → der Bahnhof.
+DR-00419  der Führerschein  =  Führer + Schein
+      der Führer "guide / leader" مرشد / دليل
+      der Schein "certificate / slip" شهادة / ورقة رسمية
+      rule: The last part decides the article: der Schein → der Führerschein.
+DR-00421  der Supermarkt  =  super + Markt
+      super "super / very" ممتاز / جدًا →DR-00676
+      der Markt "market" سوق →DR-00272
+      rule: The last part decides the article: der Markt → der Supermarkt.
+DR-00422  der Stundenlohn  =  Stunde + -n- + Lohn
+      die Stunde "hour / lesson" ساعة / حصة →DR-00688
+      (-n-)
+      der Lohn "wage" أجر
+      rule: The last part decides the article: der Lohn → der Stundenlohn.
+DR-00426  der Minibus  =  Mini + Bus
+      Mini "mini" صغير
+      der Bus "bus" حافلة →DR-00313
+      rule: The last part decides the article: der Bus → der Minibus.
+DR-00432  der Samstagnachmittag  =  Samstag + Nachmittag
+      der Samstag "Saturday" السبت →DR-00016
+      der Nachmittag "afternoon" بعد الظهر →DR-00413
+      rule: The last part decides the article: der Nachmittag → der Samstagnachmittag.
+DR-00434  überweisen  =  über + weisen   [inseparable]
+      über- "inseparable prefix (over / across)" بادئة غير منفصلة (فوق / عبر)
+      weisen "to point / direct" يوجّه / يشير
+DR-00438  die Gruppenkarte  =  Gruppe + -n- + Karte
+      die Gruppe "group" مجموعة →DR-00444
+      (-n-)
+      die Karte "ticket / card" تذكرة / بطاقة →DR-00862
+      rule: The last part decides the article: die Karte → die Gruppenkarte.
+DR-00441  kostenlos  =  Kosten + los
+      die Kosten "costs (plural)" تكاليف
+      los "without / -less" بدون
+DR-00450  einladen  =  ein + laden   [separable]
+      ein- "in / into" إلى الداخل
+      laden "to invite / load" يدعو / يحمّل
+DR-00451  der Schlosspark  =  Schloss + Park
+      das Schloss "palace / castle" قصر / قلعة →DR-00656
+      der Park "park" حديقة عامة →DR-00256
+      rule: The last part decides the article: der Park → der Schlosspark.
+DR-00460  mitkommen  =  mit + kommen   [separable]
+      mit- "along / with" مع
+      kommen "to come" يأتي →DR-00043
+DR-00465  das Mittagessen  =  Mittag + Essen
+      der Mittag "midday / noon" الظهر
+      das Essen "meal / food" طعام / وجبة →DR-00278
+      rule: The last part decides the article: das Essen → das Mittagessen.
+DR-00480  der Kino-Fan  =  Kino + Fan
+      das Kino "cinema" سينما →DR-00478
+      der Fan "fan" معجب / مشجع
+      rule: The last part decides the article: der Fan → der Kino-Fan.
+DR-00484  die Filmwelt  =  Film + Welt
+      der Film "film / movie" فيلم →DR-00477
+      die Welt "world" عالم
+      rule: The last part decides the article: die Welt → die Filmwelt.
+DR-00488  die Radtour  =  Rad + Tour
+      das Rad "wheel / bicycle" عجلة / دراجة →DR-00142
+      die Tour "tour" جولة →DR-00492
+      rule: The last part decides the article: die Tour → die Radtour.
+DR-00498  der Kochkurs  =  Koch + Kurs
+      Koch [kochen] "cooking (to cook)" طبخ →DR-00023
+      der Kurs "course" دورة →DR-00652
+      rule: The last part decides the article: der Kurs → der Kochkurs.
+DR-00511  der Traumjob  =  Traum + Job
+      der Traum "dream" حلم
+      der Job "job" وظيفة →DR-00210
+      rule: The last part decides the article: der Job → der Traumjob.
+DR-00521  die Ski-Ausrüstung  =  Ski + Ausrüstung
+      der Ski "ski" تزلج
+      die Ausrüstung "equipment" معدات / تجهيزات →DR-00520
+      rule: The last part decides the article: die Ausrüstung → die Ski-Ausrüstung.
+DR-00522  der Sporttyp  =  Sport + Typ
+      der Sport "sport" رياضة →DR-00242
+      der Typ "type" نوع / شخصية
+      rule: The last part decides the article: der Typ → der Sporttyp.
+DR-00532  die Bushaltestelle  =  Bus + Haltestelle
+      der Bus "bus" حافلة →DR-00313
+      die Haltestelle "stop" محطة توقف →DR-00533
+      rule: The last part decides the article: die Haltestelle → die Bushaltestelle.
+DR-00533  die Haltestelle  =  Halte + Stelle
+      Halte [halten] "stopping (to stop)" توقف
+      die Stelle "place / spot" مكان / موضع
+      rule: The last part decides the article: die Stelle → die Haltestelle.
+DR-00535  die Bauarbeiten  =  Bau + Arbeiten
+      der Bau "building / construction" بناء / مبنى
+      die Arbeiten [Arbeit] "works (plural)" أعمال →DR-00006
+      rule: The last part decides the article: die Arbeiten → die Bauarbeiten.
+DR-00538  das Studentenwohnheim  =  Student + -en- + Wohnheim
+      der Student "university student" طالب جامعي →DR-00126
+      (-en-)
+      das Wohnheim "dormitory / hostel" سكن داخلي
+      rule: The last part decides the article: das Wohnheim → das Studentenwohnheim.
+DR-00539  der Clubraum  =  Club + Raum
+      der Club "club" نادٍ →DR-00517
+      der Raum "area / room" منطقة / غرفة
+      rule: The last part decides the article: der Raum → der Clubraum.
+DR-00544  der Tennisclub  =  Tennis + Club
+      das Tennis "tennis" تنس
+      der Club "club" نادٍ →DR-00517
+      rule: The last part decides the article: der Club → der Tennisclub.
+DR-00545  der Tenniskurs  =  Tennis + Kurs
+      das Tennis "tennis" تنس
+      der Kurs "course" دورة →DR-00652
+      rule: The last part decides the article: der Kurs → der Tenniskurs.
+DR-00550  das Möbelgeschäft  =  Möbel + Geschäft
+      die Möbel "furniture" أثاث →DR-00556
+      das Geschäft "shop / store" متجر / محل →DR-00645
+      rule: The last part decides the article: das Geschäft → das Möbelgeschäft.
+DR-00551  das Probewohnen  =  Probe + Wohnen
+      die Probe "trial / test" تجربة
+      das Wohnen [wohnen] "living / housing" السكن →DR-00380
+      rule: The last part decides the article: das Wohnen → das Probewohnen.
+DR-00552  beantworten  =  be + antworten   [inseparable]
+      be- "inseparable prefix (verb takes a direct object)" بادئة غير منفصلة
+      antworten "to answer / reply" يجيب / يرد →DR-00458
+DR-00565  ankommen  =  an + kommen   [separable]
+      an- "on / at / to" على / إلى
+      kommen "to come" يأتي →DR-00043
+DR-00574  die Rückenschmerzen  =  Rücken + Schmerzen
+      der Rücken "back" ظهر
+      die Schmerzen [Schmerz] "pains (plural of der Schmerz)" آلام
+      rule: The last part decides the article: die Schmerzen → die Rückenschmerzen.
+DR-00575  der Umzugskarton  =  Umzug + -s- + Karton
+      der Umzug "move / relocation" انتقال إلى منزل جديد →DR-00570
+      (-s-)
+      der Karton "cardboard box" صندوق كرتون
+      rule: The last part decides the article: der Karton → der Umzugskarton.
+DR-00580  ansehen  =  an + sehen   [separable]
+      an- "on / at / to" على / إلى
+      sehen "to see / watch" يرى / يشاهد →DR-00485
+DR-00584  die Partnerregion  =  Partner + Region
+      der Partner "partner" شريك →DR-00594
+      die Region "region" منطقة
+      rule: The last part decides the article: die Region → die Partnerregion.
+DR-00585  das Schulprojekt  =  Schul + Projekt
+      die Schul [Schule] "school" مدرسة →DR-00240
+      das Projekt "project" مشروع →DR-00463
+      rule: The last part decides the article: das Projekt → das Schulprojekt.
+DR-00586  deutsch-polnisch  =  deutsch + polnisch
+      deutsch "German" ألماني
+      polnisch "Polish" بولندي
+DR-00588  der Polnischunterricht  =  Polnisch + Unterricht
+      das Polnisch "Polish language" اللغة البولندية →DR-00583
+      der Unterricht "lesson / instruction" درس / تدريس →DR-00587
+      rule: The last part decides the article: der Unterricht → der Polnischunterricht.
+DR-00590  die Reiseinfo  =  Reise + Info
+      die Reise "trip / journey" رحلة →DR-00715
+      die Info "information" معلومة →DR-00621
+      rule: The last part decides the article: die Info → die Reiseinfo.
+DR-00592  der Kleiderschrank  =  Kleider + Schrank
+      die Kleider [Kleid] "clothes (plural of das Kleid)" ملابس
+      der Schrank "cupboard" خزانة
+      rule: The last part decides the article: der Schrank → der Kleiderschrank.
+DR-00593  die Wohnwelt  =  Wohn + Welt
+      Wohn [wohnen] "living (to live)" سكن →DR-00380
+      die Welt "world" عالم
+      rule: The last part decides the article: die Welt → die Wohnwelt.
+DR-00596  das Kinderzimmer  =  Kind + -er- + Zimmer
+      das Kind "child" طفل →DR-00232
+      (-er-)
+      das Zimmer "room" غرفة →DR-00082
+      rule: The last part decides the article: das Zimmer → das Kinderzimmer.
+DR-00597  das Badezimmer  =  Bade + Zimmer
+      Bade [baden] "bathing (to bathe)" استحمام
+      das Zimmer "room" غرفة →DR-00082
+      rule: The last part decides the article: das Zimmer → das Badezimmer.
+DR-00598  das Möbelprogramm  =  Möbel + Programm
+      die Möbel "furniture" أثاث →DR-00556
+      das Programm "programme" برنامج →DR-00261
+      rule: The last part decides the article: das Programm → das Möbelprogramm.
+DR-00599  die Badmöbel  =  Bad + Möbel
+      das Bad "bathroom" حمام →DR-00189
+      die Möbel "furniture" أثاث →DR-00556
+      rule: The last part decides the article: die Möbel → die Badmöbel.
+DR-00601  vorstellen  =  vor + stellen   [separable]
+      vor- "in front / before" أمام / قبل
+      stellen "to put / place" يضع (واقفًا)
+DR-00603  die Schiffsreise  =  Schiff + -s- + Reise
+      das Schiff "ship / boat" سفينة →DR-00604
+      (-s-)
+      die Reise "trip / journey" رحلة →DR-00715
+      rule: The last part decides the article: die Reise → die Schiffsreise.
+DR-00607  die Winterferien  =  Winter + Ferien
+      der Winter "winter" شتاء
+      die Ferien "holidays" إجازة دراسية →DR-00216
+      rule: The last part decides the article: die Ferien → die Winterferien.
+DR-00608  die Weihnachtsferien  =  Weihnacht + -s- + Ferien
+      Weihnacht [Weihnachten] "Christmas" عيد الميلاد →DR-00152
+      (-s-)
+      die Ferien "holidays" إجازة دراسية →DR-00216
+      rule: The last part decides the article: die Ferien → die Weihnachtsferien.
+DR-00609  die Ferienwohnung  =  Ferien + Wohnung
+      die Ferien "holidays" إجازة دراسية →DR-00216
+      die Wohnung "apartment" شقة →DR-00086
+      rule: The last part decides the article: die Wohnung → die Ferienwohnung.
+DR-00614  erleben  =  er + leben   [inseparable]
+      er- "inseparable prefix (here: reaching a result)" بادئة غير منفصلة
+      leben "to live" يعيش
+DR-00616  das Stellenangebot  =  Stelle + -n- + Angebot
+      die Stelle "job position" وظيفة / منصب →DR-00506
+      (-n-)
+      das Angebot "offer" عرض →DR-00090
+      rule: The last part decides the article: das Angebot → das Stellenangebot.
+DR-00617  das Berufsfeld  =  Beruf + -s- + Feld
+      der Beruf "profession" مهنة →DR-00504
+      (-s-)
+      das Feld "field" مجال / حقل
+      rule: The last part decides the article: das Feld → das Berufsfeld.
+DR-00618  die Schnellsuche  =  schnell + Suche
+      schnell "fast / quick" سريع →DR-00692
+      die Suche "search" بحث
+      rule: The last part decides the article: die Suche → die Schnellsuche.
+DR-00619  die Job-Schnellsuche  =  Job + Schnellsuche
+      der Job "job" وظيفة →DR-00210
+      die Schnellsuche "quick search" بحث سريع →DR-00618
+      rule: The last part decides the article: die Schnellsuche → die Job-Schnellsuche.
+DR-00622  die Ferienregion  =  Ferien + Region
+      die Ferien "holidays" إجازة دراسية →DR-00216
+      die Region "region" منطقة
+      rule: The last part decides the article: die Region → die Ferienregion.
+DR-00623  das Freizeitangebot  =  Freizeit + Angebot
+      die Freizeit "free time" وقت الفراغ
+      das Angebot "offer" عرض →DR-00090
+      rule: The last part decides the article: das Angebot → das Freizeitangebot.
+DR-00625  der Kletterkurs  =  Kletter + Kurs
+      Kletter [klettern] "climbing (to climb)" تسلق
+      der Kurs "course" دورة →DR-00652
+      rule: The last part decides the article: der Kurs → der Kletterkurs.
+DR-00628  der Kletterclub  =  Kletter + Club
+      Kletter [klettern] "climbing (to climb)" تسلق
+      der Club "club" نادٍ →DR-00517
+      rule: The last part decides the article: der Club → der Kletterclub.
+DR-00629  der Alpinclub  =  alpin + Club
+      alpin "alpine" جبلي (الألب)
+      der Club "club" نادٍ →DR-00517
+      rule: The last part decides the article: der Club → der Alpinclub.
+DR-00631  die Sprechzeit  =  Sprech + Zeit
+      Sprech [sprechen] "speaking (to speak)" كلام →DR-00218
+      die Zeit "time" وقت →DR-00041
+      rule: The last part decides the article: die Zeit → die Sprechzeit.
+DR-00632  die Arzttür  =  Arzt + Tür
+      der Arzt "doctor" طبيب →DR-00329
+      die Tür "door" باب →DR-00153
+      rule: The last part decides the article: die Tür → die Arzttür.
+DR-00634  der Mittwochvormittag  =  Mittwoch + Vormittag
+      der Mittwoch "Wednesday" الأربعاء →DR-00633
+      der Vormittag "morning / before noon" الفترة قبل الظهر →DR-00149
+      rule: The last part decides the article: der Vormittag → der Mittwochvormittag.
+DR-00637  der S-Bahnhof  =  S-Bahn + Hof
+      die S-Bahn "suburban train" قطار الضواحي →DR-00636
+      der Hof "yard / court" فناء / ساحة
+      rule: The last part decides the article: der Hof → der S-Bahnhof.
+DR-00639  die S-Bahn-Linie  =  S-Bahn + Linie
+      die S-Bahn "suburban train" قطار الضواحي →DR-00636
+      die Linie "line / route" خط مواصلات →DR-00638
+      rule: The last part decides the article: die Linie → die S-Bahn-Linie.
+DR-00640  der Hauptbahnhof  =  Haupt + Bahnhof
+      Haupt "main" رئيسي
+      der Bahnhof "train station" محطة قطار →DR-00415
+      rule: The last part decides the article: der Bahnhof → der Hauptbahnhof.
+DR-00641  die Weiterfahrt  =  weiter + Fahrt
+      weiter "further / on" إلى الأمام →DR-00595
+      die Fahrt "ride / trip" رحلة / مشوار
+      rule: The last part decides the article: die Fahrt → die Weiterfahrt.
+DR-00646  verkaufen  =  ver + kaufen   [inseparable]
+      ver- "inseparable prefix (here: to others / away)" بادئة غير منفصلة
+      kaufen "to buy" يشتري →DR-00163
+DR-00651  das Exkursionsprogramm  =  Exkursion + -s- + Programm
+      die Exkursion "excursion / field trip" رحلة تعليمية →DR-00662
+      (-s-)
+      das Programm "programme" برنامج →DR-00261
+      rule: The last part decides the article: das Programm → das Exkursionsprogramm.
+DR-00653  die Abfahrt  =  ab + Fahrt
+      ab "off / away (from)" من / مغادرة →DR-00416
+      die Fahrt "ride / trip" رحلة / مشوار
+      rule: The last part decides the article: die Fahrt → die Abfahrt.
+DR-00654  die Stadtbesichtigung  =  Stadt + Besichtigung
+      die Stadt "town / city" مدينة →DR-00059
+      die Besichtigung "sightseeing / viewing" زيارة / جولة
+      rule: The last part decides the article: die Besichtigung → die Stadtbesichtigung.
+DR-00659  der Stadtbummel  =  Stadt + Bummel
+      die Stadt "town / city" مدينة →DR-00059
+      der Bummel "stroll" تمشية
+      rule: The last part decides the article: der Bummel → der Stadtbummel.
+DR-00666  zurückkommen  =  zurück + kommen   [separable]
+      zurück- "back" رجوعًا
+      kommen "to come" يأتي →DR-00043
+DR-00673  das Fitnessstudio  =  Fitness + Studio
+      die Fitness "fitness" لياقة بدنية →DR-00524
+      das Studio "studio" استوديو / صالة تدريب →DR-00965
+      rule: The last part decides the article: das Studio → das Fitnessstudio.
+DR-00674  das Schwimmbad  =  Schwimm + Bad
+      Schwimm [schwimmen] "swimming (to swim)" سباحة
+      das Bad "bathroom" حمام →DR-00189
+      rule: The last part decides the article: das Bad → das Schwimmbad.
+DR-00677  die Fitnessstunde  =  Fitness + Stunde
+      die Fitness "fitness" لياقة بدنية →DR-00524
+      die Stunde "hour / lesson" ساعة / حصة →DR-00688
+      rule: The last part decides the article: die Stunde → die Fitnessstunde.
+DR-00678  die Probestunde  =  Probe + Stunde
+      die Probe "trial / test" تجربة
+      die Stunde "hour / lesson" ساعة / حصة →DR-00688
+      rule: The last part decides the article: die Stunde → die Probestunde.
+DR-00683  der Fitnesstrainer  =  Fitness + Trainer
+      die Fitness "fitness" لياقة بدنية →DR-00524
+      der Trainer "trainer / coach" مدرب →DR-00525
+      rule: The last part decides the article: der Trainer → der Fitnesstrainer.
+DR-00689  bezahlen  =  be + zahlen   [inseparable]
+      be- "inseparable prefix (verb takes a direct object)" بادئة غير منفصلة
+      zahlen "to pay" يدفع
+DR-00694  die Heiztechnik  =  Heiz + Technik
+      Heiz [heizen] "heating (to heat)" تدفئة
+      die Technik "technology" تقنية
+      rule: The last part decides the article: die Technik → die Heiztechnik.
+DR-00696  die Solarinstallation  =  Solar + Installation
+      Solar "solar" شمسي
+      die Installation "installation" تركيب أو تثبيت →DR-01014
+      rule: The last part decides the article: die Installation → die Solarinstallation.
+DR-00697  der Reparatur-Notdienst  =  Reparatur + Notdienst
+      die Reparatur "repair" إصلاح →DR-00288
+      der Notdienst "emergency service" خدمة الطوارئ →DR-00287
+      rule: The last part decides the article: der Notdienst → der Reparatur-Notdienst.
+DR-00702  die Solaranlage  =  Solar + Anlage
+      Solar "solar" شمسي
+      die Anlage "system / installation" منظومة / جهاز
+      rule: The last part decides the article: die Anlage → die Solaranlage.
+DR-00703  energiesparend  =  Energie + sparend
+      die Energie "energy" طاقة →DR-00698
+      sparend [sparen] "saving" موفّر →DR-00699
+DR-00704  das Heizungssystem  =  Heizung + -s- + System
+      die Heizung "heating / heater" نظام التدفئة / المدفأة →DR-00691
+      (-s-)
+      das System "system" نظام
+      rule: The last part decides the article: das System → das Heizungssystem.
+DR-00714  kennenlernen  =  kennen + lernen   [separable]
+      kennen- "to know" يعرف
+      lernen "to learn" يتعلم →DR-00497
+DR-00716  der Turnschuh  =  Turn + Schuh
+      Turn [turnen] "gymnastics (to do gym)" رياضة / جمباز
+      der Schuh "shoe" حذاء →DR-00718
+      rule: The last part decides the article: der Schuh → der Turnschuh.
+DR-00719  die Lederwaren  =  Leder + Waren
+      das Leder "leather" جلد
+      die Waren "goods (plural)" بضائع
+      rule: The last part decides the article: die Waren → die Lederwaren.
+DR-00724  das 5-Sterne-Hotel  =  5 + Sterne + Hotel
+      5 "five" خمسة
+      die Sterne [Stern] "stars (plural)" نجوم
+      das Hotel "hotel" فندق →DR-00060
+      rule: The last part decides the article: das Hotel → das 5-Sterne-Hotel.
+DR-00725  das Luxuszimmer  =  Luxus + Zimmer
+      der Luxus "luxury" فخامة
+      das Zimmer "room" غرفة →DR-00082
+      rule: The last part decides the article: das Zimmer → das Luxuszimmer.
+DR-00731  anzeigen  =  an + zeigen   [separable]
+      an- "on / at / to" على / إلى
+      zeigen "to show" يُظهر / يعرض
+DR-00740  der Pilateskurs  =  Pilates + Kurs
+      Pilates "Pilates" بيلاتس
+      der Kurs "course" دورة →DR-00652
+      rule: The last part decides the article: der Kurs → der Pilateskurs.
+DR-00741  der Yogakurs  =  Yoga + Kurs
+      das Yoga "yoga" يوغا
+      der Kurs "course" دورة →DR-00652
+      rule: The last part decides the article: der Kurs → der Yogakurs.
+DR-00743  die Sportart  =  Sport + Art
+      der Sport "sport" رياضة →DR-00242
+      die Art "type / kind" نوع
+      rule: The last part decides the article: die Art → die Sportart.
+DR-00746  auswählen  =  aus + wählen   [separable]
+      aus- "out" خارج
+      wählen "to choose" يختار
+DR-00748  der Sportartikel  =  Sport + Artikel
+      der Sport "sport" رياضة →DR-00242
+      der Artikel "item / product" سلعة / منتج →DR-00519
+      rule: The last part decides the article: der Artikel → der Sportartikel.
+DR-00749  die Fitnesskleidung  =  Fitness + Kleidung
+      die Fitness "fitness" لياقة بدنية →DR-00524
+      die Kleidung "clothing" ملابس →DR-00342
+      rule: The last part decides the article: die Kleidung → die Fitnesskleidung.
+DR-00750  das Sportgerät  =  Sport + Gerät
+      der Sport "sport" رياضة →DR-00242
+      das Gerät "device / appliance" جهاز
+      rule: The last part decides the article: das Gerät → das Sportgerät.
+DR-00759  der Friseursalon  =  Friseur + Salon
+      der Friseur "hairdresser" حلاق / مصفف شعر
+      der Salon "salon" صالون
+      rule: The last part decides the article: der Salon → der Friseursalon.
+DR-00764  das Sprachinstitut  =  Sprach + Institut
+      die Sprach [Sprache] "language" لغة →DR-00710
+      das Institut "institute" معهد
+      rule: The last part decides the article: das Institut → das Sprachinstitut.
+DR-00788  sechsjährig  =  sechs + jährig
+      sechs "six" ستة
+      jährig [Jahr] "-year-old" ...سنوات من العمر →DR-00237
+DR-00790  regelmäßig  =  Regel + mäßig
+      die Regel "rule" قاعدة
+      mäßig "according to (-ly)" وفق / بشكل
+DR-00794  die Hausaufgabe  =  Haus + Aufgabe
+      das Haus "house" منزل →DR-00561
+      die Aufgabe "task / exercise" مهمة / سؤال →DR-00184
+      rule: The last part decides the article: die Aufgabe → die Hausaufgabe.
+DR-00798  erreichen  =  er + reichen   [inseparable]
+      er- "inseparable prefix (here: reaching a result)" بادئة غير منفصلة
+      reichen "to reach / be enough" يصل / يكفي
+DR-00802  das Kinoprogramm  =  Kino + Programm
+      das Kino "cinema" سينما →DR-00478
+      das Programm "programme" برنامج →DR-00261
+      rule: The last part decides the article: das Programm → das Kinoprogramm.
+DR-00804  das Waldkino  =  Wald + Kino
+      der Wald "forest" غابة →DR-00263
+      das Kino "cinema" سينما →DR-00478
+      rule: The last part decides the article: das Kino → das Waldkino.
+DR-00805  das Filmtheater  =  Film + Theater
+      der Film "film / movie" فيلم →DR-00477
+      das Theater "theater" مسرح →DR-00494
+      rule: The last part decides the article: das Theater → das Filmtheater.
+DR-00806  der Filmpalast  =  Film + Palast
+      der Film "film / movie" فيلم →DR-00477
+      der Palast "palace" قصر
+      rule: The last part decides the article: der Palast → der Filmpalast.
+DR-00808  die Eintrittskarte  =  Eintritt + -s- + Karte
+      der Eintritt "admission / entrance fee" دخول / رسوم الدخول →DR-00428
+      (-s-)
+      die Karte "ticket / card" تذكرة / بطاقة →DR-00862
+      rule: The last part decides the article: die Karte → die Eintrittskarte.
+DR-00809  die Kartenbestellung  =  Karte + -n- + Bestellung
+      die Karte "ticket / card" تذكرة / بطاقة →DR-00862
+      (-n-)
+      die Bestellung "order" طلب / حجز
+      rule: The last part decides the article: die Bestellung → die Kartenbestellung.
+DR-00811  die Kinokritik  =  Kino + Kritik
+      das Kino "cinema" سينما →DR-00478
+      die Kritik "review / criticism" نقد
+      rule: The last part decides the article: die Kritik → die Kinokritik.
+DR-00813  das Ausland  =  aus + Land
+      aus "out / abroad" خارج
+      das Land "country" بلد / دولة →DR-01074
+      rule: The last part decides the article: das Land → das Ausland.
+DR-00818  der Spanischkurs  =  Spanisch + Kurs
+      das Spanisch "Spanish language" اللغة الإسبانية →DR-00822
+      der Kurs "course" دورة →DR-00652
+      rule: The last part decides the article: der Kurs → der Spanischkurs.
+DR-00821  das Lehrbuch  =  Lehr + Buch
+      Lehr [lehren] "teaching (to teach)" تعليم
+      das Buch "book" كتاب →DR-00512
+      rule: The last part decides the article: das Buch → das Lehrbuch.
+DR-00825  der Einstufungstest  =  Einstufung + -s- + Test
+      die Einstufung "placement / grading" تصنيف / تحديد المستوى
+      (-s-)
+      der Test "test" اختبار →DR-00502
+      rule: The last part decides the article: der Test → der Einstufungstest.
+DR-00830  die Fahrzeit  =  Fahr + Zeit
+      Fahr [fahren] "driving (to drive / travel)" قيادة / سفر →DR-00174
+      die Zeit "time" وقت →DR-00041
+      rule: The last part decides the article: die Zeit → die Fahrzeit.
+DR-00831  die Zugverbindung  =  Zug + Verbindung
+      der Zug "train" قطار →DR-00414
+      die Verbindung "connection" وصلة / اتصال
+      rule: The last part decides the article: die Verbindung → die Zugverbindung.
+DR-00832  das Wochenendangebot  =  Wochenend + Angebot
+      das Wochenend [Wochenende] "weekend" عطلة نهاية الأسبوع →DR-00015
+      das Angebot "offer" عرض →DR-00090
+      rule: The last part decides the article: das Angebot → das Wochenendangebot.
+DR-00835  der Fahrplan  =  Fahr + Plan
+      Fahr [fahren] "driving (to drive / travel)" قيادة / سفر →DR-00174
+      der Plan "map / plan" خريطة / خطة →DR-00257
+      rule: The last part decides the article: der Plan → der Fahrplan.
+DR-00838  die Stadtgeschichte  =  Stadt + Geschichte
+      die Stadt "town / city" مدينة →DR-00059
+      die Geschichte "history" تاريخ
+      rule: The last part decides the article: die Geschichte → die Stadtgeschichte.
+DR-00839  die Übernachtungsmöglichkeit  =  Übernachtung + -s- + Möglichkeit
+      die Übernachtung "overnight stay" مبيت
+      (-s-)
+      die Möglichkeit "possibility / option" إمكانية / خيار
+      rule: The last part decides the article: die Möglichkeit → die Übernachtungsmöglichkeit.
+DR-00841  der Reiseführer  =  Reise + Führer
+      die Reise "trip / journey" رحلة →DR-00715
+      der Führer "guide / leader" مرشد / دليل
+      rule: The last part decides the article: der Führer → der Reiseführer.
+DR-00850  die Gitarrenstunde  =  Gitarre + -n- + Stunde
+      die Gitarre "guitar" جيتار
+      (-n-)
+      die Stunde "hour / lesson" ساعة / حصة →DR-00688
+      rule: The last part decides the article: die Stunde → die Gitarrenstunde.
+DR-00851  der Gitarrenunterricht  =  Gitarre + -n- + Unterricht
+      die Gitarre "guitar" جيتار
+      (-n-)
+      der Unterricht "lesson / instruction" درس / تدريس →DR-00587
+      rule: The last part decides the article: der Unterricht → der Gitarrenunterricht.
+DR-00852  der Individualkurs  =  Individual + Kurs
+      Individual "individual" فردي
+      der Kurs "course" دورة →DR-00652
+      rule: The last part decides the article: der Kurs → der Individualkurs.
+DR-00853  der Gruppenkurs  =  Gruppe + -n- + Kurs
+      die Gruppe "group" مجموعة →DR-00444
+      (-n-)
+      der Kurs "course" دورة →DR-00652
+      rule: The last part decides the article: der Kurs → der Gruppenkurs.
+DR-00854  die Unterrichtszeit  =  Unterricht + -s- + Zeit
+      der Unterricht "lesson / instruction" درس / تدريس →DR-00587
+      (-s-)
+      die Zeit "time" وقت →DR-00041
+      rule: The last part decides the article: die Zeit → die Unterrichtszeit.
+DR-00855  die Unterrichtsstunde  =  Unterricht + -s- + Stunde
+      der Unterricht "lesson / instruction" درس / تدريس →DR-00587
+      (-s-)
+      die Stunde "hour / lesson" ساعة / حصة →DR-00688
+      rule: The last part decides the article: die Stunde → die Unterrichtsstunde.
+DR-00860  die Theatervorstellung  =  Theater + Vorstellung
+      das Theater "theater" مسرح →DR-00494
+      die Vorstellung "performance / showing" عرض مسرحي أو سينمائي →DR-00859
+      rule: The last part decides the article: die Vorstellung → die Theatervorstellung.
+DR-00863  ausverkauft  =  aus + verkauft
+      aus- "out" خارج
+      verkauft [verkaufen] "sold" مُباع →DR-00646
+DR-00864  das Flugzeug  =  Flug + Zeug
+      der Flug "flight" رحلة طيران →DR-00309
+      das Zeug "stuff / gear" أداة / شيء
+      rule: The last part decides the article: das Zeug → das Flugzeug.
+DR-00867  benutzen  =  be + nutzen   [inseparable]
+      be- "inseparable prefix (verb takes a direct object)" بادئة غير منفصلة
+      nutzen "to use" يستخدم
+DR-00870  vermieten  =  ver + mieten   [inseparable]
+      ver- "inseparable prefix (here: to others / away)" بادئة غير منفصلة
+      mieten "to rent" يستأجر
+DR-00872  die 3-Zimmer-Wohnung  =  3 + Zimmer + Wohnung
+      3 "three" ثلاثة
+      das Zimmer "room" غرفة →DR-00082
+      die Wohnung "apartment" شقة →DR-00086
+      rule: The last part decides the article: die Wohnung → die 3-Zimmer-Wohnung.
+DR-00873  die Tiefgarage  =  tief + Garage
+      tief "deep / low" عميق / تحت الأرض
+      die Garage "garage" جراج
+      rule: The last part decides the article: die Garage → die Tiefgarage.
+DR-00874  die Innenstadt  =  innen + Stadt
+      innen "inside" في الداخل
+      die Stadt "town / city" مدينة →DR-00059
+      rule: The last part decides the article: die Stadt → die Innenstadt.
+DR-00875  der Mitbewohner  =  mit + Bewohner
+      mit "with / co-" مع
+      der Bewohner "resident" ساكن / مقيم
+      rule: The last part decides the article: der Bewohner → der Mitbewohner.
+DR-00876  die Mitbewohnerin  =  mit + Bewohnerin
+      mit "with / co-" مع
+      die Bewohnerin "resident (female)" ساكنة / مقيمة
+      rule: The last part decides the article: die Bewohnerin → die Mitbewohnerin.
+DR-00878  die Geburtstagsparty  =  Geburtstag + -s- + Party
+      der Geburtstag "birthday" عيد ميلاد →DR-00035
+      (-s-)
+      die Party "party" حفلة →DR-00397
+      rule: The last part decides the article: die Party → die Geburtstagsparty.
+DR-00886  wegkommen  =  weg + kommen   [separable]
+      weg- "away" بعيدًا
+      kommen "to come" يأتي →DR-00043
+DR-00888  abholen  =  ab + holen   [separable]
+      ab- "off / away" بعيدًا / من
+      holen "to fetch" يُحضر / يجلب
+DR-00895  der Eisschrank  =  Eis + Schrank
+      das Eis "ice" ثلج
+      der Schrank "cupboard" خزانة
+      rule: The last part decides the article: der Schrank → der Eisschrank.
+DR-00896  die Kühl-/Eisschrank-Kombination  =  Kühl + Eisschrank + Kombination
+      der Kühl [Kühlschrank] "fridge" ثلاجة →DR-00108
+      der Eisschrank "icebox / freezer" خزانة تبريد أو تجميد →DR-00895
+      die Kombination "combination" تركيبة / دمج →DR-00897
+      rule: The last part decides the article: die Kombination → die Kühl-/Eisschrank-Kombination.
+      note: "Kühl-" is short for Kühlschrank: a fridge and freezer in one unit.
+DR-00902  der Holztisch  =  Holz + Tisch
+      das Holz "wood" خشب
+      der Tisch "table" طاولة →DR-00649
+      rule: The last part decides the article: der Tisch → der Holztisch.
+DR-00904  der Klappstuhl  =  Klapp + Stuhl
+      Klapp [klappen] "folding (to fold)" طي
+      der Stuhl "chair" كرسي
+      rule: The last part decides the article: der Stuhl → der Klappstuhl.
+DR-00905  der Nachttisch  =  Nacht + Tisch
+      die Nacht "night" ليلة →DR-00981
+      der Tisch "table" طاولة →DR-00649
+      rule: The last part decides the article: der Tisch → der Nachttisch.
+DR-00906  das Kiefernholz  =  Kiefer + -n- + Holz
+      die Kiefer "pine" شجر الصنوبر
+      (-n-)
+      das Holz "wood" خشب
+      rule: The last part decides the article: das Holz → das Kiefernholz.
+DR-00912  der Neubau  =  neu + Bau
+      neu "new" جديد →DR-00109
+      der Bau "building / construction" بناء / مبنى
+      rule: The last part decides the article: der Bau → der Neubau.
+DR-00913  der Stadtrand  =  Stadt + Rand
+      die Stadt "town / city" مدينة →DR-00059
+      der Rand "edge" طرف / حافة
+      rule: The last part decides the article: der Rand → der Stadtrand.
+DR-00915  kinderlos  =  Kind + -er- + los
+      das Kind "child" طفل →DR-00232
+      (-er-)
+      los "without / -less" بدون
+DR-00916  das Ehepaar  =  Ehe + Paar
+      die Ehe "marriage" زواج
+      das Paar "couple / pair" زوج
+      rule: The last part decides the article: das Paar → das Ehepaar.
+DR-00918  der Altbau  =  alt + Bau
+      alt "old" قديم →DR-00648
+      der Bau "building / construction" بناء / مبنى
+      rule: The last part decides the article: der Bau → der Altbau.
+DR-00924  die Nebenkosten  =  neben + Kosten
+      neben "beside / extra" بجانب / إضافي
+      die Kosten "costs (plural)" تكاليف
+      rule: The last part decides the article: die Kosten → die Nebenkosten.
+      note: Costs on top of the rent: heating, water, rubbish…
+DR-00926  zweimal  =  zwei + mal
+      zwei "two" اثنان
+      mal "time(s)" مرة
+DR-00928  das Altstadtbistro  =  Altstadt + Bistro
+      die Altstadt "old town" المدينة القديمة
+      das Bistro "bistro" مطعم صغير
+      rule: The last part decides the article: das Bistro → das Altstadtbistro.
+DR-00929  das Trinkgeld  =  Trink + Geld
+      Trink [trinken] "drinking (to drink)" شرب →DR-00020
+      das Geld "money" مال →DR-00433
+      rule: The last part decides the article: das Geld → das Trinkgeld.
+DR-00934  das Fernsehgerät  =  Fernseh + Gerät
+      Fernseh [fernsehen] "TV (to watch TV)" تلفاز
+      das Gerät "device / appliance" جهاز
+      rule: The last part decides the article: das Gerät → das Fernsehgerät.
+DR-00935  die Haushaltsauflösung  =  Haushalt + -s- + Auflösung
+      der Haushalt "household" أسرة / بيت
+      (-s-)
+      die Auflösung "clearing out / dissolution" تصفية / حل
+      rule: The last part decides the article: die Auflösung → die Haushaltsauflösung.
+DR-00938  die Fernsehantenne  =  Fernseh + Antenne
+      Fernseh [fernsehen] "TV (to watch TV)" تلفاز
+      die Antenne "antenna" هوائي
+      rule: The last part decides the article: die Antenne → die Fernsehantenne.
+DR-00939  der Kombiverstärker  =  Kombi + Verstärker
+      Kombi "combination" مُركّب / مدمج
+      der Verstärker "amplifier" مُضخّم صوت
+      rule: The last part decides the article: der Verstärker → der Kombiverstärker.
+DR-00941  abgeben  =  ab + geben   [separable]
+      ab- "off / away" بعيدًا / من
+      geben "to give" يعطي →DR-00253
+DR-00945  der Farbfernseher  =  Farb + Fernseher
+      die Farb [Farbe] "colour" لون
+      der Fernseher "television set" جهاز تلفاز →DR-01002
+      rule: The last part decides the article: der Fernseher → der Farbfernseher.
+DR-00947  der Videotext  =  Video + Text
+      das Video "video" فيديو
+      der Text "text" نص →DR-00182
+      rule: The last part decides the article: der Text → der Videotext.
+DR-00949  der Ruhetag  =  Ruhe + Tag
+      die Ruhe "rest / quiet" راحة / هدوء
+      der Tag "day" يوم →DR-00388
+      rule: The last part decides the article: der Tag → der Ruhetag.
+DR-00951  der Sommerschlussverkauf  =  Sommer + Schluss + Verkauf
+      der Sommer "summer" الصيف →DR-00080
+      der Schluss "end / close" نهاية
+      der Verkauf "sale" بيع →DR-00555
+      rule: The last part decides the article: der Verkauf → der Sommerschlussverkauf.
+DR-00952  die Sommermode  =  Sommer + Mode
+      der Sommer "summer" الصيف →DR-00080
+      die Mode "fashion" موضة
+      rule: The last part decides the article: die Mode → die Sommermode.
+DR-00954  der Kaufpark  =  Kauf + Park
+      Kauf [kaufen] "buying (to buy)" شراء →DR-00163
+      der Park "park" حديقة عامة →DR-00256
+      rule: The last part decides the article: der Park → der Kaufpark.
+DR-00956  die Renovierungsarbeit  =  Renovierung + -s- + Arbeit
+      die Renovierung "renovation" تجديد / ترميم
+      (-s-)
+      die Arbeit "work / job" عمل →DR-00006
+      rule: The last part decides the article: die Arbeit → die Renovierungsarbeit.
+DR-00957  das Elefantenhaus  =  Elefant + -en- + Haus
+      der Elefant "elephant" فيل
+      (-en-)
+      das Haus "house" منزل →DR-00561
+      rule: The last part decides the article: das Haus → das Elefantenhaus.
+DR-00963  der Computerladen  =  Computer + Laden
+      der Computer "computer" حاسوب →DR-00286
+      der Laden "shop" محل →DR-00948
+      rule: The last part decides the article: der Laden → der Computerladen.
+DR-00971  der Freitagnachmittag  =  Freitag + Nachmittag
+      der Freitag "Friday" الجمعة →DR-00333
+      der Nachmittag "afternoon" بعد الظهر →DR-00413
+      rule: The last part decides the article: der Nachmittag → der Freitagnachmittag.
+DR-00972  das Kaffeetrinken  =  Kaffee + Trinken
+      der Kaffee "coffee" قهوة →DR-00005
+      das Trinken [trinken] "drinking" الشرب →DR-00020
+      rule: The last part decides the article: das Trinken → das Kaffeetrinken.
+DR-00973  übernachten  =  über + nachten   [inseparable]
+      über- "inseparable prefix (over / across)" بادئة غير منفصلة (فوق / عبر)
+      nachten [Nacht] "night (spend the night)" ليل (يقضي الليل) →DR-00981
+DR-00984  der Sonntagmorgen  =  Sonntag + Morgen
+      der Sonntag "Sunday" الأحد →DR-00156
+      der Morgen "morning" صباح →DR-00195
+      rule: The last part decides the article: der Morgen → der Sonntagmorgen.
+DR-00986  wunderschön  =  Wunder + schön
+      das Wunder "wonder" معجزة / عجيب
+      schön "beautiful / nice" جميل →DR-00175
+DR-00994  die Fotokamera  =  Foto + Kamera
+      das Foto "photo" صورة →DR-00815
+      die Kamera "camera" كاميرا →DR-00997
+      rule: The last part decides the article: die Kamera → die Fotokamera.
+DR-00995  der Fotokurs  =  Foto + Kurs
+      das Foto "photo" صورة →DR-00815
+      der Kurs "course" دورة →DR-00652
+      rule: The last part decides the article: der Kurs → der Fotokurs.
+DR-00998  die Bildbearbeitung  =  Bild + Bearbeitung
+      das Bild "picture / image" صورة
+      die Bearbeitung "editing / processing" معالجة / تعديل
+      rule: The last part decides the article: die Bearbeitung → die Bildbearbeitung.
+DR-01001  das Mobiltelefon  =  mobil + Telefon
+      mobil "mobile" متنقل
+      das Telefon "telephone" هاتف →DR-00234
+      rule: The last part decides the article: das Telefon → das Mobiltelefon.
+DR-01007  der Computerprofi  =  Computer + Profi
+      der Computer "computer" حاسوب →DR-00286
+      der Profi "pro / expert" محترف
+      rule: The last part decides the article: der Profi → der Computerprofi.
+DR-01008  der 24-h-Notdienst  =  24-h + Notdienst
+      24-h "24 hours" ٢٤ ساعة
+      der Notdienst "emergency service" خدمة الطوارئ →DR-00287
+      rule: The last part decides the article: der Notdienst → der 24-h-Notdienst.
+DR-01009  die Notrufnummer  =  Notruf + Nummer
+      der Notruf "emergency call" نداء طوارئ
+      die Nummer "number" رقم
+      rule: The last part decides the article: die Nummer → die Notrufnummer.
+DR-01010  der Computerhändler  =  Computer + Händler
+      der Computer "computer" حاسوب →DR-00286
+      der Händler "dealer" تاجر
+      rule: The last part decides the article: der Händler → der Computerhändler.
+DR-01011  die Computerlösung  =  Computer + Lösung
+      der Computer "computer" حاسوب →DR-00286
+      die Lösung "solution" حل
+      rule: The last part decides the article: die Lösung → die Computerlösung.
+DR-01015  der Firmenservice  =  Firmen + Service
+      die Firmen [Firma] "companies (plural of die Firma)" شركات →DR-01085
+      der Service "service" خدمة →DR-00319
+      rule: The last part decides the article: der Service → der Firmenservice.
+DR-01018  das Sachbuch  =  Sach + Buch
+      die Sach [Sache] "thing / matter" شيء / موضوع
+      das Buch "book" كتاب →DR-00512
+      rule: The last part decides the article: das Buch → das Sachbuch.
+DR-01019  das Kochbuch  =  Koch + Buch
+      Koch [kochen] "cooking (to cook)" طبخ →DR-00023
+      das Buch "book" كتاب →DR-00512
+      rule: The last part decides the article: das Buch → das Kochbuch.
+DR-01020  das Schulbuch  =  Schul + Buch
+      die Schul [Schule] "school" مدرسة →DR-00240
+      das Buch "book" كتاب →DR-00512
+      rule: The last part decides the article: das Buch → das Schulbuch.
+DR-01028  die Neujahrsnacht  =  Neujahr + -s- + Nacht
+      das Neujahr "New Year" رأس السنة
+      (-s-)
+      die Nacht "night" ليلة →DR-00981
+      rule: The last part decides the article: die Nacht → die Neujahrsnacht.
+DR-01031  die Kassenzeit  =  Kasse + -n- + Zeit
+      die Kasse "cash desk / till" الخزينة / شباك الدفع
+      (-n-)
+      die Zeit "time" وقت →DR-00041
+      rule: The last part decides the article: die Zeit → die Kassenzeit.
+DR-01038  aufhören  =  auf + hören   [separable]
+      auf- "up / on" فوق / إلى أعلى
+      hören "to hear / listen" يسمع / يستمع →DR-00402
+      note: The parts don't add up: auf + hören ("to hear") means "to stop". Der Regen hört auf.
+DR-01040  die Wetterzentrale  =  Wetter + Zentrale
+      das Wetter "weather" الطقس →DR-01073
+      die Zentrale "headquarters / centre" مركز رئيسي
+      rule: The last part decides the article: die Zentrale → die Wetterzentrale.
+DR-01041  die Wetterinfo  =  Wetter + Info
+      das Wetter "weather" الطقس →DR-01073
+      die Info "information" معلومة →DR-00621
+      rule: The last part decides the article: die Info → die Wetterinfo.
+DR-01042  das Mittelmeer  =  Mittel + Meer
+      das Mittel "means / substance" وسيلة / مادة
+      das Meer "sea" بحر
+      rule: The last part decides the article: das Meer → das Mittelmeer.
+DR-01043  die Urlaubszeit  =  Urlaub + -s- + Zeit
+      der Urlaub "holiday / vacation" إجازة →DR-00054
+      (-s-)
+      die Zeit "time" وقت →DR-00041
+      rule: The last part decides the article: die Zeit → die Urlaubszeit.
+DR-01044  das Flugticket  =  Flug + Ticket
+      der Flug "flight" رحلة طيران →DR-00309
+      das Ticket "ticket" تذكرة →DR-00442
+      rule: The last part decides the article: das Ticket → das Flugticket.
+DR-01045  die Pauschalreise  =  pauschal + Reise
+      pauschal "all-inclusive / flat-rate" شامل / إجمالي
+      die Reise "trip / journey" رحلة →DR-00715
+      rule: The last part decides the article: die Reise → die Pauschalreise.
+DR-01046  die Sprachreise  =  Sprach + Reise
+      die Sprach [Sprache] "language" لغة →DR-00710
+      die Reise "trip / journey" رحلة →DR-00715
+      rule: The last part decides the article: die Reise → die Sprachreise.
+DR-01047  die Studienreise  =  Studien + Reise
+      das Studien [Studium] "studies" دراسة جامعية
+      die Reise "trip / journey" رحلة →DR-00715
+      rule: The last part decides the article: die Reise → die Studienreise.
+DR-01048  die Abenteuerreise  =  Abenteuer + Reise
+      das Abenteuer "adventure" مغامرة
+      die Reise "trip / journey" رحلة →DR-00715
+      rule: The last part decides the article: die Reise → die Abenteuerreise.
+DR-01049  die Ticketbestellung  =  Ticket + Bestellung
+      das Ticket "ticket" تذكرة →DR-00442
+      die Bestellung "order" طلب / حجز
+      rule: The last part decides the article: die Bestellung → die Ticketbestellung.
+DR-01050  weltweit  =  Welt + weit
+      die Welt "world" عالم
+      weit "wide" واسع / بعيد
+DR-01051  der Fußballspieler  =  Fußball + Spieler
+      der Fußball "football / soccer" كرة القدم / كرة للعب →DR-01080
+      der Spieler "player" لاعب →DR-01081
+      rule: The last part decides the article: der Spieler → der Fußballspieler.
+DR-01054  der Spielbericht  =  Spiel + Bericht
+      das Spiel "game / play" لعب / مباراة
+      der Bericht "report" تقرير
+      rule: The last part decides the article: der Bericht → der Spielbericht.
+DR-01055  das Länderspiel  =  Länder + Spiel
+      die Länder [Land] "countries (plural of das Land)" دول →DR-01074
+      das Spiel "game / play" لعب / مباراة
+      rule: The last part decides the article: das Spiel → das Länderspiel.
+DR-01058  umsteigen  =  um + steigen   [separable]
+      um- "around / change" حول / تغيير
+      steigen "to climb / get on" يصعد / يركب
+DR-01059  der Zeitungsladen  =  Zeitung + -s- + Laden
+      die Zeitung "newspaper" جريدة →DR-00784
+      (-s-)
+      der Laden "shop" محل →DR-00948
+      rule: The last part decides the article: der Laden → der Zeitungsladen.
+DR-01063  der Samstagmorgen  =  Samstag + Morgen
+      der Samstag "Saturday" السبت →DR-00016
+      der Morgen "morning" صباح →DR-00195
+      rule: The last part decides the article: der Morgen → der Samstagmorgen.
+DR-01064  weiterfliegen  =  weiter + fliegen   [separable]
+      weiter- "further / onward" إلى الأمام / مواصلة
+      fliegen "to fly" يطير / يسافر بالطائرة →DR-00665
+DR-01066  anbieten  =  an + bieten   [separable]
+      an- "on / at / to" على / إلى
+      bieten "to offer" يقدم / يوفر →DR-00269
+DR-01075  die Bahnreise  =  Bahn + Reise
+      die Bahn "railway / train" قطار / سكة حديد →DR-00314
+      die Reise "trip / journey" رحلة →DR-00715
+      rule: The last part decides the article: die Reise → die Bahnreise.
+DR-01076  die Busreise  =  Bus + Reise
+      der Bus "bus" حافلة →DR-00313
+      die Reise "trip / journey" رحلة →DR-00715
+      rule: The last part decides the article: die Reise → die Busreise.
+DR-01077  die Flugreise  =  Flug + Reise
+      der Flug "flight" رحلة طيران →DR-00309
+      die Reise "trip / journey" رحلة →DR-00715
+      rule: The last part decides the article: die Reise → die Flugreise.
+DR-01078  die Bundesliga  =  Bund + -es- + Liga
+      der Bund "federation" اتحاد
+      (-es-)
+      die Liga "league" دوري
+      rule: The last part decides the article: die Liga → die Bundesliga.
+DR-01079  das Fußballspiel  =  Fußball + Spiel
+      der Fußball "football / soccer" كرة القدم / كرة للعب →DR-01080
+      das Spiel "game / play" لعب / مباراة
+      rule: The last part decides the article: das Spiel → das Fußballspiel.
+DR-01080  der Fußball  =  Fuß + Ball
+      der Fuß "foot" قدم
+      der Ball "ball" كرة
+      rule: The last part decides the article: der Ball → der Fußball.
+DR-01084  das Krankenhaus  =  krank + -en- + Haus
+      krank "sick" مريض →DR-00546
+      (-en-)
+      das Haus "house" منزل →DR-00561
+      rule: The last part decides the article: das Haus → das Krankenhaus.
+DR-01091  der Dienstagabend  =  Dienstag + Abend
+      der Dienstag "Tuesday" الثلاثاء →DR-00215
+      der Abend "evening" مساء →DR-00566
+      rule: The last part decides the article: der Abend → der Dienstagabend.
+DR-01093  das Spezialitätenrestaurant  =  Spezialität + -en- + Restaurant
+      die Spezialität "speciality" تخصص / طبق مميز →DR-00069
+      (-en-)
+      das Restaurant "restaurant" مطعم →DR-00065
+      rule: The last part decides the article: das Restaurant → das Spezialitätenrestaurant.
+DR-01098  die Liegewiese  =  Liege + Wiese
+      Liege [liegen] "lying (to lie)" استلقاء
+      die Wiese "meadow / lawn" مرج / عشب
+      rule: The last part decides the article: die Wiese → die Liegewiese.

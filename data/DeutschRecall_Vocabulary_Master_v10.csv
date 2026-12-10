@@ -1,0 +1,1103 @@
+﻿id,lemma,article,plural,part_of_speech,arabic,english,example_de,level,sources,review_status,priority
+DR-00001,Frühstück,das,Frühstücke,noun,إفطار,breakfast,Zum Frühstück esse ich Brot.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 4 / Q14,unassessed,normal
+DR-00002,Brötchen,das,Brötchen,noun,خبز صغير,bread roll,Ich kaufe zwei Brötchen.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 6 / Q15,unassessed,normal
+DR-00003,Käse,der,Käse,noun,جبن,cheese,Ich esse Brot mit Käse.,A1,A1 Lesen Test 1 / Q1-3,unassessed,normal
+DR-00004,Tee,der,Tees,noun,شاي,tea,Morgens trinke ich Tee.,A1,A1 Lesen Test 1 / Q1-3,unassessed,normal
+DR-00005,Kaffee,der,Kaffees,noun,قهوة,coffee,Ich mag keinen Kaffee.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 2 / Q1-3; A1 Lesen Test 4 / Q15; A1 Lesen Test 8 / Q1-2,unassessed,normal
+DR-00006,Arbeit,die,Arbeiten,noun,عمل,work / job,Ich gehe zur Arbeit.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 1 / Q9; A1 Lesen Test 3 / Q9; A1 Lesen Test 4 / Q9; A1 Lesen Test 5 / Q9,unassessed,normal
+DR-00007,Büro,das,Büros,noun,مكتب,office,Sie arbeitet im Büro.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 5 / Q7,unassessed,normal
+DR-00008,Mittagspause,die,Mittagspausen,noun,استراحة الغداء,lunch break,In der Mittagspause esse ich etwas.,A1,A1 Lesen Test 1 / Q1-3,unassessed,normal
+DR-00009,Suppe,die,Suppen,noun,حساء,soup,Heute esse ich eine Suppe.,A1,A1 Lesen Test 1 / Q1-3,unassessed,normal
+DR-00010,Wasser,das,,noun,ماء,water,Ich trinke Wasser.,A1,A1 Lesen Test 1 / Q1-3,unassessed,normal
+DR-00011,Saft,der,Säfte,noun,عصير,juice,Möchtest du einen Saft?,A1,A1 Lesen Test 1 / Q1-3,unassessed,normal
+DR-00012,Abendessen,das,Abendessen,noun,عشاء,dinner,Das Abendessen ist um sieben.,A1,A1 Lesen Test 1 / Q1-3,unassessed,normal
+DR-00013,Brot,das,Brote,noun,خبز,bread,Wir kaufen Brot.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 3 / Q15; A1 Lesen Test 5 / Q13,unassessed,normal
+DR-00014,Wurst,die,Würste,noun,نقانق,sausage,Er isst Brot mit Wurst.,A1,A1 Lesen Test 1 / Q1-3,unassessed,normal
+DR-00015,Wochenende,das,Wochenenden,noun,عطلة نهاية الأسبوع,weekend,Am Wochenende koche ich gern.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 1 / Q4-5; A1 Lesen Test 2 / Q4-5; A1 Lesen Test 2 / Q9; A1 Lesen Test 3 / Q1-2; A1 Lesen Test 3 / Q9; A1 Lesen Test 4 / Q12; A1 Lesen Test 7 / Q3-5; A1 Lesen Test 7 / Q9; A1 Lesen Test 9 / Q3-5; A1 Lesen Test 10 / Q13,unassessed,normal
+DR-00016,Samstag,der,Samstage,noun,السبت,Saturday,Am Samstag habe ich frei.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 1 / Q4-5; A1 Lesen Test 2 / Q8; A1 Lesen Test 2 / Q14; A1 Lesen Test 3 / Q1-2; A1 Lesen Test 4 / Q1-2; A1 Lesen Test 6 / Q13; A1 Lesen Test 8 / Q11; A1 Lesen Test 9 / Q7; A1 Lesen Test 9 / Q14; A1 Lesen Test 10 / Q3-5; A1 Lesen Test 10 / Q13,unassessed,normal
+DR-00017,Fisch,der,Fische,noun,سمك,fish,Wir essen heute Fisch.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 1 / Q7; A1 Lesen Test 3 / Q7,unassessed,normal
+DR-00018,Gemüse,das,,noun,خضروات,vegetables,Ich kaufe frisches Gemüse.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 2 / Q15; A1 Lesen Test 9 / Q15,unassessed,normal
+DR-00019,essen,,,verb,يأكل,to eat,Ich esse eine Suppe.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 1 / Q7; A1 Lesen Test 2 / Q1-3; A1 Lesen Test 2 / Q8; A1 Lesen Test 2 / Q14; A1 Lesen Test 3 / Q6; A1 Lesen Test 3 / Q7; A1 Lesen Test 4 / Q8; A1 Lesen Test 5 / Q1-2; A1 Lesen Test 6 / Q15; A1 Lesen Test 9 / Q14; A1 Lesen Test 10 / Q9,unassessed,normal
+DR-00020,trinken,,,verb,يشرب,to drink,Sie trinkt Tee.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 2 / Q1-3; A1 Lesen Test 2 / Q14; A1 Lesen Test 3 / Q6; A1 Lesen Test 9 / Q14; A1 Lesen Test 10 / Q9,unassessed,normal
+DR-00021,mögen,,,verb,يحب,to like,Ich mag Käse.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 7 / Q1-2; A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00022,arbeiten,,,verb,يعمل,to work,Er arbeitet im Büro.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 1 / Q4-5; A1 Lesen Test 2 / Q1-3; A1 Lesen Test 2 / Q4-5; A1 Lesen Test 3 / Q9; A1 Lesen Test 5 / Q9; A1 Lesen Test 7 / Q3-5; A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00023,kochen,,,verb,يطبخ,to cook,Wir kochen heute zusammen.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 1 / Q10; A1 Lesen Test 4 / Q8; A1 Lesen Test 9 / Q10,unassessed,normal
+DR-00024,frühstücken,,,verb,يتناول الإفطار,to have breakfast,Ich frühstücke zu Hause.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 4 / Q14,unassessed,normal
+DR-00025,gern,,,adverb,بسرور / يحب أن,gladly / like to,Ich lese gern.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 1 / Q8; A1 Lesen Test 1 / Beispiel Teil 3; A1 Lesen Test 2 / Q1-3; A1 Lesen Test 4 / Q1-2; A1 Lesen Test 4 / Q3-5; A1 Lesen Test 4 / Q7; A1 Lesen Test 4 / Q15; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00026,meistens,,,adverb,غالبًا,usually / mostly,Mittags esse ich meistens warm.,A1,A1 Lesen Test 1 / Q1-3,unassessed,normal
+DR-00027,mittags,,,adverb,وقت الظهر,at midday,Mittags habe ich Pause.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 5 / Q15,unassessed,normal
+DR-00028,warm,,,adjective,دافئ / ساخن,warm / hot,Die Suppe ist warm.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 6 / Q15,unassessed,normal
+DR-00029,frisch,,,adjective,طازج,fresh,Das Gemüse ist frisch.,A1,A1 Lesen Test 1 / Q1-3,unassessed,normal
+DR-00030,nächste Woche,,,expression,الأسبوع القادم,next week,Wir treffen uns nächste Woche.,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00031,am nächsten Samstag,,,expression,يوم السبت القادم,next Saturday,Am nächsten Samstag fahre ich nach Berlin.,A1,A1 Lesen Test 1 / Q1-3,unassessed,normal
+DR-00032,es gibt,,,expression,يوجد / هناك,there is / there are,Hier gibt es viele Angebote.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 1 / Q8; A1 Lesen Test 1 / Q11; A1 Lesen Test 4 / Q1-2; A1 Lesen Test 4 / Q12; A1 Lesen Test 5 / Q9; A1 Lesen Test 7 / Q13; A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00033,zur Arbeit gehen,,,expression,يذهب إلى العمل,to go to work,Ich gehe um sieben zur Arbeit.,A1,A1 Lesen Test 1 / Q1-3,unassessed,normal
+DR-00034,Einladung,die,Einladungen,noun,دعوة,invitation,Danke für deine Einladung.,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 7 / Q1-2,unassessed,normal
+DR-00035,Geburtstag,der,Geburtstage,noun,عيد ميلاد,birthday,Wann hast du Geburtstag?,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 3 / Q1-2; A1 Lesen Test 7 / Q1-2; A1 Lesen Test 8 / Q1-2,unassessed,normal
+DR-00036,Samstagabend,der,Samstagabende,noun,مساء السبت,Saturday evening,Am Samstagabend bin ich zu Hause.,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 4 / Q12; A1 Lesen Test 5 / Q3-5,unassessed,normal
+DR-00037,Kongress,der,Kongresse,noun,مؤتمر,conference / congress,Ich fahre zu einem Kongress.,A1,A1 Lesen Test 1 / Q4-5,unassessed,normal
+DR-00038,Sonntagmittag,der,Sonntagmittage,noun,ظهر الأحد,Sunday noon,Ich bin Sonntagmittag zurück.,A1,A1 Lesen Test 1 / Q4-5,unassessed,normal
+DR-00039,Geschenk,das,Geschenke,noun,هدية,gift,Ich kaufe ein Geschenk.,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 1 / Q14; A1 Lesen Test 7 / Q1-2,unassessed,normal
+DR-00040,Woche,die,Wochen,noun,أسبوع,week,Eine Woche hat sieben Tage.,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 1 / Q15; A1 Lesen Test 2 / Q11; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 7 / Q8; A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00041,Zeit,die,Zeiten,noun,وقت,time,Hast du heute Zeit?,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 3 / Q8; A1 Lesen Test 4 / Q3-5; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 10 / Q10,unassessed,normal
+DR-00042,leider,,,adverb,للأسف,unfortunately,Leider kann ich nicht kommen.,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 4 / Q13; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 7 / Q13,unassessed,normal
+DR-00043,kommen,,,verb,يأتي,to come,Kommst du am Samstag?,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 2 / Q1-3; A1 Lesen Test 2 / Q10; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 3 / Q10; A1 Lesen Test 4 / Q1-2; A1 Lesen Test 4 / Q3-5; A1 Lesen Test 4 / Q6; A1 Lesen Test 4 / Q12; A1 Lesen Test 4 / Q15; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 7 / Q1-2; A1 Lesen Test 8 / Q1-2; A1 Lesen Test 8 / Q3-5; A1 Lesen Test 9 / Q1-2; A1 Lesen Test 10 / Q1-2,unassessed,normal
+DR-00044,erst,,,adverb,ليس قبل / فقط عند,not until,Ich komme erst am Sonntag zurück.,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 5 / Q1-2; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 8 / Q3-5,unassessed,normal
+DR-00045,zurück,,,adverb,عائدًا,back,Ich bin morgen zurück.,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 3 / Q1-2; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00046,vielleicht,,,adverb,ربما,perhaps / maybe,Vielleicht komme ich morgen.,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 3 / Q1-2; A1 Lesen Test 4 / Q1-2,unassessed,normal
+DR-00047,sich treffen,,,verb,يلتقي,to meet,Wir treffen uns am Samstag.,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 3 / Q1-2; A1 Lesen Test 6 / Q1-2,unassessed,normal
+DR-00048,feiern,,,verb,يحتفل,to celebrate,Wir feiern meinen Geburtstag.,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 4 / Q1-2; A1 Lesen Test 4 / Q12; A1 Lesen Test 7 / Q1-2; A1 Lesen Test 8 / Q7; A1 Lesen Test 9 / Q1-2,unassessed,normal
+DR-00049,vielen Dank für,,,expression,شكرًا جزيلًا على,many thanks for,Vielen Dank für deine Hilfe.,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 7 / Q1-2; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00050,keine Zeit haben,,,expression,ليس لديه وقت,to have no time,Ich habe heute keine Zeit.,A1,A1 Lesen Test 1 / Q4-5,unassessed,normal
+DR-00051,bis nächste Woche,,,expression,إلى الأسبوع القادم,see you next week,Tschüss und bis nächste Woche!,A1,A1 Lesen Test 1 / Q4-5,unassessed,normal
+DR-00052,Information,die,Informationen,noun,معلومة,information,Ich suche Informationen über Berlin.,A1,A1 Lesen Test 1 / Q6; A1 Lesen Test 2 / Q7; A1 Lesen Test 4 / Q6; A1 Lesen Test 4 / Q7; A1 Lesen Test 4 / Q13; A1 Lesen Test 5 / Q6; A1 Lesen Test 5 / Q7; A1 Lesen Test 5 / Q8; A1 Lesen Test 5 / Q9; A1 Lesen Test 7 / Q3-5; A1 Lesen Test 7 / Q7; A1 Lesen Test 7 / Q9; A1 Lesen Test 7 / Q10; A1 Lesen Test 9 / Q9; A1 Lesen Test 9 / Q10; A1 Lesen Test 10 / Q3-5; A1 Lesen Test 10 / Q8; A1 Lesen Test 10 / Q9,unassessed,normal
+DR-00053,Outdoor-Laden,der,Outdoor-Läden,noun,متجر معدات الأنشطة الخارجية,outdoor equipment shop,Der Outdoor-Laden verkauft Rucksäcke.,A1,A1 Lesen Test 1 / Q6,unassessed,normal
+DR-00054,Urlaub,der,Urlaube,noun,إجازة,holiday / vacation,Wir machen im Sommer Urlaub.,A1,A1 Lesen Test 1 / Q6; A1 Lesen Test 2 / Q11; A1 Lesen Test 2 / Q12; A1 Lesen Test 7 / Q11; A1 Lesen Test 10 / Q9; A1 Lesen Test 10 / Q11,unassessed,normal
+DR-00055,Campingsachen,die,Campingsachen,plural noun,أغراض التخييم,camping gear,Wir kaufen Campingsachen.,A1,A1 Lesen Test 1 / Q6,unassessed,normal
+DR-00056,Schlafsack,der,Schlafsäcke,noun,كيس نوم,sleeping bag,Ich brauche einen Schlafsack.,A1,A1 Lesen Test 1 / Q6,unassessed,normal
+DR-00057,Rucksack,der,Rucksäcke,noun,حقيبة ظهر,backpack,Mein Rucksack ist schwer.,A1,A1 Lesen Test 1 / Q6,unassessed,normal
+DR-00058,Fahrrad,das,Fahrräder,noun,دراجة,bicycle,Ich fahre mit dem Fahrrad.,A1,A1 Lesen Test 1 / Q6; A1 Lesen Test 1 / Q12; A1 Lesen Test 4 / Q7; A1 Lesen Test 4 / Q10,unassessed,normal
+DR-00059,Stadt,die,Städte,noun,مدينة,city,Berlin ist eine große Stadt.,A1,A1 Lesen Test 1 / Q6; A1 Lesen Test 2 / Q10; A1 Lesen Test 3 / Q10; A1 Lesen Test 4 / Q6; A1 Lesen Test 4 / Q7; A1 Lesen Test 4 / Q8; A1 Lesen Test 4 / Q9; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 10 / Q6; A1 Lesen Test 10 / Q9,unassessed,normal
+DR-00060,Hotel,das,Hotels,noun,فندق,hotel,Wir suchen ein Hotel.,A1,A1 Lesen Test 1 / Q6; A1 Lesen Test 4 / Q7; A1 Lesen Test 5 / Q8; A1 Lesen Test 6 / Q9; A1 Lesen Test 7 / Q10; A1 Lesen Test 9 / Q1-2; A1 Lesen Test 9 / Q3-5; A1 Lesen Test 10 / Q1-2; A1 Lesen Test 10 / Q3-5; A1 Lesen Test 10 / Q9,unassessed,normal
+DR-00061,Sehenswürdigkeit,die,Sehenswürdigkeiten,noun,معلم سياحي,tourist attraction,Die Stadt hat viele Sehenswürdigkeiten.,A1,A1 Lesen Test 1 / Q6; A1 Lesen Test 7 / Q10; A1 Lesen Test 10 / Q9,unassessed,normal
+DR-00062,suchen,,,verb,يبحث عن,to look for,Ich suche eine Wohnung.,A1,A1 Lesen Test 1 / Q6; A1 Lesen Test 1 / Q8; A1 Lesen Test 1 / Q9; A1 Lesen Test 1 / Q10; A1 Lesen Test 1 / Q11; A1 Lesen Test 1 / Beispiel Teil 3; A1 Lesen Test 2 / Q6; A1 Lesen Test 2 / Q7; A1 Lesen Test 3 / Q9; A1 Lesen Test 4 / Q6; A1 Lesen Test 4 / Q7; A1 Lesen Test 4 / Q8; A1 Lesen Test 4 / Q9; A1 Lesen Test 4 / Q10; A1 Lesen Test 5 / Q7; A1 Lesen Test 6 / Q6; A1 Lesen Test 6 / Q9; A1 Lesen Test 7 / Q7; A1 Lesen Test 7 / Q10; A1 Lesen Test 8 / Q8; A1 Lesen Test 8 / Q10; A1 Lesen Test 9 / Q9; A1 Lesen Test 10 / Q6; A1 Lesen Test 10 / Q8,unassessed,normal
+DR-00063,klicken auf,,,verb,يضغط على,to click on,Klicken Sie auf das Bild.,A1,A1 Lesen Test 1 / Q6,unassessed,normal
+DR-00064,was ist los?,,,expression,ماذا يحدث؟ / ما الفعاليات؟,what is happening? / what's on?,Was ist heute in Berlin los?,A1,A1 Lesen Test 1 / Q6,unassessed,normal
+DR-00065,Restaurant,das,Restaurants,noun,مطعم,restaurant,Wir essen im Restaurant.,A1,A1 Lesen Test 1 / Q7; A1 Lesen Test 1 / Beispiel Teil 3; A1 Lesen Test 2 / Q4-5; A1 Lesen Test 2 / Q7; A1 Lesen Test 3 / Q6; A1 Lesen Test 3 / Q7; A1 Lesen Test 3 / Q11; A1 Lesen Test 4 / Q3-5; A1 Lesen Test 4 / Q8; A1 Lesen Test 7 / Q11; A1 Lesen Test 9 / Q1-2; A1 Lesen Test 9 / Q9; A1 Lesen Test 10 / Q14,unassessed,normal
+DR-00066,Atmosphäre,die,Atmosphären,noun,أجواء,atmosphere,Das Restaurant hat eine angenehme Atmosphäre.,A1,A1 Lesen Test 1 / Q7; A1 Lesen Test 3 / Q7,unassessed,normal
+DR-00067,angenehm,,,adjective,مريح / لطيف,pleasant,Die Atmosphäre ist angenehm.,A1,A1 Lesen Test 1 / Q7; A1 Lesen Test 3 / Q7,unassessed,normal
+DR-00068,Fleisch,das,,noun,لحم,meat,Ich esse kein Fleisch.,A1,A1 Lesen Test 1 / Q7,unassessed,normal
+DR-00069,Spezialität,die,Spezialitäten,noun,طبق مميز / اختصاص,specialty,Fisch ist hier eine Spezialität.,A1,A1 Lesen Test 1 / Q7; A1 Lesen Test 10 / Q14,unassessed,normal
+DR-00070,Fleischspezialität,die,Fleischspezialitäten,noun,طبق لحوم مميز,meat specialty,Hier gibt es Fleischspezialitäten.,A1,A1 Lesen Test 1 / Q7; A1 Lesen Test 3 / Q7,unassessed,normal
+DR-00071,Fischspezialität,die,Fischspezialitäten,noun,طبق سمك مميز,fish specialty,Wir probieren eine Fischspezialität.,A1,A1 Lesen Test 1 / Q7; A1 Lesen Test 3 / Q7,unassessed,normal
+DR-00072,Mittelmeerraum,der,,noun,منطقة البحر المتوسط,Mediterranean region,Das Essen kommt aus dem Mittelmeerraum.,A1,A1 Lesen Test 1 / Q7,unassessed,normal
+DR-00073,Öffnungszeit,die,Öffnungszeiten,noun,موعد العمل / الفتح,opening hours,Wie sind die Öffnungszeiten?,A1,A1 Lesen Test 1 / Q7; A1 Lesen Test 3 / Q6; A1 Lesen Test 3 / Q7; A1 Lesen Test 3 / Q12; A1 Lesen Test 4 / Q10; A1 Lesen Test 4 / Q14; A1 Lesen Test 6 / Q12; A1 Lesen Test 8 / Q11,unassessed,normal
+DR-00074,täglich,,,adverb,يوميًا,daily,Das Geschäft ist täglich geöffnet.,A1,A1 Lesen Test 1 / Q7; A1 Lesen Test 2 / Q9; A1 Lesen Test 3 / Q6; A1 Lesen Test 3 / Q7; A1 Lesen Test 4 / Q9; A1 Lesen Test 4 / Q10; A1 Lesen Test 4 / Q14,unassessed,normal
+DR-00075,Lebensmittel,das,Lebensmittel,noun,مادة غذائية,food / groceries,Wir kaufen Lebensmittel.,A1,A1 Lesen Test 1 / Q7,unassessed,normal
+DR-00076,Lebensmittelimport,der,Lebensmittelimporte,noun,استيراد الأغذية,food import,Die Firma ist im Lebensmittelimport tätig.,A1,A1 Lesen Test 1 / Q7; A1 Lesen Test 3 / Q7,unassessed,normal
+DR-00077,Meeresfrüchte,die,Meeresfrüchte,plural noun,مأكولات بحرية,seafood,Ich esse gern Meeresfrüchte.,A1,A1 Lesen Test 1 / Q7; A1 Lesen Test 3 / Q7,unassessed,normal
+DR-00078,online,,,adverb,عبر الإنترنت,online,Ich bestelle online.,A1,A1 Lesen Test 1 / Q7; A1 Lesen Test 3 / Q7; A1 Lesen Test 4 / Q6; A1 Lesen Test 4 / Q9; A1 Lesen Test 7 / Q6,unassessed,normal
+DR-00079,bestellen,,,verb,يطلب,to order,Wir bestellen Fisch.,A1,A1 Lesen Test 1 / Q7; A1 Lesen Test 3 / Q7; A1 Lesen Test 7 / Q6; A1 Lesen Test 9 / Q6,unassessed,normal
+DR-00080,Sommer,der,Sommer,noun,الصيف,summer,Im Sommer mache ich Urlaub.,A1,A1 Lesen Test 1 / Q8,unassessed,normal
+DR-00081,Deutschkurs,der,Deutschkurse,noun,دورة لغة ألمانية,German course,Ich mache einen Deutschkurs.,A1,A1 Lesen Test 1 / Q8; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00082,Zimmer,das,Zimmer,noun,غرفة,room,Ich suche ein billiges Zimmer.,A1,A1 Lesen Test 1 / Q8; A1 Lesen Test 2 / Q1-3; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 7 / Q15,unassessed,normal
+DR-00083,billig,,,adjective,رخيص,cheap,Das Zimmer ist billig.,A1,A1 Lesen Test 1 / Q8; A1 Lesen Test 8 / Q10; A1 Lesen Test 8 / Q12,unassessed,normal
+DR-00084,günstig,,,adjective,بسعر مناسب,inexpensive / affordable,Die Wohnung ist günstig.,A1,A1 Lesen Test 1 / Q8; A1 Lesen Test 1 / Q10; A1 Lesen Test 2 / Q9; A1 Lesen Test 2 / Q10; A1 Lesen Test 3 / Q6; A1 Lesen Test 3 / Q10; A1 Lesen Test 6 / Q8; A1 Lesen Test 6 / Q9; A1 Lesen Test 8 / Q10; A1 Lesen Test 9 / Q6,unassessed,normal
+DR-00085,supergünstig,,,adjective,رخيص جدًا,very inexpensive,Das Angebot ist supergünstig.,A1,A1 Lesen Test 1 / Q8,unassessed,normal
+DR-00086,Wohnung,die,Wohnungen,noun,شقة,apartment,Wir suchen eine Wohnung.,A1,A1 Lesen Test 1 / Q8; A1 Lesen Test 2 / Q1-3; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 6 / Q6; A1 Lesen Test 7 / Q7; A1 Lesen Test 7 / Q15; A1 Lesen Test 8 / Q1-2; A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00087,Einzimmerwohnung,die,Einzimmerwohnungen,noun,شقة من غرفة واحدة,one-room apartment,Sie mietet eine Einzimmerwohnung.,A1,A1 Lesen Test 1 / Q8,unassessed,normal
+DR-00088,Apartment,das,Apartments,noun,شقة,apartment,Das Apartment ist möbliert.,A1,A1 Lesen Test 1 / Q8,unassessed,normal
+DR-00089,überall,,,adverb,في كل مكان,everywhere,Die Firma hat überall Filialen.,A1,A1 Lesen Test 1 / Q8,unassessed,normal
+DR-00090,Angebot,das,Angebote,noun,عرض,offer / deal,Das ist ein gutes Angebot.,A1,A1 Lesen Test 1 / Q8; A1 Lesen Test 1 / Q10; A1 Lesen Test 5 / Q7; A1 Lesen Test 6 / Q8; A1 Lesen Test 7 / Q7; A1 Lesen Test 10 / Q7; A1 Lesen Test 10 / Q10,unassessed,normal
+DR-00091,Monat,der,Monate,noun,شهر,month,Ich bleibe einen Monat hier.,A1,A1 Lesen Test 1 / Q8; A1 Lesen Test 2 / Q1-3,unassessed,normal
+DR-00092,jeden Monat,,,expression,كل شهر,every month,Jeden Monat gibt es neue Angebote.,A1,A1 Lesen Test 1 / Q8,unassessed,normal
+DR-00093,dringend,,,adverb,بشكل عاجل,urgently,Ich suche dringend ein Zimmer.,A1,A1 Lesen Test 1 / Q8,unassessed,normal
+DR-00094,möbliert,,,adjective,مفروش,furnished,Die Wohnung ist möbliert.,A1,A1 Lesen Test 1 / Q8,unassessed,normal
+DR-00095,anrufen,,,verb,يتصل هاتفيًا,to call,Rufen Sie mich bitte an.,A1,A1 Lesen Test 1 / Q8; A1 Lesen Test 3 / Q1-2; A1 Lesen Test 4 / Q3-5; A1 Lesen Test 5 / Q1-2; A1 Lesen Test 5 / Q10; A1 Lesen Test 6 / Q13; A1 Lesen Test 7 / Q3-5; A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00096,Auto,das,Autos,noun,سيارة,car,Er fährt mit dem Auto.,A1,A1 Lesen Test 1 / Q9; A1 Lesen Test 2 / Q10; A1 Lesen Test 6 / Q11,unassessed,normal
+DR-00097,Auto fahren,,,expression,يقود سيارة,to drive a car,Ich kann Auto fahren.,A1,A1 Lesen Test 1 / Q9,unassessed,normal
+DR-00098,Fahrer,der,Fahrer,noun,سائق,driver,Die Firma sucht einen Fahrer.,A1,A1 Lesen Test 1 / Q9; A1 Lesen Test 3 / Q9,unassessed,normal
+DR-00099,Auslieferung,die,Auslieferungen,noun,توصيل / تسليم,delivery,Er arbeitet in der Auslieferung.,A1,A1 Lesen Test 1 / Q9,unassessed,normal
+DR-00100,Pizza,die,Pizzen,noun,بيتزا,pizza,Wir bestellen zwei Pizzen.,A1,A1 Lesen Test 1 / Q9,unassessed,normal
+DR-00101,Getränk,das,Getränke,noun,مشروب,beverage / drink,Möchten Sie ein Getränk?,A1,A1 Lesen Test 1 / Q9; A1 Lesen Test 2 / Q8; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 3 / Q11; A1 Lesen Test 4 / Q12; A1 Lesen Test 6 / Q15; A1 Lesen Test 9 / Q7,unassessed,normal
+DR-00102,ab sofort,,,expression,بدءًا من الآن / فورًا,effective immediately,Wir suchen ab sofort Mitarbeiter.,A1,A1 Lesen Test 1 / Q9; A1 Lesen Test 1 / Q11; A1 Lesen Test 1 / Q15; A1 Lesen Test 2 / Q15; A1 Lesen Test 5 / Q13; A1 Lesen Test 8 / Q8; A1 Lesen Test 8 / Q14; A1 Lesen Test 9 / Q15,unassessed,normal
+DR-00103,Verkäufer,der,Verkäufer,noun,بائع,sales assistant,Der Verkäufer hilft mir.,A1,A1 Lesen Test 1 / Q9; A1 Lesen Test 3 / Q9,unassessed,normal
+DR-00104,Verkäuferin,die,Verkäuferinnen,noun,بائعة,sales assistant,Sie arbeitet als Verkäuferin.,A1,A1 Lesen Test 1 / Q9; A1 Lesen Test 3 / Q9,unassessed,normal
+DR-00105,Arbeitszeit,die,Arbeitszeiten,noun,وقت / ساعات العمل,working hours,Meine Arbeitszeiten sind flexibel.,A1,A1 Lesen Test 1 / Q9; A1 Lesen Test 1 / Beispiel Teil 3; A1 Lesen Test 3 / Q9,unassessed,normal
+DR-00106,flexibel,,,adjective,مرن,flexible,Die Arbeitszeiten sind flexibel.,A1,A1 Lesen Test 1 / Q9; A1 Lesen Test 3 / Q9; A1 Lesen Test 7 / Q3-5; A1 Lesen Test 7 / Q12,unassessed,normal
+DR-00107,Bezahlung,die,Bezahlungen,noun,أجر / دفع,pay / payment,Die Bezahlung ist gut.,A1,A1 Lesen Test 1 / Q9; A1 Lesen Test 3 / Q9,unassessed,normal
+DR-00108,Kühlschrank,der,Kühlschränke,noun,ثلاجة,refrigerator,Der Kühlschrank kostet 250 Euro.,A1,A1 Lesen Test 1 / Q10; A1 Lesen Test 8 / Q6,unassessed,normal
+DR-00109,neu,,,adjective,جديد,new,Ich brauche einen neuen Kühlschrank.,A1,A1 Lesen Test 1 / Q10; A1 Lesen Test 2 / Q4-5; A1 Lesen Test 2 / Q9; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 4 / Q9; A1 Lesen Test 4 / Q14; A1 Lesen Test 5 / Q7; A1 Lesen Test 5 / Q8; A1 Lesen Test 6 / Q8; A1 Lesen Test 6 / Q14; A1 Lesen Test 7 / Q9; A1 Lesen Test 9 / Q6; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00110,kosten,,,verb,يكلّف,to cost,Wie viel kostet das?,A1,A1 Lesen Test 1 / Q10; A1 Lesen Test 3 / Q11; A1 Lesen Test 7 / Q12; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00111,mehr als,,,expression,أكثر من,more than,Das kostet mehr als 300 Euro.,A1,A1 Lesen Test 1 / Q10; A1 Lesen Test 5 / Q3-5,unassessed,normal
+DR-00112,nicht mehr als,,,expression,لا يزيد عن,no more than,Es kostet nicht mehr als 50 Euro.,A1,A1 Lesen Test 1 / Q10,unassessed,normal
+DR-00113,Superangebot,das,Superangebote,noun,عرض ممتاز,great deal,Heute gibt es ein Superangebot.,A1,A1 Lesen Test 1 / Q10,unassessed,normal
+DR-00114,Küchenspezialist,der,Küchenspezialisten,noun,متخصص في المطابخ,kitchen specialist,Der Küchenspezialist verkauft Geräte.,A1,A1 Lesen Test 1 / Q10,unassessed,normal
+DR-00115,Küche,die,Küchen,noun,مطبخ,kitchen,Die Küche ist klein.,A1,A1 Lesen Test 1 / Q10; A1 Lesen Test 2 / Q1-3; A1 Lesen Test 2 / Q8; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 8 / Q6; A1 Lesen Test 8 / Q8; A1 Lesen Test 9 / Q7,unassessed,normal
+DR-00116,brauchen,,,verb,يحتاج,to need,Ich brauche einen Kühlschrank.,A1,A1 Lesen Test 1 / Q10; A1 Lesen Test 6 / Q8; A1 Lesen Test 8 / Q6; A1 Lesen Test 8 / Q7,unassessed,normal
+DR-00117,Preis,der,Preise,noun,سعر,price,Der Preis ist günstig.,A1,A1 Lesen Test 1 / Q10; A1 Lesen Test 2 / Q9; A1 Lesen Test 2 / Q10; A1 Lesen Test 4 / Q6; A1 Lesen Test 6 / Q8; A1 Lesen Test 6 / Q9; A1 Lesen Test 7 / Q8; A1 Lesen Test 7 / Q9; A1 Lesen Test 7 / Q12; A1 Lesen Test 8 / Q12; A1 Lesen Test 9 / Q6,unassessed,normal
+DR-00118,Idee,die,Ideen,noun,فكرة,idea,Ich habe eine gute Idee.,A1,A1 Lesen Test 1 / Q10,unassessed,normal
+DR-00119,Kochrezept,das,Kochrezepte,noun,وصفة طبخ,cooking recipe,Das Kochrezept ist einfach.,A1,A1 Lesen Test 1 / Q10,unassessed,normal
+DR-00120,Seite,die,Seiten,noun,صفحة,page,Das Rezept steht auf dieser Seite.,A1,A1 Lesen Test 1 / Q10; A1 Lesen Test 5 / Q7,unassessed,normal
+DR-00121,einfach,,,adjective/adverb,بسيط / ببساطة,easy / simply,Das Rezept ist einfach.,A1,A1 Lesen Test 1 / Q10,unassessed,normal
+DR-00122,ausprobieren,,,verb,يجرّب,to try out,Ich möchte das Rezept ausprobieren.,A1,A1 Lesen Test 1 / Q10,unassessed,normal
+DR-00123,Kellner,der,Kellner,noun,نادل,waiter,Der Kellner bringt das Essen.,A1,A1 Lesen Test 1 / Beispiel Teil 3; A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00124,Kellnerin,die,Kellnerinnen,noun,نادلة,waitress,Sie arbeitet als Kellnerin.,A1,A1 Lesen Test 1 / Beispiel Teil 3; A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00125,wechselnd,,,adjective,متغير / متناوب,varying / alternating,Wir haben wechselnde Arbeitszeiten.,A1,A1 Lesen Test 1 / Beispiel Teil 3,unassessed,normal
+DR-00126,Student,der,Studenten,noun,طالب جامعي,university student,Er ist Student.,A1,A1 Lesen Test 1 / Beispiel Teil 3,unassessed,normal
+DR-00127,Studentin,die,Studentinnen,noun,طالبة جامعية,university student,Sie ist Studentin.,A1,A1 Lesen Test 1 / Beispiel Teil 3; A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00128,immer,,,adverb,دائمًا,always,Die Praxis ist vormittags immer geöffnet.,A1,A1 Lesen Test 1 / Q13; A1 Lesen Test 1 / Beispiel Teil 3; A1 Lesen Test 2 / Q1-3; A1 Lesen Test 3 / Q13; A1 Lesen Test 4 / Q10; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 6 / Q13; A1 Lesen Test 7 / Q3-5; A1 Lesen Test 9 / Q8; A1 Lesen Test 10 / Q7,unassessed,normal
+DR-00129,Sprachschule,die,Sprachschulen,noun,مدرسة لغات,language school,Ich lerne Deutsch in einer Sprachschule.,A1,A1 Lesen Test 1 / Q11; A1 Lesen Test 2 / Q14; A1 Lesen Test 5 / Q15; A1 Lesen Test 9 / Q14,unassessed,normal
+DR-00130,Griechischlehrer,der,Griechischlehrer,noun,مدرس اللغة اليونانية,Greek-language teacher,Die Schule sucht einen Griechischlehrer.,A1,A1 Lesen Test 1 / Q11,unassessed,normal
+DR-00131,Griechischlehrerin,die,Griechischlehrerinnen,noun,مدرسة اللغة اليونانية,Greek-language teacher,Sie ist Griechischlehrerin.,A1,A1 Lesen Test 1 / Q11,unassessed,normal
+DR-00132,gesucht,,,adjective,مطلوب,wanted / sought,Kellner gesucht!,A1,A1 Lesen Test 1 / Q11; A1 Lesen Test 3 / Q9; A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00133,Volkshochschule,die,Volkshochschulen,noun,مركز تعليم الكبار,adult education center,Ich mache einen Kurs an der Volkshochschule.,A1,A1 Lesen Test 1 / Q11,unassessed,normal
+DR-00134,Kursleiter,der,Kursleiter,noun,مدرب / مشرف الدورة,course instructor,Der Kursleiter erklärt die Aufgabe.,A1,A1 Lesen Test 1 / Q11,unassessed,normal
+DR-00135,Kursleiterin,die,Kursleiterinnen,noun,مدربة / مشرفة الدورة,course instructor,Die Kursleiterin hilft uns.,A1,A1 Lesen Test 1 / Q11,unassessed,normal
+DR-00136,Griechischkurs,der,Griechischkurse,noun,دورة لغة يونانية,Greek-language course,Er besucht einen Griechischkurs.,A1,A1 Lesen Test 1 / Q11,unassessed,normal
+DR-00137,Stufe,die,Stufen,noun,مستوى / مرحلة,level / stage,Der Kurs hat drei Stufen.,A1,A1 Lesen Test 1 / Q11,unassessed,normal
+DR-00138,auf allen Stufen,,,expression,على جميع المستويات,at all levels,Wir bieten Kurse auf allen Stufen an.,A1,A1 Lesen Test 1 / Q11,unassessed,normal
+DR-00139,Sprachkurs,der,Sprachkurse,noun,دورة لغة,language course,Ich besuche einen Sprachkurs.,A1,A1 Lesen Test 1 / Q11; A1 Lesen Test 6 / Q7; A1 Lesen Test 9 / Q10,unassessed,normal
+DR-00140,Grieche,der,Griechen,noun,رجل يوناني,Greek person,Er ist Grieche.,A1,A1 Lesen Test 1 / Q11,unassessed,normal
+DR-00141,Post,die,,noun,مكتب البريد / البريد,post office / mail,Ich gehe zur Post.,A1,A1 Lesen Test 1 / Q12,unassessed,normal
+DR-00142,Rad,das,Räder,noun,عجلة / دراجة,wheel / bicycle,Hier darf man keine Räder abstellen.,A1,A1 Lesen Test 1 / Q12,unassessed,normal
+DR-00143,abstellen,,,verb,يركن / يضع جانبًا,to park / put down,Du kannst das Fahrrad hier abstellen.,A1,A1 Lesen Test 1 / Q12,unassessed,normal
+DR-00144,verboten,,,adjective,ممنوع,prohibited / forbidden,Parken ist hier verboten.,A1,A1 Lesen Test 1 / Q12; A1 Lesen Test 6 / Q11; A1 Lesen Test 7 / Q14,unassessed,normal
+DR-00145,dürfen,,,verb,يُسمح له,may / to be allowed to,Darf ich hier parken?,A1,A1 Lesen Test 1 / Q12; A1 Lesen Test 6 / Q11; A1 Lesen Test 7 / Q14,unassessed,normal
+DR-00146,Zahnarzt,der,Zahnärzte,noun,طبيب أسنان,dentist,Ich gehe zum Zahnarzt.,A1,A1 Lesen Test 1 / Q13,unassessed,normal
+DR-00147,Sprechstunde,die,Sprechstunden,noun,ساعات استقبال المرضى,consultation hours,Die Sprechstunde beginnt um neun.,A1,A1 Lesen Test 1 / Q13; A1 Lesen Test 3 / Q13,unassessed,normal
+DR-00148,Praxis,die,Praxen,noun,عيادة,medical practice,Die Praxis ist heute geöffnet.,A1,A1 Lesen Test 1 / Q13; A1 Lesen Test 2 / Q11; A1 Lesen Test 3 / Q13,unassessed,normal
+DR-00149,Vormittag,der,Vormittage,noun,الفترة قبل الظهر,morning / before noon,Am Vormittag arbeite ich.,A1,A1 Lesen Test 1 / Q13; A1 Lesen Test 4 / Q3-5; A1 Lesen Test 5 / Q11; A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00150,geöffnet,,,adjective,مفتوح,open,Das Geschäft ist heute geöffnet.,A1,A1 Lesen Test 1 / Q13; A1 Lesen Test 1 / Q14; A1 Lesen Test 3 / Q13; A1 Lesen Test 4 / Q15; A1 Lesen Test 5 / Q10; A1 Lesen Test 6 / Q12; A1 Lesen Test 8 / Q15; A1 Lesen Test 9 / Q12,unassessed,normal
+DR-00151,Kaufhaus,das,Kaufhäuser,noun,متجر كبير متعدد الأقسام,department store,Im Kaufhaus gibt es Geschenke.,A1,A1 Lesen Test 1 / Q14,unassessed,normal
+DR-00152,Weihnachten,,,noun,عيد الميلاد,Christmas,Weihnachten ist im Dezember.,A1,A1 Lesen Test 1 / Q14; A1 Lesen Test 8 / Q15,unassessed,normal
+DR-00153,Tür,die,Türen,noun,باب,door,Die Tür ist offen.,A1,A1 Lesen Test 1 / Q14; A1 Lesen Test 1 / Beispiel Teil 3; A1 Lesen Test 2 / Q12; A1 Lesen Test 5 / Q11; A1 Lesen Test 5 / Q13; A1 Lesen Test 8 / Q6; A1 Lesen Test 8 / Q11,unassessed,normal
+DR-00154,vor der Tür stehen,,,expression,على الأبواب / وشيك,to be just around the corner,Weihnachten steht vor der Tür.,A1,A1 Lesen Test 1 / Q14,unassessed,normal
+DR-00155,schon,,,adverb,بالفعل,already,Hast du schon ein Geschenk?,A1,A1 Lesen Test 1 / Q14; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 3 / Q15; A1 Lesen Test 7 / Q1-2,unassessed,normal
+DR-00156,Sonntag,der,Sonntage,noun,الأحد,Sunday,Am Sonntag ist das Kaufhaus geöffnet.,A1,A1 Lesen Test 1 / Q14; A1 Lesen Test 4 / Q15; A1 Lesen Test 10 / Q13,unassessed,normal
+DR-00157,vor Weihnachten,,,expression,قبل عيد الميلاد,before Christmas,Wir kaufen Geschenke vor Weihnachten.,A1,A1 Lesen Test 1 / Q14,unassessed,normal
+DR-00158,einkaufen,,,verb,يتسوق,to shop,Ich gehe am Samstag einkaufen.,A1,A1 Lesen Test 1 / Q14; A1 Lesen Test 5 / Q15,unassessed,normal
+DR-00159,Videothek,die,Videotheken,noun,متجر تأجير الأفلام,video rental shop,Die Videothek ist in der Stadt.,A1,A1 Lesen Test 1 / Q15,unassessed,normal
+DR-00160,Neueröffnung,die,Neueröffnungen,noun,افتتاح جديد,new opening / grand opening,Die Neueröffnung ist am Montag.,A1,A1 Lesen Test 1 / Q15,unassessed,normal
+DR-00161,in zwei Wochen,,,expression,بعد أسبوعين,in two weeks,Der Kurs beginnt in zwei Wochen.,A1,A1 Lesen Test 1 / Q15,unassessed,normal
+DR-00162,DVD,die,DVDs,noun,قرص DVD,DVD,Ich kaufe eine DVD.,A1,A1 Lesen Test 1 / Q15; A1 Lesen Test 7 / Q1-2,unassessed,normal
+DR-00163,kaufen,,,verb,يشتري,to buy,Wir kaufen heute ein Buch.,A1,A1 Lesen Test 1 / Q15; A1 Lesen Test 2 / Q9; A1 Lesen Test 2 / Q12; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 3 / Q15; A1 Lesen Test 4 / Q15; A1 Lesen Test 5 / Q13; A1 Lesen Test 5 / Q14; A1 Lesen Test 7 / Q1-2; A1 Lesen Test 7 / Q7; A1 Lesen Test 7 / Q15; A1 Lesen Test 10 / Q7; A1 Lesen Test 10 / Q11,unassessed,normal
+DR-00164,ausleihen,,,verb,يستعير / يؤجر بحسب السياق,to borrow / lend / rent,Ich leihe mir eine DVD aus.,A1,A1 Lesen Test 1 / Q15,unassessed,normal
+DR-00165,bekommen,,,verb,يحصل على,to get / receive,Wo kann ich eine Fahrkarte bekommen?,A1,A1 Lesen Test 1 / Q15; A1 Lesen Test 2 / Q15; A1 Lesen Test 4 / Q6; A1 Lesen Test 5 / Q8; A1 Lesen Test 5 / Q11; A1 Lesen Test 8 / Q3-5; A1 Lesen Test 9 / Q6; A1 Lesen Test 9 / Q8; A1 Lesen Test 9 / Q10; A1 Lesen Test 9 / Q15,unassessed,normal
+DR-00166,müssen,,,verb,يجب عليه,must / have to,Ich muss heute arbeiten.,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 3 / Q1-2; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 6 / Q13; A1 Lesen Test 7 / Q12; A1 Lesen Test 10 / Q3-5; A1 Lesen Test 10 / Q15,unassessed,normal
+DR-00167,können,,,verb,يستطيع,can / to be able to,Ich kann Deutsch sprechen.,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 1 / Q9; A1 Lesen Test 1 / Q10; A1 Lesen Test 1 / Q14; A1 Lesen Test 1 / Q15; A1 Lesen Test 2 / Q1-3; A1 Lesen Test 2 / Q4-5; A1 Lesen Test 2 / Q8; A1 Lesen Test 2 / Q11; A1 Lesen Test 2 / Q12; A1 Lesen Test 2 / Q13; A1 Lesen Test 2 / Q14; A1 Lesen Test 3 / Q1-2; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 3 / Q9; A1 Lesen Test 3 / Q12; A1 Lesen Test 3 / Q14; A1 Lesen Test 3 / Q15; A1 Lesen Test 4 / Q1-2; A1 Lesen Test 4 / Q3-5; A1 Lesen Test 4 / Q11; A1 Lesen Test 4 / Q13; A1 Lesen Test 4 / Q14; A1 Lesen Test 4 / Q15; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 5 / Q10; A1 Lesen Test 5 / Q11; A1 Lesen Test 5 / Q14; A1 Lesen Test 5 / Q15; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 6 / Q15; A1 Lesen Test 7 / Q1-2; A1 Lesen Test 7 / Q3-5; A1 Lesen Test 7 / Q15; A1 Lesen Test 8 / Q3-5; A1 Lesen Test 8 / Q15; A1 Lesen Test 9 / Q1-2; A1 Lesen Test 9 / Q13; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00168,möchten,,,verb,يرغب,would like,Ich möchte Fisch essen.,A1,A1 Lesen Test 1 / Q7; A1 Lesen Test 2 / Q8; A1 Lesen Test 2 / Q10; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 3 / Q6; A1 Lesen Test 3 / Q7; A1 Lesen Test 3 / Q8; A1 Lesen Test 3 / Q10; A1 Lesen Test 4 / Q1-2; A1 Lesen Test 4 / Q6; A1 Lesen Test 4 / Q7; A1 Lesen Test 4 / Q8; A1 Lesen Test 4 / Q10; A1 Lesen Test 5 / Q8; A1 Lesen Test 5 / Q10; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 6 / Q7; A1 Lesen Test 6 / Q10; A1 Lesen Test 7 / Q1-2; A1 Lesen Test 8 / Q1-2; A1 Lesen Test 8 / Q7; A1 Lesen Test 8 / Q9; A1 Lesen Test 9 / Q1-2; A1 Lesen Test 10 / Q3-5; A1 Lesen Test 10 / Q7; A1 Lesen Test 10 / Q9; A1 Lesen Test 10 / Q10,unassessed,normal
+DR-00169,sollen,,,verb,ينبغي / من المفترض,should / be supposed to,Das Auto soll nicht viel kosten.,A1,A1 Lesen Test 1 / Q10; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 5 / Q1-2; A1 Lesen Test 8 / Q1-2; A1 Lesen Test 8 / Q3-5; A1 Lesen Test 9 / Q1-2,unassessed,normal
+DR-00170,haben,,,verb,يمتلك / لديه,to have,Ich habe heute Zeit.,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 1 / Q14; A1 Lesen Test 2 / Q1-3; A1 Lesen Test 2 / Q4-5; A1 Lesen Test 2 / Q11; A1 Lesen Test 2 / Q12; A1 Lesen Test 3 / Q1-2; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 3 / Q9; A1 Lesen Test 4 / Q1-2; A1 Lesen Test 4 / Q3-5; A1 Lesen Test 4 / Q15; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 6 / Q12; A1 Lesen Test 6 / Q14,unassessed,normal
+DR-00171,sein,,,verb,يكون,to be,Ich bin morgen zurück.,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 1 / Q13; A1 Lesen Test 2 / Q1-3; A1 Lesen Test 2 / Q4-5; A1 Lesen Test 2 / Q12; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 3 / Q8; A1 Lesen Test 3 / Q13; A1 Lesen Test 4 / Q14; A1 Lesen Test 5 / Q1-2; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 5 / Q11; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 6 / Q6; A1 Lesen Test 6 / Q7; A1 Lesen Test 6 / Q8; A1 Lesen Test 6 / Q11; A1 Lesen Test 6 / Q12; A1 Lesen Test 6 / Q15; A1 Lesen Test 7 / Q3-5; A1 Lesen Test 10 / Q15,unassessed,normal
+DR-00172,gehen,,,verb,يذهب,to go,Ich gehe zur Arbeit.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 2 / Q8; A1 Lesen Test 2 / Q11; A1 Lesen Test 2 / Q13; A1 Lesen Test 3 / Q6; A1 Lesen Test 4 / Q3-5; A1 Lesen Test 4 / Q13; A1 Lesen Test 5 / Q1-2; A1 Lesen Test 5 / Q15; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 7 / Q1-2; A1 Lesen Test 9 / Q13; A1 Lesen Test 10 / Q13,unassessed,normal
+DR-00173,machen,,,verb,يفعل / يقوم بـ,to do / make,Ich mache einen Deutschkurs.,A1,A1 Lesen Test 1 / Q8; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 4 / Q1-2; A1 Lesen Test 4 / Q6; A1 Lesen Test 4 / Q7; A1 Lesen Test 4 / Q8; A1 Lesen Test 4 / Q9; A1 Lesen Test 4 / Q10; A1 Lesen Test 5 / Q8; A1 Lesen Test 5 / Q10; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00174,fahren,,,verb,يذهب بمركبة / يقود,to drive / travel,Wir fahren nach Köln.,A1,A1 Lesen Test 1 / Q9; A1 Lesen Test 3 / Q1-2; A1 Lesen Test 3 / Q8; A1 Lesen Test 3 / Q14; A1 Lesen Test 4 / Q7; A1 Lesen Test 4 / Q11; A1 Lesen Test 5 / Q12; A1 Lesen Test 7 / Q9; A1 Lesen Test 8 / Q3-5; A1 Lesen Test 9 / Q3-5; A1 Lesen Test 9 / Q11; A1 Lesen Test 10 / Q10,unassessed,normal
+DR-00175,schön,,,adjective,جميل,beautiful / nice,Das ist ein schönes Geschenk.,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 2 / Q1-3; A1 Lesen Test 5 / Q1-2; A1 Lesen Test 7 / Q7,unassessed,normal
+DR-00176,klein,,,adjective,صغير,small,Die Wohnung ist klein.,A1,A1 Lesen Test 1 / Q8; A1 Lesen Test 2 / Q1-3; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 9 / Q6,unassessed,normal
+DR-00177,gut,,,adjective,جيد,good,Die Bezahlung ist gut.,A1,A1 Lesen Test 1 / Q9; A1 Lesen Test 3 / Q9; A1 Lesen Test 4 / Q8; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 6 / Q10; A1 Lesen Test 8 / Q6; A1 Lesen Test 9 / Q8; A1 Lesen Test 10 / Q7,unassessed,normal
+DR-00178,dann,,,adverb,ثم / بعد ذلك,then,Dann gehe ich zur Arbeit.,A1,A1 Lesen Test 1 / Q1-3; A1 Lesen Test 1 / Q6; A1 Lesen Test 2 / Q1-3; A1 Lesen Test 4 / Q3-5; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 9 / Q3-5; A1 Lesen Test 10 / Q1-2,unassessed,normal
+DR-00179,jetzt,,,adverb,الآن,now,Der Laden ist jetzt geöffnet.,A1,A1 Lesen Test 1 / Q6; A1 Lesen Test 2 / Q1-3; A1 Lesen Test 2 / Q4-5; A1 Lesen Test 2 / Q15; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 4 / Q9; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 5 / Q11; A1 Lesen Test 8 / Q12; A1 Lesen Test 8 / Q14; A1 Lesen Test 9 / Q15,unassessed,normal
+DR-00180,auch,,,adverb,أيضًا,also,Ich komme auch.,A1,A1 Lesen Test 1 / Q4-5; A1 Lesen Test 1 / Q6; A1 Lesen Test 1 / Q7; A1 Lesen Test 1 / Q8; A1 Lesen Test 1 / Beispiel Teil 3; A1 Lesen Test 2 / Q1-3; A1 Lesen Test 3 / Q9; A1 Lesen Test 4 / Q1-2; A1 Lesen Test 4 / Q3-5; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00181,lesen,,,verb,يقرأ,to read,Lesen Sie den Text.,A1,A1 Lesen Test 1 / instructions; A1 Lesen Test 2 / instructions; A1 Lesen Test 3 / Q1-15; A1 Lesen Test 4 / Q9; A1 Lesen Test 5 / Q1-5; A1 Lesen Test 5 / Q11-15; A1 Lesen Test 6 / instructions; A1 Lesen Test 7 / Q3-5; A1 Lesen Test 10 / Q1-2; A1 Lesen Test 10 / Q3-5; A1 Lesen Test 10 / Q11; A1 Lesen Test 10 / Q12; A1 Lesen Test 10 / Q13; A1 Lesen Test 10 / Q14; A1 Lesen Test 10 / Q15,unassessed,normal
+DR-00182,Text,der,Texte,noun,نص,text,Der Text ist kurz.,A1,A1 Lesen Test 1 / instructions; A1 Lesen Test 2 / instructions; A1 Lesen Test 3 / Q1-15; A1 Lesen Test 5 / Q1-5; A1 Lesen Test 5 / Q11-15; A1 Lesen Test 6 / instructions; A1 Lesen Test 10 / Q1-2; A1 Lesen Test 10 / Q3-5; A1 Lesen Test 10 / Q11; A1 Lesen Test 10 / Q12; A1 Lesen Test 10 / Q13; A1 Lesen Test 10 / Q14; A1 Lesen Test 10 / Q15,unassessed,normal
+DR-00183,Satz,der,Sätze,noun,جملة,sentence,Lesen Sie die Sätze.,A1,A1 Lesen Test 1 / instructions; A1 Lesen Test 2 / instructions; A1 Lesen Test 3 / Q1-15; A1 Lesen Test 5 / Q1-5; A1 Lesen Test 6 / instructions; A1 Lesen Test 10 / Q1-2; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00184,Aufgabe,die,Aufgaben,noun,مهمة / سؤال,task / exercise,Die Aufgabe ist einfach.,A1,A1 Lesen Test 1 / instructions; A1 Lesen Test 2 / instructions; A1 Lesen Test 3 / Q1-15; A1 Lesen Test 5 / Q11-15; A1 Lesen Test 6 / instructions; A1 Lesen Test 10 / Q11; A1 Lesen Test 10 / Q12; A1 Lesen Test 10 / Q13; A1 Lesen Test 10 / Q14; A1 Lesen Test 10 / Q15,unassessed,normal
+DR-00185,ankreuzen,,,verb,يضع علامة اختيار,to tick / check,Kreuzen Sie die Antwort an.,A1,A1 Lesen Test 1 / instructions; A1 Lesen Test 2 / instructions; A1 Lesen Test 3 / Q1-15; A1 Lesen Test 5 / Q1-5; A1 Lesen Test 5 / Q6-10; A1 Lesen Test 5 / Q11-15; A1 Lesen Test 6 / instructions; A1 Lesen Test 10 / Q1-2; A1 Lesen Test 10 / Q3-5; A1 Lesen Test 10 / Q6; A1 Lesen Test 10 / Q7; A1 Lesen Test 10 / Q8; A1 Lesen Test 10 / Q9; A1 Lesen Test 10 / Q10; A1 Lesen Test 10 / Q11; A1 Lesen Test 10 / Q12; A1 Lesen Test 10 / Q13; A1 Lesen Test 10 / Q14; A1 Lesen Test 10 / Q15,unassessed,normal
+DR-00186,richtig,,,adjective,صحيح,correct / true,Die Antwort ist richtig.,A1,A1 Lesen Test 1 / instructions; A1 Lesen Test 2 / instructions; A1 Lesen Test 3 / Q1-15; A1 Lesen Test 5 / Q1-5; A1 Lesen Test 5 / Q6-10; A1 Lesen Test 5 / Q11-15; A1 Lesen Test 6 / instructions; A1 Lesen Test 10 / Q1-2; A1 Lesen Test 10 / Q3-5; A1 Lesen Test 10 / Q11; A1 Lesen Test 10 / Q12; A1 Lesen Test 10 / Q13; A1 Lesen Test 10 / Q14; A1 Lesen Test 10 / Q15,unassessed,normal
+DR-00187,falsch,,,adjective,خطأ,wrong / false,Die Antwort ist falsch.,A1,A1 Lesen Test 1 / instructions; A1 Lesen Test 2 / instructions; A1 Lesen Test 3 / Q1-15; A1 Lesen Test 5 / Q1-5; A1 Lesen Test 5 / Q6-10; A1 Lesen Test 5 / Q11-15; A1 Lesen Test 6 / instructions; A1 Lesen Test 10 / Q1-2; A1 Lesen Test 10 / Q3-5; A1 Lesen Test 10 / Q11; A1 Lesen Test 10 / Q12; A1 Lesen Test 10 / Q13; A1 Lesen Test 10 / Q14; A1 Lesen Test 10 / Q15,unassessed,normal
+DR-00188,Beispiel,das,Beispiele,noun,مثال,example,Lesen Sie das Beispiel.,A1,A1 Lesen Test 1 / Beispiel Teil 3,unassessed,normal
+DR-00189,Bad,das,Bäder,noun,حمام,bathroom,Das Bad ist klein.,A1,A1 Lesen Test 2 / Q1-3; A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00190,Esszimmer,das,Esszimmer,noun,غرفة الطعام,dining room,Wir essen im Esszimmer.,A1,A1 Lesen Test 2 / Q1-3,unassessed,normal
+DR-00191,Schlafzimmer,das,Schlafzimmer,noun,غرفة النوم,bedroom,Das Schlafzimmer ist hell.,A1,A1 Lesen Test 2 / Q1-3; A1 Lesen Test 5 / Q7,unassessed,normal
+DR-00192,Wohnzimmer,das,Wohnzimmer,noun,غرفة المعيشة,living room,Wir sitzen im Wohnzimmer.,A1,A1 Lesen Test 2 / Q1-3; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 5 / Q7,unassessed,normal
+DR-00193,Balkon,der,Balkone,noun,شرفة,balcony,Ich sitze auf dem Balkon.,A1,A1 Lesen Test 2 / Q1-3; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 7 / Q15; A1 Lesen Test 8 / Q7; A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00194,Quadratmeter,der,Quadratmeter,noun,متر مربع,square metre,Die Küche hat drei Quadratmeter.,A1,A1 Lesen Test 2 / Q1-3; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 6 / Q9,unassessed,normal
+DR-00195,Morgen,der,Morgen,noun,صباح,morning,Am Morgen trinke ich Kaffee.,A1,A1 Lesen Test 2 / Q1-3; A1 Lesen Test 8 / Q3-5,unassessed,normal
+DR-00196,schlafen,,,verb,ينام,to sleep,Ich schlafe acht Stunden.,A1,A1 Lesen Test 2 / Q1-3; A1 Lesen Test 9 / Q1-2,unassessed,normal
+DR-00197,finden,,,verb,يجد / يرى أن,to find / consider,Ich finde die Wohnung schön.,A1,A1 Lesen Test 2 / Q1-3; A1 Lesen Test 2 / Q15; A1 Lesen Test 2 / Q7; A1 Lesen Test 3 / Q15; A1 Lesen Test 4 / Q7; A1 Lesen Test 4 / Q9; A1 Lesen Test 5 / Q6; A1 Lesen Test 5 / Q7; A1 Lesen Test 5 / Q9; A1 Lesen Test 5 / Q13; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 6 / Q14; A1 Lesen Test 7 / Q7; A1 Lesen Test 8 / Q14; A1 Lesen Test 9 / Q9; A1 Lesen Test 9 / Q15; A1 Lesen Test 10 / Q9,unassessed,normal
+DR-00198,nur,,,adverb,فقط,only,Ich habe nur ein Zimmer.,A1,A1 Lesen Test 2 / Q1-3; A1 Lesen Test 3 / Q9; A1 Lesen Test 3 / Q14; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 5 / Q10; A1 Lesen Test 5 / Q12; A1 Lesen Test 7 / Q3-5; A1 Lesen Test 7 / Q8; A1 Lesen Test 8 / Q6; A1 Lesen Test 8 / Q15; A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00199,dort,,,adverb,هناك,there,Ich arbeite dort.,A1,A1 Lesen Test 2 / Q1-3; A1 Lesen Test 2 / Q6; A1 Lesen Test 3 / Q1-2; A1 Lesen Test 10 / Q1-2,unassessed,normal
+DR-00200,zusammen,,,adverb,معًا,together,Wir trinken zusammen Kaffee.,A1,A1 Lesen Test 2 / Q1-3; A1 Lesen Test 2 / Q14; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 9 / Q10; A1 Lesen Test 9 / Q14,unassessed,normal
+DR-00201,draußen,,,adverb,في الخارج,outside,Wir sitzen draußen.,A1,A1 Lesen Test 2 / Q1-3; A1 Lesen Test 2 / Q8; A1 Lesen Test 3 / Q6; A1 Lesen Test 9 / Q1-2; A1 Lesen Test 9 / Q7,unassessed,normal
+DR-00202,sehr,,,adverb,جدًا,very,Das Zimmer ist sehr klein.,A1,A1 Lesen Test 2 / Q1-3; A1 Lesen Test 2 / Q4-5; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00203,hier,,,adverb,هنا,here,Ich wohne hier.,A1,A1 Lesen Test 2 / Q1-3; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 4 / Q9; A1 Lesen Test 4 / Q14; A1 Lesen Test 6 / Q11; A1 Lesen Test 8 / Q3-5; A1 Lesen Test 10 / Q15,unassessed,normal
+DR-00204,fantastisch,,,adjective,رائع,fantastic,Der Balkon ist fantastisch.,A1,A1 Lesen Test 2 / Q1-3,unassessed,normal
+DR-00205,seit sechs Monaten,,,expression,منذ ستة أشهر,for six months,Ich bin seit sechs Monaten hier.,A1,A1 Lesen Test 2 / Q1-3,unassessed,normal
+DR-00206,jeden Morgen,,,expression,كل صباح,every morning,Ich trinke jeden Morgen Tee.,A1,A1 Lesen Test 2 / Q1-3,unassessed,normal
+DR-00207,nächsten Monat,,,expression,الشهر القادم,next month,Ich komme nächsten Monat.,A1,A1 Lesen Test 2 / Q1-3,unassessed,normal
+DR-00208,Liebe Grüße,,,expression,مع أطيب التحيات,best wishes,"Liebe Grüße, Anna.",A1,A1 Lesen Test 2 / Q1-3; A1 Lesen Test 2 / Q4-5; A1 Lesen Test 4 / Q1-2; A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00209,alles zusammen,,,expression,كل شيء معًا,all together,Das ist alles zusammen in einem Zimmer.,A1,A1 Lesen Test 2 / Q1-3,unassessed,normal
+DR-00210,Job,der,Jobs,noun,وظيفة,job,Ich habe einen neuen Job.,A1,A1 Lesen Test 2 / Q4-5; A1 Lesen Test 4 / Q9; A1 Lesen Test 5 / Q9,unassessed,normal
+DR-00211,Koch,der,Köche,noun,طاهٍ,cook,Er arbeitet als Koch.,A1,A1 Lesen Test 2 / Q4-5,unassessed,normal
+DR-00212,Traumberuf,der,Traumberufe,noun,مهنة الأحلام,dream profession,Arzt ist mein Traumberuf.,A1,A1 Lesen Test 2 / Q4-5,unassessed,normal
+DR-00213,Chef,der,Chefs,noun,رئيس العمل,boss,Ich spreche mit meinem Chef.,A1,A1 Lesen Test 2 / Q4-5,unassessed,normal
+DR-00214,Ferienjob,der,Ferienjobs,noun,عمل أثناء الإجازة,holiday job,Sie hat einen Ferienjob.,A1,A1 Lesen Test 2 / Q4-5,unassessed,normal
+DR-00215,Dienstag,der,Dienstage,noun,الثلاثاء,Tuesday,Am Dienstag fange ich an.,A1,A1 Lesen Test 2 / Q4-5; A1 Lesen Test 6 / Q13; A1 Lesen Test 8 / Q1-2; A1 Lesen Test 8 / Q11; A1 Lesen Test 9 / Q12; A1 Lesen Test 10 / Q12,unassessed,normal
+DR-00216,Ferien,die,Ferien,plural noun,إجازة دراسية,holidays,In den Ferien arbeite ich.,A1,A1 Lesen Test 2 / Q4-5,unassessed,normal
+DR-00217,Eltern,die,Eltern,plural noun,الوالدان,parents,Ich besuche meine Eltern.,A1,A1 Lesen Test 2 / Q4-5; A1 Lesen Test 3 / Q1-2; A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00218,sprechen,,,verb,يتحدث,to speak,Ich spreche mit dem Chef.,A1,A1 Lesen Test 2 / Q4-5; A1 Lesen Test 4 / Q3-5,unassessed,normal
+DR-00219,sagen,,,verb,يقول,to say,Was sagt er?,A1,A1 Lesen Test 2 / Q4-5; A1 Lesen Test 10 / Q6,unassessed,normal
+DR-00220,anfangen,,,verb,يبدأ,to begin,Ich fange am Dienstag an.,A1,A1 Lesen Test 2 / Q4-5; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00221,sich freuen,,,verb,يفرح,to be happy,Ich freue mich sehr.,A1,A1 Lesen Test 2 / Q4-5; A1 Lesen Test 6 / Q14; A1 Lesen Test 9 / Q1-2,unassessed,normal
+DR-00222,helfen,,,verb,يساعد,to help,Kannst du mir helfen?,A1,A1 Lesen Test 2 / Q4-5; A1 Lesen Test 7 / Q3-5; A1 Lesen Test 7 / Q7,unassessed,normal
+DR-00223,besuchen,,,verb,يزور,to visit,Ich besuche meine Eltern.,A1,A1 Lesen Test 2 / Q4-5; A1 Lesen Test 2 / Q8; A1 Lesen Test 7 / Q8; A1 Lesen Test 8 / Q13; A1 Lesen Test 9 / Q7; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00224,endlich,,,adverb,أخيرًا,finally,Endlich habe ich einen Job.,A1,A1 Lesen Test 2 / Q4-5; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00225,gestern,,,adverb,أمس,yesterday,Ich war gestern dort.,A1,A1 Lesen Test 2 / Q4-5,unassessed,normal
+DR-00226,natürlich,,,adverb,بالطبع,of course,Natürlich komme ich.,A1,A1 Lesen Test 2 / Q4-5; A1 Lesen Test 7 / Q1-2,unassessed,normal
+DR-00227,französisch,,,adjective,فرنسي,French,Das ist ein französisches Restaurant.,A1,A1 Lesen Test 2 / Q4-5,unassessed,normal
+DR-00228,dieses Wochenende,,,expression,عطلة نهاية هذا الأسبوع,this weekend,Ich arbeite dieses Wochenende.,A1,A1 Lesen Test 2 / Q4-5,unassessed,normal
+DR-00229,bei meinen Eltern,,,expression,عند والديّ,at my parents’ place,Ich bin bei meinen Eltern.,A1,A1 Lesen Test 2 / Q4-5,unassessed,normal
+DR-00230,Freund,der,Freunde,noun,صديق,friend,Ich treffe meine Freunde.,A1,A1 Lesen Test 2 / Q6; A1 Lesen Test 4 / Q1-2; A1 Lesen Test 4 / Q8; A1 Lesen Test 9 / Q1-2,unassessed,normal
+DR-00231,Freundin,die,Freundinnen,noun,صديقة,female friend,Sie ist meine beste Freundin.,A1,A1 Lesen Test 2 / Q6; A1 Lesen Test 3 / Q9,unassessed,normal
+DR-00232,Kind,das,Kinder,noun,طفل,child,Das Kind spielt.,A1,A1 Lesen Test 2 / Q6; A1 Lesen Test 7 / Q3-5; A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00233,Herz,das,Herzen,noun,قلب,heart,Sie hat ein gutes Herz.,A1,A1 Lesen Test 2 / Q6,unassessed,normal
+DR-00234,Telefon,das,Telefone,noun,هاتف,telephone,Das Telefon klingelt.,A1,A1 Lesen Test 2 / Q6; A1 Lesen Test 5 / Q10; A1 Lesen Test 8 / Q6; A1 Lesen Test 8 / Q7; A1 Lesen Test 8 / Q8; A1 Lesen Test 8 / Q9; A1 Lesen Test 8 / Q10; A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00235,Sohn,der,Söhne,noun,ابن,son,Mein Sohn ist fünf Jahre alt.,A1,A1 Lesen Test 2 / Q6; A1 Lesen Test 6 / Q6,unassessed,normal
+DR-00236,Tochter,die,Töchter,noun,ابنة,daughter,Meine Tochter geht zur Schule.,A1,A1 Lesen Test 2 / Q6; A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00237,Jahr,das,Jahre,noun,سنة,year,Er ist fünf Jahre alt.,A1,A1 Lesen Test 2 / Q6; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 7 / Q3-5; A1 Lesen Test 7 / Q8; A1 Lesen Test 8 / Q6,unassessed,normal
+DR-00238,Mensch,der,Menschen,noun,إنسان,person,Hier leben viele Menschen.,A1,A1 Lesen Test 2 / Q6,unassessed,normal
+DR-00239,Tipp,der,Tipps,noun,نصيحة,tip,Hast du einen Tipp für mich?,A1,A1 Lesen Test 2 / Q6; A1 Lesen Test 5 / Q9,unassessed,normal
+DR-00240,Schule,die,Schulen,noun,مدرسة,school,Die Kinder gehen zur Schule.,A1,A1 Lesen Test 2 / Q6; A1 Lesen Test 3 / Q14; A1 Lesen Test 10 / Q3-5; A1 Lesen Test 10 / Q9,unassessed,normal
+DR-00241,Musikschule,die,Musikschulen,noun,مدرسة موسيقى,music school,Sie besucht eine Musikschule.,A1,A1 Lesen Test 2 / Q6,unassessed,normal
+DR-00242,Sport,der,,noun,رياضة,sport,Ich mache gern Sport.,A1,A1 Lesen Test 2 / Q6; A1 Lesen Test 4 / Q10; A1 Lesen Test 5 / Q10; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 6 / Q10; A1 Lesen Test 8 / Q15,unassessed,normal
+DR-00243,SMS,die,SMS,noun,رسالة نصية,text message,Schick mir eine SMS.,A1,A1 Lesen Test 2 / Q6,unassessed,normal
+DR-00244,November,der,November,noun,نوفمبر,November,Wir ziehen im November um.,A1,A1 Lesen Test 2 / Q6,unassessed,normal
+DR-00245,verheiratet,,,adjective,متزوج,married,Ich bin verheiratet.,A1,A1 Lesen Test 2 / Q6,unassessed,normal
+DR-00246,offen,,,adjective,منفتح / متقبل,open / open-minded,Wir suchen offene Menschen.,A1,A1 Lesen Test 2 / Q6,unassessed,normal
+DR-00247,beste Freundin,,,expression,أفضل صديقة,best friend,Sie ist meine beste Freundin.,A1,A1 Lesen Test 2 / Q6,unassessed,normal
+DR-00248,fehlen,,,verb,ينقص / يفتقد,to be missing,Mir fehlt meine Freundin.,A1,A1 Lesen Test 2 / Q6,unassessed,normal
+DR-00249,schreiben,,,verb,يكتب,to write,Ich schreibe eine SMS.,A1,A1 Lesen Test 2 / Q6,unassessed,normal
+DR-00250,treffen,,,verb,يقابل,to meet,Ich treffe meine Freundin.,A1,A1 Lesen Test 2 / Q6; A1 Lesen Test 3 / Q1-2; A1 Lesen Test 4 / Q8; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 10 / Q1-2,unassessed,normal
+DR-00251,lachen,,,verb,يضحك,to laugh,Wir lachen zusammen.,A1,A1 Lesen Test 2 / Q6,unassessed,normal
+DR-00252,ziehen,,,verb,ينتقل,to move,Wir ziehen nach Berlin.,A1,A1 Lesen Test 2 / Q6,unassessed,normal
+DR-00253,geben,,,verb,يعطي,to give,Er gibt mir einen Tipp.,A1,A1 Lesen Test 2 / Q6; A1 Lesen Test 7 / Q12; A1 Lesen Test 8 / Q1-2; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00254,schicken,,,verb,يرسل,to send,Ich schicke dir eine SMS.,A1,A1 Lesen Test 2 / Q6; A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00255,Spielplatz,der,Spielplätze,noun,ملعب أطفال,playground,Die Kinder sind auf dem Spielplatz.,A1,A1 Lesen Test 2 / Q7; A1 Lesen Test 9 / Q9,unassessed,normal
+DR-00256,Park,der,Parks,noun,حديقة عامة,park,Wir gehen in den Park.,A1,A1 Lesen Test 2 / Q7; A1 Lesen Test 4 / Q1-2; A1 Lesen Test 9 / Q9; A1 Lesen Test 10 / Q15,unassessed,normal
+DR-00257,Plan,der,Pläne,noun,خريطة / خطة,map / plan,Hier ist der Plan vom Park.,A1,A1 Lesen Test 2 / Q7; A1 Lesen Test 9 / Q9,unassessed,normal
+DR-00258,Café,das,Cafés,noun,مقهى,café,Wir sitzen im Café.,A1,A1 Lesen Test 2 / Q7; A1 Lesen Test 4 / Q14; A1 Lesen Test 9 / Q9,unassessed,normal
+DR-00259,Tier,das,Tiere,noun,حيوان,animal,Im Park gibt es Tiere.,A1,A1 Lesen Test 2 / Q7; A1 Lesen Test 9 / Q9,unassessed,normal
+DR-00260,Pflanze,die,Pflanzen,noun,نبات,plant,Die Pflanze ist grün.,A1,A1 Lesen Test 2 / Q7; A1 Lesen Test 9 / Q9,unassessed,normal
+DR-00261,Programm,das,Programme,noun,برنامج,programme,Das Programm ist interessant.,A1,A1 Lesen Test 2 / Q7; A1 Lesen Test 4 / Q6; A1 Lesen Test 5 / Q15; A1 Lesen Test 7 / Q6; A1 Lesen Test 9 / Q9,unassessed,normal
+DR-00262,Pension,die,Pensionen,noun,نُزل / بيت ضيافة,guesthouse,Wir wohnen in einer Pension.,A1,A1 Lesen Test 2 / Q7; A1 Lesen Test 9 / Q9; A1 Lesen Test 10 / Q9,unassessed,normal
+DR-00263,Wald,der,Wälder,noun,غابة,forest,Wir spazieren im Wald.,A1,A1 Lesen Test 2 / Q7; A1 Lesen Test 9 / Q9,unassessed,normal
+DR-00264,Einzelzimmer,das,Einzelzimmer,noun,غرفة فردية,single room,Ich buche ein Einzelzimmer.,A1,A1 Lesen Test 2 / Q7; A1 Lesen Test 9 / Q9,unassessed,normal
+DR-00265,Doppelzimmer,das,Doppelzimmer,noun,غرفة مزدوجة,double room,Wir brauchen ein Doppelzimmer.,A1,A1 Lesen Test 2 / Q7; A1 Lesen Test 9 / Q3-5; A1 Lesen Test 9 / Q9,unassessed,normal
+DR-00266,Spielecke,die,Spielecken,noun,ركن ألعاب,play corner,Das Restaurant hat eine Spielecke.,A1,A1 Lesen Test 2 / Q7; A1 Lesen Test 9 / Q9,unassessed,normal
+DR-00267,Parkplatz,der,Parkplätze,noun,مكان انتظار سيارات,parking space,Hier ist ein Parkplatz.,A1,A1 Lesen Test 2 / Q7; A1 Lesen Test 2 / Q10; A1 Lesen Test 9 / Q9,unassessed,normal
+DR-00268,sympathisch,,,adjective,لطيف / محبوب,pleasant / likeable,Die Gastgeberin ist sympathisch.,A1,A1 Lesen Test 2 / Q7; A1 Lesen Test 9 / Q9,unassessed,normal
+DR-00269,bieten,,,verb,يقدم / يوفر,to offer,Wir bieten fünf Zimmer.,A1,A1 Lesen Test 2 / Q7; A1 Lesen Test 6 / Q9; A1 Lesen Test 6 / Q10; A1 Lesen Test 9 / Q9,unassessed,normal
+DR-00270,im Grünen,,,expression,وسط الطبيعة والخضرة,in green surroundings,Die Pension liegt im Grünen.,A1,A1 Lesen Test 2 / Q7; A1 Lesen Test 9 / Q9,unassessed,normal
+DR-00271,Wirtshaus,das,Wirtshäuser,noun,مطعم تقليدي / حانة,traditional inn / pub,Wir essen im Wirtshaus.,A1,A1 Lesen Test 2 / Q8; A1 Lesen Test 9 / Q7,unassessed,normal
+DR-00272,Markt,der,Märkte,noun,سوق,market,Das Wirtshaus liegt am Markt.,A1,A1 Lesen Test 2 / Q8; A1 Lesen Test 9 / Q7,unassessed,normal
+DR-00273,Fremdenzimmer,das,Fremdenzimmer,noun,غرفة للضيوف,guest room,Das Haus hat zwei Fremdenzimmer.,A1,A1 Lesen Test 2 / Q8; A1 Lesen Test 9 / Q7,unassessed,normal
+DR-00274,Gastraum,der,Gasträume,noun,صالة استقبال الزبائن,dining room for guests,Der Gastraum ist groß.,A1,A1 Lesen Test 2 / Q8; A1 Lesen Test 9 / Q7,unassessed,normal
+DR-00275,Raucherzimmer,das,Raucherzimmer,noun,غرفة للمدخنين,smoking room,Es gibt ein Raucherzimmer.,A1,A1 Lesen Test 2 / Q8; A1 Lesen Test 9 / Q7,unassessed,normal
+DR-00276,Kastanie,die,Kastanien,noun,شجرة كستناء / كستناء,chestnut tree / chestnut,Wir sitzen unter einer Kastanie.,A1,A1 Lesen Test 2 / Q8; A1 Lesen Test 9 / Q7,unassessed,normal
+DR-00277,Baum,der,Bäume,noun,شجرة,tree,Wir sitzen unter einem Baum.,A1,A1 Lesen Test 2 / Q8; A1 Lesen Test 9 / Q7,unassessed,normal
+DR-00278,Essen,das,,noun,طعام,food / meal,Das Essen ist lecker.,A1,A1 Lesen Test 2 / Q8; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 3 / Q6; A1 Lesen Test 3 / Q7; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 9 / Q7; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00279,regional,,,adjective,محلي / إقليمي,regional,Das Restaurant bietet regionale Küche.,A1,A1 Lesen Test 2 / Q8; A1 Lesen Test 9 / Q7,unassessed,normal
+DR-00280,groß,,,adjective,كبير,large,Der Gastraum ist groß.,A1,A1 Lesen Test 2 / Q8; A1 Lesen Test 2 / Q14; A1 Lesen Test 2 / Q9; A1 Lesen Test 3 / Q6; A1 Lesen Test 4 / Q1-2; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 6 / Q8; A1 Lesen Test 8 / Q7; A1 Lesen Test 8 / Q14; A1 Lesen Test 9 / Q1-2; A1 Lesen Test 9 / Q7; A1 Lesen Test 9 / Q14,unassessed,normal
+DR-00281,lecker,,,adjective,لذيذ,delicious,Das Essen ist lecker.,A1,A1 Lesen Test 2 / Q8; A1 Lesen Test 9 / Q7,unassessed,normal
+DR-00282,kühl,,,adjective,بارد / منعش,cool,Ich trinke ein kühles Getränk.,A1,A1 Lesen Test 2 / Q8; A1 Lesen Test 9 / Q7,unassessed,normal
+DR-00283,sitzen,,,verb,يجلس,to sit,Wir sitzen draußen.,A1,A1 Lesen Test 2 / Q8; A1 Lesen Test 3 / Q6; A1 Lesen Test 9 / Q7,unassessed,normal
+DR-00284,genießen,,,verb,يستمتع بـ,to enjoy,Wir genießen das Essen.,A1,A1 Lesen Test 2 / Q8; A1 Lesen Test 9 / Q7,unassessed,normal
+DR-00285,essen gehen,,,expression,يخرج لتناول الطعام,to go out to eat,Wir gehen am Samstag essen.,A1,A1 Lesen Test 2 / Q8; A1 Lesen Test 3 / Q6; A1 Lesen Test 4 / Q8; A1 Lesen Test 5 / Q1-2; A1 Lesen Test 9 / Q7,unassessed,normal
+DR-00286,Computer,der,Computer,noun,حاسوب,computer,Mein Computer funktioniert nicht.,A1,A1 Lesen Test 2 / Q9; A1 Lesen Test 9 / Q6; A1 Lesen Test 9 / Q8,unassessed,normal
+DR-00287,Notdienst,der,Notdienste,noun,خدمة الطوارئ,emergency service,Rufen Sie den Notdienst an.,A1,A1 Lesen Test 2 / Q9; A1 Lesen Test 2 / Q11; A1 Lesen Test 6 / Q6; A1 Lesen Test 9 / Q8,unassessed,normal
+DR-00288,Reparatur,die,Reparaturen,noun,إصلاح,repair,Die Reparatur kostet 50 Euro.,A1,A1 Lesen Test 2 / Q9; A1 Lesen Test 6 / Q6,unassessed,normal
+DR-00289,Feiertag,der,Feiertage,noun,عطلة رسمية,public holiday,Am Feiertag haben wir frei.,A1,A1 Lesen Test 2 / Q9,unassessed,normal
+DR-00290,Sonderangebot,das,Sonderangebote,noun,عرض خاص,special offer,Der Computer ist im Sonderangebot.,A1,A1 Lesen Test 2 / Q9,unassessed,normal
+DR-00291,Verkaufsaktion,die,Verkaufsaktionen,noun,حملة بيع ترويجية,sales promotion,Heute gibt es eine Verkaufsaktion.,A1,A1 Lesen Test 2 / Q9,unassessed,normal
+DR-00292,PC,der,PCs,noun,حاسوب شخصي,personal computer,Ich brauche einen PC.,A1,A1 Lesen Test 2 / Q9,unassessed,normal
+DR-00293,Drucker,der,Drucker,noun,طابعة,printer,Der Drucker funktioniert nicht.,A1,A1 Lesen Test 2 / Q9,unassessed,normal
+DR-00294,Modem,das,Modems,noun,مودم,modem,Das Modem ist neu.,A1,A1 Lesen Test 2 / Q9,unassessed,normal
+DR-00295,Hersteller,der,Hersteller,noun,الشركة المصنعة / المصنّع,manufacturer,Das Gerät kommt direkt vom Hersteller.,A1,A1 Lesen Test 2 / Q9,unassessed,normal
+DR-00296,Garantie,die,Garantien,noun,ضمان,warranty,Der Computer hat zwei Jahre Garantie.,A1,A1 Lesen Test 2 / Q9,unassessed,normal
+DR-00297,Hauptstraße,die,Hauptstraßen,noun,شارع رئيسي,main street,Das Geschäft liegt an der Hauptstraße.,A1,A1 Lesen Test 2 / Q9; A1 Lesen Test 5 / Q15,unassessed,normal
+DR-00298,funktionieren,,,verb,يعمل / يشتغل,to work / function,Mein Computer funktioniert nicht mehr.,A1,A1 Lesen Test 2 / Q9,unassessed,normal
+DR-00299,wollen,,,verb,يريد,to want,Ich will keinen Computer kaufen.,A1,A1 Lesen Test 2 / Q9; A1 Lesen Test 3 / Q1-2; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 6 / Q10; A1 Lesen Test 10 / Q6; A1 Lesen Test 10 / Q8,unassessed,normal
+DR-00300,kompetent,,,adjective,كفء,competent,Der Techniker ist kompetent.,A1,A1 Lesen Test 2 / Q9,unassessed,normal
+DR-00301,preiswert,,,adjective,بسعر مناسب,inexpensive / good value,Die Reparatur ist preiswert.,A1,A1 Lesen Test 2 / Q9,unassessed,normal
+DR-00302,gebraucht,,,adjective,مستعمل,used / second-hand,Ich kaufe einen gebrauchten Computer.,A1,A1 Lesen Test 2 / Q9; A1 Lesen Test 6 / Q8,unassessed,normal
+DR-00303,einzeln,,,adjective,فردي / بعض (بحسب السياق),individual / single,Es gibt einzelne gebrauchte Computer.,A1,A1 Lesen Test 2 / Q9; A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00304,direkt,,,adverb,مباشرةً,directly,Wir kaufen direkt vom Hersteller.,A1,A1 Lesen Test 2 / Q9; A1 Lesen Test 4 / Q3-5,unassessed,normal
+DR-00305,nicht mehr,,,expression,لم يعد,no longer,Mein Computer funktioniert nicht mehr.,A1,A1 Lesen Test 2 / Q9; A1 Lesen Test 6 / Q8; A1 Lesen Test 8 / Q3-5,unassessed,normal
+DR-00306,zu günstigen Preisen,,,expression,بأسعار مناسبة,at affordable prices,Wir verkaufen Computer zu günstigen Preisen.,A1,A1 Lesen Test 2 / Q9; A1 Lesen Test 6 / Q8; A1 Lesen Test 9 / Q6,unassessed,normal
+DR-00307,mit Garantie,,,expression,بضمان,with a warranty,Ich kaufe ein Gerät mit Garantie.,A1,A1 Lesen Test 2 / Q9,unassessed,normal
+DR-00308,Flughafen,der,Flughäfen,noun,مطار,airport,Wir fahren zum Flughafen.,A1,A1 Lesen Test 2 / Q10; A1 Lesen Test 2 / Q13; A1 Lesen Test 3 / Q10; A1 Lesen Test 8 / Q3-5; A1 Lesen Test 9 / Q13; A1 Lesen Test 10 / Q1-2,unassessed,normal
+DR-00309,Flug,der,Flüge,noun,رحلة جوية,flight,Mein Flug geht um acht Uhr.,A1,A1 Lesen Test 2 / Q10; A1 Lesen Test 10 / Q7,unassessed,normal
+DR-00310,Abflug,der,Abflüge,noun,إقلاع / مغادرة الطائرة,departure,Der Abflug ist um neun Uhr.,A1,A1 Lesen Test 2 / Q10,unassessed,normal
+DR-00311,Ankunft,die,Ankünfte,noun,وصول,arrival,Die Ankunft ist um zwölf Uhr.,A1,A1 Lesen Test 2 / Q10; A1 Lesen Test 5 / Q15; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00312,Anreise,die,Anreisen,noun,رحلة الوصول إلى المكان,journey to a destination,Die Anreise ist mit dem Zug möglich.,A1,A1 Lesen Test 2 / Q10,unassessed,normal
+DR-00313,Bus,der,Busse,noun,حافلة,bus,Ich fahre mit dem Bus.,A1,A1 Lesen Test 2 / Q10; A1 Lesen Test 3 / Q10; A1 Lesen Test 3 / Q14; A1 Lesen Test 4 / Q7; A1 Lesen Test 4 / Q11; A1 Lesen Test 9 / Q11,unassessed,normal
+DR-00314,Bahn,die,Bahnen,noun,قطار / سكة حديد,railway / train,Ich fahre mit der Bahn.,A1,A1 Lesen Test 2 / Q10; A1 Lesen Test 4 / Q7; A1 Lesen Test 7 / Q9; A1 Lesen Test 10 / Q7,unassessed,normal
+DR-00315,Taxi,das,Taxis,noun,سيارة أجرة,taxi,Wir nehmen ein Taxi.,A1,A1 Lesen Test 2 / Q10; A1 Lesen Test 3 / Q10,unassessed,normal
+DR-00316,Reisebüro,das,Reisebüros,noun,مكتب سياحة وسفر,travel agency,Ich buche im Reisebüro.,A1,A1 Lesen Test 2 / Q10,unassessed,normal
+DR-00317,Parkplatzpreis,der,Parkplatzpreise,noun,سعر ركن السيارة,parking price,Die Parkplatzpreise sind günstig.,A1,A1 Lesen Test 2 / Q10,unassessed,normal
+DR-00318,Terminal,das,Terminals,noun,صالة المطار,terminal,Der Bus fährt zum Terminal.,A1,A1 Lesen Test 2 / Q10,unassessed,normal
+DR-00319,Service,der,Services,noun,خدمة,service,Der Service ist gut.,A1,A1 Lesen Test 2 / Q10,unassessed,normal
+DR-00320,Kontakt,der,Kontakte,noun,اتصال / تواصل,contact,Hier finden Sie unseren Kontakt.,A1,A1 Lesen Test 2 / Q10; A1 Lesen Test 7 / Q7; A1 Lesen Test 7 / Q9,unassessed,normal
+DR-00321,wissen,,,verb,يعرف,to know,"Ich möchte wissen, wann der Bus kommt.",A1,A1 Lesen Test 2 / Q10; A1 Lesen Test 3 / Q10; A1 Lesen Test 10 / Q6; A1 Lesen Test 10 / Q8,unassessed,normal
+DR-00322,parken,,,verb,يركن السيارة,to park,Hier können Sie parken.,A1,A1 Lesen Test 2 / Q10; A1 Lesen Test 3 / Q10; A1 Lesen Test 6 / Q11,unassessed,normal
+DR-00323,reservieren,,,verb,يحجز,to reserve,Ich möchte einen Parkplatz reservieren.,A1,A1 Lesen Test 2 / Q10; A1 Lesen Test 4 / Q6,unassessed,normal
+DR-00324,sicher,,,adjective,آمن,safe / secure,Hier kann man sicher parken.,A1,A1 Lesen Test 2 / Q10; A1 Lesen Test 3 / Q10,unassessed,normal
+DR-00325,willkommen,,,expression,مرحبًا,welcome,Willkommen am Flughafen!,A1,A1 Lesen Test 2 / Q10,unassessed,normal
+DR-00326,mit dem Auto,,,expression,بالسيارة,by car,Ich fahre mit dem Auto.,A1,A1 Lesen Test 2 / Q10,unassessed,normal
+DR-00327,Bus und Bahn,,,expression,الحافلات والقطارات,bus and rail,Ich fahre mit Bus und Bahn.,A1,A1 Lesen Test 2 / Q10; A1 Lesen Test 4 / Q7,unassessed,normal
+DR-00328,Arztpraxis,die,Arztpraxen,noun,عيادة طبيب,doctor's practice,Die Arztpraxis ist heute geschlossen.,A1,A1 Lesen Test 2 / Q11,unassessed,normal
+DR-00329,Arzt,der,Ärzte,noun,طبيب,doctor,Ich gehe zum Arzt.,A1,A1 Lesen Test 2 / Q11; A1 Lesen Test 3 / Q13; A1 Lesen Test 5 / Q11; A1 Lesen Test 10 / Q12,unassessed,normal
+DR-00330,Patient,der,Patienten,noun,مريض,patient,Der Patient wartet.,A1,A1 Lesen Test 2 / Q11,unassessed,normal
+DR-00331,Patientin,die,Patientinnen,noun,مريضة,female patient,Die Patientin hat einen Termin.,A1,A1 Lesen Test 2 / Q11,unassessed,normal
+DR-00332,Notfall,der,Notfälle,noun,حالة طارئة,emergency,Das ist ein Notfall.,A1,A1 Lesen Test 2 / Q11,unassessed,normal
+DR-00333,Freitag,der,Freitage,noun,الجمعة,Friday,Am Freitag ist die Praxis geöffnet.,A1,A1 Lesen Test 2 / Q11; A1 Lesen Test 6 / Q13; A1 Lesen Test 8 / Q11; A1 Lesen Test 9 / Q1-2; A1 Lesen Test 9 / Q3-5; A1 Lesen Test 9 / Q12; A1 Lesen Test 10 / Q1-2; A1 Lesen Test 10 / Q3-5; A1 Lesen Test 10 / Q12,unassessed,normal
+DR-00334,ärztlich,,,adjective,طبي / متعلق بالطبيب,medical,Rufen Sie den ärztlichen Notdienst an.,A1,A1 Lesen Test 2 / Q11,unassessed,normal
+DR-00335,kontaktieren,,,verb,يتواصل مع,to contact,Bitte kontaktieren Sie den Notdienst.,A1,A1 Lesen Test 2 / Q11,unassessed,normal
+DR-00336,im Notfall,,,expression,في حالة الطوارئ,in an emergency,Im Notfall rufen Sie den Arzt an.,A1,A1 Lesen Test 2 / Q11,unassessed,normal
+DR-00337,ärztlicher Notdienst,,,expression,خدمة طوارئ الأطباء,out-of-hours medical service,Der ärztliche Notdienst ist erreichbar.,A1,A1 Lesen Test 2 / Q11,unassessed,normal
+DR-00338,Urlaub haben,,,expression,يكون في إجازة,to be on holiday,Wir haben diese Woche Urlaub.,A1,A1 Lesen Test 2 / Q11,unassessed,normal
+DR-00339,diese Woche,,,expression,هذا الأسبوع,this week,Ich arbeite diese Woche.,A1,A1 Lesen Test 2 / Q11; A1 Lesen Test 4 / Q13,unassessed,normal
+DR-00340,Kleidergeschäft,das,Kleidergeschäfte,noun,محل ملابس,clothing shop,Das Kleidergeschäft ist geschlossen.,A1,A1 Lesen Test 2 / Q12,unassessed,normal
+DR-00341,Kunde,der,Kunden,noun,زبون,customer,Der Kunde kauft eine Hose.,A1,A1 Lesen Test 2 / Q12,unassessed,normal
+DR-00342,Kleidung,die,,noun,ملابس,clothing,Hier kaufen wir Kleidung.,A1,A1 Lesen Test 2 / Q12; A1 Lesen Test 6 / Q8; A1 Lesen Test 8 / Q12,unassessed,normal
+DR-00343,Mitte,die,Mitten,noun,منتصف,middle,Wir öffnen ab Mitte August.,A1,A1 Lesen Test 2 / Q12,unassessed,normal
+DR-00344,Moment,der,Momente,noun,لحظة,moment,"Einen Moment, bitte!",A1,A1 Lesen Test 2 / Q12,unassessed,normal
+DR-00345,Montag,der,Montage,noun,الاثنين,Monday,Am Montag öffnen wir wieder.,A1,A1 Lesen Test 2 / Q12; A1 Lesen Test 3 / Q1-2; A1 Lesen Test 6 / Q12; A1 Lesen Test 6 / Q13; A1 Lesen Test 8 / Q11; A1 Lesen Test 9 / Q12; A1 Lesen Test 10 / Q3-5; A1 Lesen Test 10 / Q12,unassessed,normal
+DR-00346,August,der,August,noun,أغسطس,August,Im August haben wir Urlaub.,A1,A1 Lesen Test 2 / Q12; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 7 / Q8; A1 Lesen Test 7 / Q11; A1 Lesen Test 10 / Q11,unassessed,normal
+DR-00347,geschlossen,,,adjective,مغلق,closed,Das Geschäft ist heute geschlossen.,A1,A1 Lesen Test 2 / Q12; A1 Lesen Test 6 / Q12; A1 Lesen Test 7 / Q11; A1 Lesen Test 8 / Q11; A1 Lesen Test 8 / Q13; A1 Lesen Test 10 / Q13,unassessed,normal
+DR-00348,wieder,,,adverb,مرة أخرى,again,Wir sind morgen wieder da.,A1,A1 Lesen Test 2 / Q12; A1 Lesen Test 7 / Q11; A1 Lesen Test 9 / Q3-5; A1 Lesen Test 10 / Q11,unassessed,normal
+DR-00349,im Moment,,,expression,في الوقت الحالي,at the moment,Im Moment ist das Geschäft geschlossen.,A1,A1 Lesen Test 2 / Q12,unassessed,normal
+DR-00350,Sehr geehrte Kunden,,,expression,عملاءنا الأعزاء / المحترمون,dear customers (formal),"Sehr geehrte Kunden, wir öffnen morgen.",A1,A1 Lesen Test 2 / Q12,unassessed,normal
+DR-00351,ab Mitte August,,,expression,ابتداءً من منتصف أغسطس,from mid-August,Ab Mitte August ist der Laden geöffnet.,A1,A1 Lesen Test 2 / Q12,unassessed,normal
+DR-00352,für jemanden da sein,,,expression,يكون موجودًا لخدمة / دعم شخص,to be there for someone,Wir sind wieder für Sie da.,A1,A1 Lesen Test 2 / Q12; A1 Lesen Test 9 / Q8; A1 Lesen Test 10 / Q11,unassessed,normal
+DR-00353,Raucherzone,die,Raucherzonen,noun,منطقة مخصصة للتدخين,smoking area,Bitte gehen Sie in die Raucherzone.,A1,A1 Lesen Test 2 / Q13; A1 Lesen Test 9 / Q13,unassessed,normal
+DR-00354,Ort,der,Orte,noun,مكان,place,An diesem Ort darf man nicht rauchen.,A1,A1 Lesen Test 2 / Q13; A1 Lesen Test 4 / Q8; A1 Lesen Test 9 / Q13,unassessed,normal
+DR-00355,rauchfrei,,,adjective,خالٍ من التدخين,smoke-free,Das Gebäude ist rauchfrei.,A1,A1 Lesen Test 2 / Q13; A1 Lesen Test 9 / Q13,unassessed,normal
+DR-00356,markiert,,,adjective,محدد بعلامة,marked,Die Raucherzonen sind markiert.,A1,A1 Lesen Test 2 / Q13; A1 Lesen Test 9 / Q13,unassessed,normal
+DR-00357,rauchen,,,verb,يدخن,to smoke,Hier darf man nicht rauchen.,A1,A1 Lesen Test 2 / Q13; A1 Lesen Test 9 / Q13,unassessed,normal
+DR-00358,an manchen Orten,,,expression,في بعض الأماكن,in some places,An manchen Orten darf man rauchen.,A1,A1 Lesen Test 2 / Q13; A1 Lesen Test 9 / Q13,unassessed,normal
+DR-00359,Sommerfest,das,Sommerfeste,noun,احتفال صيفي,summer festival,Am Samstag ist das Sommerfest.,A1,A1 Lesen Test 2 / Q14; A1 Lesen Test 9 / Q14,unassessed,normal
+DR-00360,Fest,das,Feste,noun,احتفال,celebration,Wir gehen zum Fest.,A1,A1 Lesen Test 2 / Q14; A1 Lesen Test 9 / Q1-2; A1 Lesen Test 9 / Q14,unassessed,normal
+DR-00361,Spaß,der,Späße,noun,مرح / متعة,fun,Das macht Spaß.,A1,A1 Lesen Test 2 / Q14; A1 Lesen Test 4 / Q13; A1 Lesen Test 9 / Q14,unassessed,normal
+DR-00362,Kulturprogramm,das,Kulturprogramme,noun,برنامج ثقافي,cultural programme,Das Fest hat ein Kulturprogramm.,A1,A1 Lesen Test 2 / Q14; A1 Lesen Test 7 / Q6; A1 Lesen Test 9 / Q14,unassessed,normal
+DR-00363,Kursteilnehmer,der,Kursteilnehmer,noun,مشارك في دورة,course participant,Die Kursteilnehmer feiern zusammen.,A1,A1 Lesen Test 2 / Q14; A1 Lesen Test 9 / Q14,unassessed,normal
+DR-00364,Kursteilnehmerin,die,Kursteilnehmerinnen,noun,مشاركة في دورة,female course participant,Die Kursteilnehmerin tanzt.,A1,A1 Lesen Test 2 / Q14; A1 Lesen Test 9 / Q14,unassessed,normal
+DR-00365,Disco,die,Discos,noun,ديسكو / حفلة رقص,disco,Ab 21 Uhr ist Disco.,A1,A1 Lesen Test 2 / Q14; A1 Lesen Test 9 / Q14,unassessed,normal
+DR-00366,Juli,der,Juli,noun,يوليو,July,Im Juli findet das Fest statt.,A1,A1 Lesen Test 2 / Q14; A1 Lesen Test 8 / Q13; A1 Lesen Test 9 / Q14,unassessed,normal
+DR-00367,tanzen,,,verb,يرقص,to dance,Wir tanzen auf dem Fest.,A1,A1 Lesen Test 2 / Q14; A1 Lesen Test 4 / Q12; A1 Lesen Test 9 / Q14,unassessed,normal
+DR-00368,Spaß haben,,,expression,يستمتع / يمرح,to have fun,Wir haben zusammen Spaß.,A1,A1 Lesen Test 2 / Q14; A1 Lesen Test 9 / Q14,unassessed,normal
+DR-00369,Schaufenster,das,Schaufenster,noun,واجهة عرض المحل,shop window,Im Schaufenster sind neue Schuhe.,A1,A1 Lesen Test 2 / Q15; A1 Lesen Test 9 / Q15,unassessed,normal
+DR-00370,Gemüseladen,der,Gemüseläden,noun,محل خضروات,vegetable shop,Der Gemüseladen ist umgezogen.,A1,A1 Lesen Test 2 / Q15; A1 Lesen Test 9 / Q15,unassessed,normal
+DR-00371,Obst,das,,noun,فاكهة,fruit,Ich kaufe frisches Obst.,A1,A1 Lesen Test 2 / Q15; A1 Lesen Test 9 / Q15,unassessed,normal
+DR-00372,Feinkost,die,,noun,مأكولات فاخرة / مختارة,delicatessen / fine foods,Der Laden verkauft Feinkost.,A1,A1 Lesen Test 2 / Q15; A1 Lesen Test 9 / Q15,unassessed,normal
+DR-00373,Familie,die,Familien,noun,عائلة,family,Meine Familie wohnt in Berlin.,A1,A1 Lesen Test 2 / Q15; A1 Lesen Test 9 / Q1-2; A1 Lesen Test 9 / Q15; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00374,umziehen,,,verb,ينتقل إلى مكان جديد,to move / relocate,Wir sind nach Berlin umgezogen.,A1,A1 Lesen Test 2 / Q15; A1 Lesen Test 3 / Q15; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 5 / Q13; A1 Lesen Test 6 / Q14; A1 Lesen Test 8 / Q14; A1 Lesen Test 9 / Q15,unassessed,normal
+DR-00375,seit,,,preposition,منذ,since / for,Ich wohne seit einem Jahr hier.,A1,A1 Lesen Test 2 / Q1-3; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 5 / Q8; A1 Lesen Test 7 / Q3-5; A1 Lesen Test 10 / Q8,unassessed,normal
+DR-00376,plus,,,adverb,بالإضافة إلى,plus,Die Wohnung hat ein Zimmer plus Küche.,A1,A1 Lesen Test 2 / Q1-3,unassessed,normal
+DR-00377,mit Herz,,,expression,بقلب طيب / بحنان,with heart,Sie sucht eine Freundin mit Herz.,A1,A1 Lesen Test 2 / Q6,unassessed,normal
+DR-00378,Es tut mir leid,,,expression,أنا آسف,I am sorry,"Es tut mir leid, ich kann nicht kommen.",A1,A1 Lesen Test 3 / Q1-2; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 7 / Q1-2,unassessed,normal
+DR-00379,leidtun,,,verb,يؤسف / يسبب الأسف,to be sorry,Das tut mir leid.,A1,A1 Lesen Test 3 / Q1-2; A1 Lesen Test 6 / Q1-2,unassessed,normal
+DR-00380,wohnen,,,verb,يسكن,to live / reside,Ich wohne in Berlin.,A1,A1 Lesen Test 3 / Q1-2; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00381,Vater,der,Väter,noun,أب,father,Mein Vater hat heute Geburtstag.,A1,A1 Lesen Test 3 / Q1-2,unassessed,normal
+DR-00382,Montagabend,der,Montagabende,noun,مساء الاثنين,Monday evening,Wir treffen uns am Montagabend.,A1,A1 Lesen Test 3 / Q1-2,unassessed,normal
+DR-00383,zurückfahren,,,verb,يعود بوسيلة نقل,to travel back,Ich fahre am Montag zurück.,A1,A1 Lesen Test 3 / Q1-2; A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00384,bitte,,,adverb,من فضلك,please,Ruf mich bitte an.,A1,A1 Lesen Test 3 / Q1-2; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 4 / Q1-2; A1 Lesen Test 4 / Q3-5; A1 Lesen Test 6 / Q10; A1 Lesen Test 8 / Q1-2; A1 Lesen Test 8 / Q13; A1 Lesen Test 9 / Q1-2,unassessed,normal
+DR-00385,Viele Grüße,,,expression,مع أطيب التحيات,best wishes,Viele Grüße aus Berlin!,A1,A1 Lesen Test 3 / Q1-2; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 5 / Q3-5,unassessed,normal
+DR-00386,liebe / lieber,,,expression,عزيزتي / عزيزي في التحية,dear (salutation),"Liebe Anna, wie geht es dir?",A1,A1 Lesen Test 3 / Q1-2; A1 Lesen Test 3 / Q3-5; A1 Lesen Test 5 / Q1-2; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 8 / Q1-2; A1 Lesen Test 8 / Q3-5,unassessed,normal
+DR-00387,am Wochenende,,,expression,في عطلة نهاية الأسبوع,at the weekend,Am Wochenende besuche ich meine Eltern.,A1,A1 Lesen Test 3 / Q1-2; A1 Lesen Test 3 / Q9; A1 Lesen Test 4 / Q7; A1 Lesen Test 4 / Q14; A1 Lesen Test 7 / Q3-5; A1 Lesen Test 7 / Q9; A1 Lesen Test 10 / Q13,unassessed,normal
+DR-00388,Tag,der,Tage,noun,يوم,day,Ein Tag hat 24 Stunden.,A1,A1 Lesen Test 3 / Q3-5; A1 Lesen Test 5 / Q8; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 6 / Q14; A1 Lesen Test 7 / Q1-2; A1 Lesen Test 10 / Q1-2,unassessed,normal
+DR-00389,seit zwei Tagen,,,expression,منذ يومين,for two days,Ich bin seit zwei Tagen hier.,A1,A1 Lesen Test 3 / Q3-5,unassessed,normal
+DR-00390,morgen,,,adverb,غدًا,tomorrow,Morgen komme ich zu dir.,A1,A1 Lesen Test 3 / Q3-5; A1 Lesen Test 3 / Q15; A1 Lesen Test 8 / Q3-5; A1 Lesen Test 9 / Q3-5; A1 Lesen Test 10 / Q6,unassessed,normal
+DR-00391,Einweihungsparty,die,Einweihungspartys,noun,حفلة الاحتفال بالانتقال إلى منزل جديد,housewarming party,Wir machen eine Einweihungsparty.,A1,A1 Lesen Test 3 / Q3-5,unassessed,normal
+DR-00392,Leute,die,Leute,plural noun,ناس,people,Viele Leute kommen zur Party.,A1,A1 Lesen Test 3 / Q3-5; A1 Lesen Test 9 / Q10,unassessed,normal
+DR-00393,Nachbar,der,Nachbarn,noun,جار,neighbor,Mein Nachbar ist sehr nett.,A1,A1 Lesen Test 3 / Q3-5; A1 Lesen Test 8 / Q1-2,unassessed,normal
+DR-00394,nett,,,adjective,لطيف,nice / friendly,Die Nachbarn sind nett.,A1,A1 Lesen Test 3 / Q3-5,unassessed,normal
+DR-00395,Lust,die,,noun,رغبة,desire / inclination,Ich habe Lust auf Musik.,A1,A1 Lesen Test 3 / Q3-5; A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00396,Lust haben,,,expression,لديه رغبة في,to feel like / want to,Hast du Lust zu tanzen?,A1,A1 Lesen Test 3 / Q3-5; A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00397,Party,die,Partys,noun,حفلة,party,Wir gehen zur Party.,A1,A1 Lesen Test 3 / Q3-5; A1 Lesen Test 4 / Q12; A1 Lesen Test 7 / Q1-2; A1 Lesen Test 8 / Q1-2; A1 Lesen Test 8 / Q7,unassessed,normal
+DR-00398,bringen,,,verb,يحضر / يجلب,to bring,Ich bringe Getränke.,A1,A1 Lesen Test 3 / Q3-5; A1 Lesen Test 5 / Q14,unassessed,normal
+DR-00399,einige,,,pronoun,بعض / عدة,some / a few,Einige Gäste kommen später.,A1,A1 Lesen Test 3 / Q3-5,unassessed,normal
+DR-00400,Musik-CD,die,Musik-CDs,noun,قرص موسيقي,music CD,Ich habe einige Musik-CDs.,A1,A1 Lesen Test 3 / Q3-5,unassessed,normal
+DR-00401,Musik,die,,noun,موسيقى,music,Wir hören zusammen Musik.,A1,A1 Lesen Test 3 / Q3-5; A1 Lesen Test 4 / Q12; A1 Lesen Test 10 / Q14,unassessed,normal
+DR-00402,hören,,,verb,يسمع / يستمع,to hear / listen,Ich höre gern Musik.,A1,A1 Lesen Test 3 / Q3-5; A1 Lesen Test 10 / Q14,unassessed,normal
+DR-00403,Adresse,die,Adressen,noun,عنوان,address,Wie ist deine Adresse?,A1,A1 Lesen Test 3 / Q3-5; A1 Lesen Test 6 / Q14; A1 Lesen Test 10 / Q9,unassessed,normal
+DR-00404,Erdgeschoss,das,Erdgeschosse,noun,الطابق الأرضي,ground floor,Die Wohnung liegt im Erdgeschoss.,A1,A1 Lesen Test 3 / Q3-5; A1 Lesen Test 6 / Q15,unassessed,normal
+DR-00405,kennen,,,verb,يعرف / على معرفة بـ,to know / be familiar with,Ich kenne die Nachbarn.,A1,A1 Lesen Test 3 / Q3-5,unassessed,normal
+DR-00406,noch nicht,,,expression,ليس بعد,not yet,Ich kenne ihn noch nicht.,A1,A1 Lesen Test 3 / Q3-5,unassessed,normal
+DR-00407,Gast,der,Gäste,noun,ضيف,guest,Die Gäste kommen um sieben.,A1,A1 Lesen Test 3 / Q3-5,unassessed,normal
+DR-00408,mitbringen,,,verb,يحضر معه,to bring along,Kannst du Musik mitbringen?,A1,A1 Lesen Test 3 / Q3-5; A1 Lesen Test 4 / Q1-2; A1 Lesen Test 4 / Q12; A1 Lesen Test 8 / Q1-2,unassessed,normal
+DR-00409,Samstagmittag,der,Samstagmittage,noun,ظهر السبت,Saturday noon,Am Samstagmittag essen wir im Garten.,A1,A1 Lesen Test 3 / Q6,unassessed,normal
+DR-00410,Garten,der,Gärten,noun,حديقة,garden,Wir sitzen im Garten.,A1,A1 Lesen Test 3 / Q6; A1 Lesen Test 6 / Q9; A1 Lesen Test 8 / Q7; A1 Lesen Test 8 / Q13,unassessed,normal
+DR-00411,Natur,die,,noun,طبيعة,nature,Ich bin gern in der Natur.,A1,A1 Lesen Test 3 / Q6; A1 Lesen Test 5 / Q9,unassessed,normal
+DR-00412,Mittagstisch,der,Mittagstische,noun,وجبة غداء يقدمها المطعم,lunch menu / lunch service,Das Restaurant bietet einen günstigen Mittagstisch.,A1,A1 Lesen Test 3 / Q6,unassessed,normal
+DR-00413,Nachmittag,der,Nachmittage,noun,بعد الظهر,afternoon,Am Nachmittag fahre ich nach Hause.,A1,A1 Lesen Test 3 / Q8; A1 Lesen Test 3 / Q13,unassessed,normal
+DR-00414,Zug,der,Züge,noun,قطار,train,Der Zug kommt um zwei Uhr.,A1,A1 Lesen Test 3 / Q8; A1 Lesen Test 5 / Q1-2; A1 Lesen Test 7 / Q9; A1 Lesen Test 8 / Q3-5; A1 Lesen Test 10 / Q10,unassessed,normal
+DR-00415,Bahnhof,der,Bahnhöfe,noun,محطة قطار,train station,Wir treffen uns am Bahnhof.,A1,A1 Lesen Test 3 / Q8; A1 Lesen Test 4 / Q11; A1 Lesen Test 8 / Q3-5; A1 Lesen Test 10 / Q10,unassessed,normal
+DR-00416,ab,,,preposition,ابتداءً من / من حد أدنى؛ مغادرة في جدول الرحلات,from / starting at; departure (timetable),Ab morgen gilt das Ticket.,A1,A1 Lesen Test 3 / Q8; A1 Lesen Test 3 / Q14; A1 Lesen Test 4 / Q1-2; A1 Lesen Test 6 / Q12; A1 Lesen Test 6 / Q14; A1 Lesen Test 7 / Q12; A1 Lesen Test 7 / Q15; A1 Lesen Test 9 / Q14; A1 Lesen Test 10 / Q11,unassessed,normal
+DR-00417,an (Fahrplan),,,expression,موعد الوصول في جدول الرحلات,arrival (timetable abbreviation),Im Fahrplan steht: an 14 Uhr.,A1,A1 Lesen Test 3 / Q8,unassessed,normal
+DR-00418,mit dem Zug fahren,,,expression,يسافر بالقطار,to travel by train,Ich fahre mit dem Zug nach Berlin.,A1,A1 Lesen Test 3 / Q8; A1 Lesen Test 7 / Q9; A1 Lesen Test 8 / Q3-5; A1 Lesen Test 10 / Q10,unassessed,normal
+DR-00419,Führerschein,der,Führerscheine,noun,رخصة قيادة,driving licence,Ich habe einen Führerschein.,A1,A1 Lesen Test 3 / Q9,unassessed,normal
+DR-00420,Fahrerin,die,Fahrerinnen,noun,سائقة,female driver,Die Fahrerin arbeitet am Wochenende.,A1,A1 Lesen Test 3 / Q9,unassessed,normal
+DR-00421,Supermarkt,der,Supermärkte,noun,سوبر ماركت,supermarket,Ich arbeite im Supermarkt.,A1,A1 Lesen Test 3 / Q9,unassessed,normal
+DR-00422,Stundenlohn,der,Stundenlöhne,noun,أجر الساعة,hourly wage,Der Stundenlohn beträgt 15 Euro.,A1,A1 Lesen Test 3 / Q9,unassessed,normal
+DR-00423,gute Bezahlung,,,expression,أجر جيد,good pay,Die Firma bietet gute Bezahlung.,A1,A1 Lesen Test 3 / Q9,unassessed,normal
+DR-00424,flexible Arbeitszeit,,,expression,ساعات عمل مرنة,flexible working hours,Ich suche einen Job mit flexibler Arbeitszeit.,A1,A1 Lesen Test 3 / Q9,unassessed,normal
+DR-00425,Zentrum,das,Zentren,noun,وسط المدينة / مركز,center / city center,Wir fahren ins Zentrum.,A1,A1 Lesen Test 3 / Q10,unassessed,normal
+DR-00426,Minibus,der,Minibusse,noun,حافلة صغيرة,minibus,Der Minibus fährt in die Stadt.,A1,A1 Lesen Test 3 / Q10,unassessed,normal
+DR-00427,Eingang,der,Eingänge,noun,مدخل,entrance,Wir warten am Eingang.,A1,A1 Lesen Test 3 / Q11; A1 Lesen Test 5 / Q14; A1 Lesen Test 8 / Q13; A1 Lesen Test 8 / Q14; A1 Lesen Test 8 / Q15; A1 Lesen Test 10 / Q14,unassessed,normal
+DR-00428,Eintritt,der,Eintritte,noun,دخول / رسوم الدخول,admission / entrance fee,Der Eintritt kostet zehn Euro.,A1,A1 Lesen Test 3 / Q11; A1 Lesen Test 4 / Q12,unassessed,normal
+DR-00429,Speise,die,Speisen,noun,طبق / طعام,dish / food,Die Speisen sind lecker.,A1,A1 Lesen Test 3 / Q11,unassessed,normal
+DR-00430,heute,,,adverb,اليوم,today,Heute ist das Restaurant geöffnet.,A1,A1 Lesen Test 3 / Q11; A1 Lesen Test 3 / Q15; A1 Lesen Test 4 / Q13; A1 Lesen Test 5 / Q1-2; A1 Lesen Test 5 / Q12; A1 Lesen Test 5 / Q13; A1 Lesen Test 8 / Q3-5; A1 Lesen Test 10 / Q6; A1 Lesen Test 10 / Q11; A1 Lesen Test 10 / Q14,unassessed,normal
+DR-00431,Bank,die,Banken,noun,بنك,bank,Ich gehe zur Bank.,A1,A1 Lesen Test 3 / Q12; A1 Lesen Test 9 / Q12,unassessed,normal
+DR-00432,Samstagnachmittag,der,Samstagnachmittage,noun,بعد ظهر السبت,Saturday afternoon,Am Samstagnachmittag ist die Bank geschlossen.,A1,A1 Lesen Test 3 / Q12; A1 Lesen Test 4 / Q14,unassessed,normal
+DR-00433,Geld,das,Gelder,noun,مال,money,Ich brauche Geld.,A1,A1 Lesen Test 3 / Q12,unassessed,normal
+DR-00434,überweisen,,,verb,يحوّل المال,to transfer money,Ich überweise das Geld morgen.,A1,A1 Lesen Test 3 / Q12,unassessed,normal
+DR-00435,Geld überweisen,,,expression,يحوّل أموالًا,to transfer money,Kann ich hier Geld überweisen?,A1,A1 Lesen Test 3 / Q12,unassessed,normal
+DR-00436,am Nachmittag,,,expression,بعد الظهر,in the afternoon,Die Praxis ist am Nachmittag geöffnet.,A1,A1 Lesen Test 3 / Q13,unassessed,normal
+DR-00437,Internet,das,,noun,الإنترنت,internet,Ich suche Informationen im Internet.,A1,A1 Lesen Test 3 / Q14; A1 Lesen Test 9 / Q6,unassessed,normal
+DR-00438,Gruppenkarte,die,Gruppenkarten,noun,تذكرة جماعية,group ticket,Wir kaufen eine Gruppenkarte.,A1,A1 Lesen Test 3 / Q14,unassessed,normal
+DR-00439,bis zu,,,expression,حتى حد أقصى,up to,Bis zu drei Personen können mitfahren.,A1,A1 Lesen Test 3 / Q14,unassessed,normal
+DR-00440,Person,die,Personen,noun,شخص,person,Das Ticket gilt für drei Personen.,A1,A1 Lesen Test 3 / Q14,unassessed,normal
+DR-00441,kostenlos,,,adjective/adverb,مجاني / مجانًا,free of charge,Kinder fahren kostenlos.,A1,A1 Lesen Test 3 / Q14; A1 Lesen Test 4 / Q12,unassessed,normal
+DR-00442,Ticket,das,Tickets,noun,تذكرة,ticket,Das Ticket kostet zehn Euro.,A1,A1 Lesen Test 3 / Q14; A1 Lesen Test 4 / Q6,unassessed,normal
+DR-00443,gelten,,,verb,يسري / يكون صالحًا,to be valid / apply,Das Ticket gilt heute.,A1,A1 Lesen Test 3 / Q14,unassessed,normal
+DR-00444,Gruppe,die,Gruppen,noun,مجموعة,group,Wir reisen in einer Gruppe.,A1,A1 Lesen Test 3 / Q14; A1 Lesen Test 7 / Q12; A1 Lesen Test 9 / Q6,unassessed,normal
+DR-00445,zur Schule fahren,,,expression,يذهب إلى المدرسة بوسيلة نقل,to travel to school,Ich fahre mit dem Bus zur Schule.,A1,A1 Lesen Test 3 / Q14,unassessed,normal
+DR-00446,Bäckerei,die,Bäckereien,noun,مخبز,bakery,Ich kaufe Brot in der Bäckerei.,A1,A1 Lesen Test 3 / Q15; A1 Lesen Test 5 / Q13,unassessed,normal
+DR-00447,ab morgen,,,expression,ابتداءً من غد,starting tomorrow,Ab morgen ist der Laden geöffnet.,A1,A1 Lesen Test 3 / Q15,unassessed,normal
+DR-00448,schon heute,,,expression,اليوم بالفعل,as early as today,Du kannst schon heute kommen.,A1,A1 Lesen Test 3 / Q15,unassessed,normal
+DR-00449,werden,,,verb,يصبح / يبلغ عمرًا,to become / turn (age),Ich werde morgen 25.,A1,A1 Lesen Test 4 / Q1-2; A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00450,einladen,,,verb,يدعو,to invite,Ich lade dich zur Party ein.,A1,A1 Lesen Test 4 / Q1-2; A1 Lesen Test 4 / Q3-5; A1 Lesen Test 8 / Q1-2,unassessed,normal
+DR-00451,Schlosspark,der,Schlossparks,noun,حديقة القصر,palace park,Wir treffen uns im Schlosspark.,A1,A1 Lesen Test 4 / Q1-2,unassessed,normal
+DR-00452,Picknick,das,Picknicks,noun,نزهة مع تناول الطعام,picnic,Wir machen ein Picknick.,A1,A1 Lesen Test 4 / Q1-2,unassessed,normal
+DR-00453,Kuchen,der,Kuchen,noun,كعكة,cake,Kannst du einen Kuchen mitbringen?,A1,A1 Lesen Test 4 / Q1-2; A1 Lesen Test 8 / Q1-2,unassessed,normal
+DR-00454,Regen,der,,noun,مطر,rain,Bei Regen bleiben wir zu Hause.,A1,A1 Lesen Test 4 / Q1-2,unassessed,normal
+DR-00455,bei Regen,,,expression,في حالة المطر,if it rains,Bei Regen feiern wir drinnen.,A1,A1 Lesen Test 4 / Q1-2,unassessed,normal
+DR-00456,zu Hause,,,expression,في المنزل,at home,Ich bin heute zu Hause.,A1,A1 Lesen Test 4 / Q1-2; A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00457,bei mir zu Hause,,,expression,في منزلي,at my place,Wir essen bei mir zu Hause.,A1,A1 Lesen Test 4 / Q1-2,unassessed,normal
+DR-00458,antworten,,,verb,يجيب / يرد,to answer / reply,Bitte antworte bald.,A1,A1 Lesen Test 4 / Q1-2; A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00459,bald,,,adverb,قريبًا,soon,Bis bald!,A1,A1 Lesen Test 4 / Q1-2; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 6 / Q14,unassessed,normal
+DR-00460,mitkommen,,,verb,يأتي مع شخص,to come along,Kann dein Freund mitkommen?,A1,A1 Lesen Test 4 / Q1-2; A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00461,25 werden,,,expression,يبلغ 25 عامًا,to turn 25,Ich werde im August 25.,A1,A1 Lesen Test 4 / Q1-2,unassessed,normal
+DR-00462,Donnerstag,der,Donnerstage,noun,الخميس,Thursday,Am Donnerstag habe ich Zeit.,A1,A1 Lesen Test 4 / Q3-5; A1 Lesen Test 6 / Q13; A1 Lesen Test 9 / Q12; A1 Lesen Test 10 / Q12,unassessed,normal
+DR-00463,Projekt,das,Projekte,noun,مشروع,project,Wir sprechen über das Projekt.,A1,A1 Lesen Test 4 / Q3-5,unassessed,normal
+DR-00464,Chefin,die,Chefinnen,noun,مديرة / رئيسة العمل,female boss,Meine Chefin lädt uns ein.,A1,A1 Lesen Test 4 / Q3-5,unassessed,normal
+DR-00465,Mittagessen,das,Mittagessen,noun,الغداء,lunch,Das Mittagessen ist um 13 Uhr.,A1,A1 Lesen Test 4 / Q3-5; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00466,gemeinsam,,,adverb,معًا / بشكل مشترك,together,Wir gehen gemeinsam ins Restaurant.,A1,A1 Lesen Test 4 / Q3-5,unassessed,normal
+DR-00467,Termin,der,Termine,noun,موعد,appointment,Der Termin ist am Vormittag.,A1,A1 Lesen Test 4 / Q3-5; A1 Lesen Test 5 / Q11; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 6 / Q13,unassessed,normal
+DR-00468,Herr,der,Herren,noun,السيد,Mr. / gentleman,Herr Müller kommt um elf Uhr.,A1,A1 Lesen Test 4 / Q3-5; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 8 / Q3-5,unassessed,normal
+DR-00469,Frau,die,Frauen,noun,السيدة / امرأة,Ms. / woman,Frau Müller arbeitet hier.,A1,A1 Lesen Test 4 / Q3-5; A1 Lesen Test 6 / Q1-2; A1 Lesen Test 7 / Q3-5; A1 Lesen Test 8 / Q1-2; A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00470,mit freundlichen Grüßen,,,expression,مع أطيب التحيات (ختام رسمي),kind regards,"Mit freundlichen Grüßen, Anna Müller.",A1,A1 Lesen Test 4 / Q3-5; A1 Lesen Test 7 / Q3-5; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00471,über etwas sprechen,,,expression,يتحدث عن شيء,to talk about something,Wir sprechen über den Termin.,A1,A1 Lesen Test 4 / Q3-5,unassessed,normal
+DR-00472,zum Mittagessen einladen,,,expression,يدعو لتناول الغداء,to invite to lunch,Sie lädt uns zum Mittagessen ein.,A1,A1 Lesen Test 4 / Q3-5,unassessed,normal
+DR-00473,am Vormittag,,,expression,في فترة ما قبل الظهر,in the morning,Am Vormittag arbeite ich.,A1,A1 Lesen Test 4 / Q3-5,unassessed,normal
+DR-00474,Zeit haben,,,expression,لديه وقت,to have time,Hast du morgen Zeit?,A1,A1 Lesen Test 4 / Q3-5; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 6 / Q1-2,unassessed,normal
+DR-00475,bis,,,preposition,حتى,until / up to,Wir arbeiten bis zwölf Uhr.,A1,A1 Lesen Test 4 / Q3-5; A1 Lesen Test 4 / Q6; A1 Lesen Test 4 / Q10; A1 Lesen Test 4 / Q14; A1 Lesen Test 5 / Q12; A1 Lesen Test 6 / Q7; A1 Lesen Test 8 / Q11; A1 Lesen Test 8 / Q13; A1 Lesen Test 8 / Q15,unassessed,normal
+DR-00476,Platz,der,Plätze,noun,ميدان / مكان,square / place,Wir treffen uns auf dem Platz.,A1,A1 Lesen Test 4 / Q3-5; A1 Lesen Test 5 / Q3-5; A1 Lesen Test 8 / Q3-5; A1 Lesen Test 8 / Q6,unassessed,normal
+DR-00477,Film,der,Filme,noun,فيلم,film / movie,Wir sehen heute einen Film.,A1,A1 Lesen Test 4 / Q6; A1 Lesen Test 7 / Q1-2; A1 Lesen Test 7 / Q6,unassessed,normal
+DR-00478,Kino,das,Kinos,noun,سينما,cinema,Wir gehen ins Kino.,A1,A1 Lesen Test 4 / Q6; A1 Lesen Test 4 / Q7; A1 Lesen Test 7 / Q6; A1 Lesen Test 10 / Q9,unassessed,normal
+DR-00479,laufen,,,verb,يمشي / يُعرض (فيلم),to walk / be showing,Der Film läuft heute im Kino.,A1,A1 Lesen Test 4 / Q6; A1 Lesen Test 7 / Q6,unassessed,normal
+DR-00480,Kino-Fan,der,Kino-Fans,noun,محب السينما,cinema fan,Ich bin ein großer Kino-Fan.,A1,A1 Lesen Test 4 / Q6,unassessed,normal
+DR-00481,privat,,,adjective/adverb,خاص / في الحياة الخاصة,private / privately,Was macht er privat?,A1,A1 Lesen Test 4 / Q6,unassessed,normal
+DR-00482,Klassiker,der,Klassiker,noun,عمل كلاسيكي,classic,Dieser Film ist ein Klassiker.,A1,A1 Lesen Test 4 / Q6,unassessed,normal
+DR-00483,Moderne,die,,noun,العصر الحديث / الحداثة,modern era,Das Museum zeigt Kunst der Moderne.,A1,A1 Lesen Test 4 / Q6,unassessed,normal
+DR-00484,Filmwelt,die,Filmwelten,noun,عالم السينما,world of film,Die Filmwelt ist interessant.,A1,A1 Lesen Test 4 / Q6,unassessed,normal
+DR-00485,sehen,,,verb,يرى / يشاهد,to see / watch,Ich möchte einen Film sehen.,A1,A1 Lesen Test 4 / Q6; A1 Lesen Test 7 / Q6,unassessed,normal
+DR-00486,Wo läuft was?,,,expression,أين يُعرض ماذا؟,what is showing where?,Wo läuft was? Schau ins Kinoprogramm.,A1,A1 Lesen Test 4 / Q6,unassessed,normal
+DR-00487,und Co.,,,expression,وغيرهم,and others,Hier lesen Sie über Schauspieler und Co.,A1,A1 Lesen Test 4 / Q6,unassessed,normal
+DR-00488,Radtour,die,Radtouren,noun,جولة بالدراجة,cycling tour,Wir machen eine Radtour am Fluss.,A1,A1 Lesen Test 4 / Q7,unassessed,normal
+DR-00489,Start,der,Starts,noun,بداية / نقطة الانطلاق,start,Der Start ist in Köln.,A1,A1 Lesen Test 4 / Q7,unassessed,normal
+DR-00490,Ziel,das,Ziele,noun,هدف / وجهة,goal / destination,Unser Ziel ist Mainz.,A1,A1 Lesen Test 4 / Q7; A1 Lesen Test 5 / Q9; A1 Lesen Test 7 / Q9,unassessed,normal
+DR-00491,organisieren,,,verb,ينظم,to organize,Wir organisieren eine Tour.,A1,A1 Lesen Test 4 / Q7; A1 Lesen Test 6 / Q7; A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00492,Tour,die,Touren,noun,جولة,tour,Die Tour dauert zwei Stunden.,A1,A1 Lesen Test 4 / Q7,unassessed,normal
+DR-00493,Kultur,die,Kulturen,noun,ثقافة,culture,Ich interessiere mich für Kultur.,A1,A1 Lesen Test 4 / Q7; A1 Lesen Test 5 / Q9; A1 Lesen Test 6 / Q7; A1 Lesen Test 7 / Q10,unassessed,normal
+DR-00494,Theater,das,Theater,noun,مسرح,theater,Wir gehen ins Theater.,A1,A1 Lesen Test 4 / Q7; A1 Lesen Test 7 / Q13; A1 Lesen Test 10 / Q9,unassessed,normal
+DR-00495,vieles mehr,,,expression,وأشياء كثيرة أخرى,much more,Hier gibt es Bücher und vieles mehr.,A1,A1 Lesen Test 4 / Q7,unassessed,normal
+DR-00496,Fahrrad fahren,,,expression,يركب الدراجة,to ride a bicycle,Ich fahre gern Fahrrad.,A1,A1 Lesen Test 4 / Q7,unassessed,normal
+DR-00497,lernen,,,verb,يتعلم,to learn,Ich lerne Deutsch.,A1,A1 Lesen Test 4 / Q8; A1 Lesen Test 5 / Q6; A1 Lesen Test 6 / Q7; A1 Lesen Test 8 / Q9; A1 Lesen Test 9 / Q10,unassessed,normal
+DR-00498,Kochkurs,der,Kochkurse,noun,دورة طبخ,cooking course,Wir machen einen Kochkurs.,A1,A1 Lesen Test 4 / Q8; A1 Lesen Test 9 / Q10,unassessed,normal
+DR-00499,allein,,,adverb,بمفرده,alone,Ich gehe allein ins Kino.,A1,A1 Lesen Test 4 / Q8,unassessed,normal
+DR-00500,planen,,,verb,يخطط,to plan,Wir planen ein Treffen.,A1,A1 Lesen Test 4 / Q8,unassessed,normal
+DR-00501,Treffen,das,Treffen,noun,لقاء,meeting,Das Treffen ist morgen.,A1,A1 Lesen Test 4 / Q8,unassessed,normal
+DR-00502,Test,der,Tests,noun,اختبار,test,Der Test ist einfach.,A1,A1 Lesen Test 4 / Q8; A1 Lesen Test 4 / Q10; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00503,mit Freunden,,,expression,مع الأصدقاء,with friends,Ich esse mit Freunden.,A1,A1 Lesen Test 4 / Q8,unassessed,normal
+DR-00504,Beruf,der,Berufe,noun,مهنة,profession,Was ist dein Beruf?,A1,A1 Lesen Test 4 / Q9; A1 Lesen Test 5 / Q9,unassessed,normal
+DR-00505,Branche,die,Branchen,noun,قطاع / مجال عمل,industry / sector,Er arbeitet in der IT-Branche.,A1,A1 Lesen Test 4 / Q9,unassessed,normal
+DR-00506,Stelle,die,Stellen,noun,وظيفة / منصب,job position,Ich suche eine neue Stelle.,A1,A1 Lesen Test 4 / Q9,unassessed,normal
+DR-00507,Karriere,die,Karrieren,noun,مسيرة مهنية,career,Sie macht Karriere.,A1,A1 Lesen Test 4 / Q9,unassessed,normal
+DR-00508,Karriere machen,,,expression,يتقدم مهنيًا,to build a successful career,Er möchte Karriere machen.,A1,A1 Lesen Test 4 / Q9,unassessed,normal
+DR-00509,Weg,der,Wege,noun,طريق,way / path,Das ist der Weg zum Bahnhof.,A1,A1 Lesen Test 4 / Q9,unassessed,normal
+DR-00510,perfekt,,,adjective,مثالي,perfect,Das ist der perfekte Job.,A1,A1 Lesen Test 4 / Q9,unassessed,normal
+DR-00511,Traumjob,der,Traumjobs,noun,وظيفة الأحلام,dream job,Ich habe meinen Traumjob gefunden.,A1,A1 Lesen Test 4 / Q9,unassessed,normal
+DR-00512,Buch,das,Bücher,noun,كتاب,book,Ich lese ein Buch.,A1,A1 Lesen Test 4 / Q9; A1 Lesen Test 5 / Q3-5,unassessed,normal
+DR-00513,Handel,der,,noun,تجارة / البيع بالتجزئة,trade / retail,Das Buch ist im Handel erhältlich.,A1,A1 Lesen Test 4 / Q9,unassessed,normal
+DR-00514,im Handel,,,expression,في المتاجر / في الأسواق,available in shops,Das Buch gibt es im Handel.,A1,A1 Lesen Test 4 / Q9,unassessed,normal
+DR-00515,eine Stelle finden,,,expression,يعثر على وظيفة,to find a job,Ich möchte eine Stelle finden.,A1,A1 Lesen Test 4 / Q9,unassessed,normal
+DR-00516,trainieren,,,verb,يتدرب,to train / work out,Ich trainiere jeden Tag.,A1,A1 Lesen Test 4 / Q10; A1 Lesen Test 4 / Q13,unassessed,normal
+DR-00517,Club,der,Clubs,noun,نادٍ,club,Wir suchen einen Sportclub.,A1,A1 Lesen Test 4 / Q10; A1 Lesen Test 5 / Q10,unassessed,normal
+DR-00518,Online-Shop,der,Online-Shops,noun,متجر إلكتروني,online shop,Der Online-Shop verkauft Fahrräder.,A1,A1 Lesen Test 4 / Q10,unassessed,normal
+DR-00519,Artikel,der,Artikel,noun,سلعة / منتج,item / product,Der Laden hat viele Artikel.,A1,A1 Lesen Test 4 / Q10,unassessed,normal
+DR-00520,Ausrüstung,die,Ausrüstungen,noun,معدات / تجهيزات,equipment,Wir brauchen eine gute Ausrüstung.,A1,A1 Lesen Test 4 / Q10,unassessed,normal
+DR-00521,Ski-Ausrüstung,die,Ski-Ausrüstungen,noun,معدات التزلج,ski equipment,Ich kaufe eine Ski-Ausrüstung.,A1,A1 Lesen Test 4 / Q10,unassessed,normal
+DR-00522,Sporttyp,der,Sporttypen,noun,نوع الشخصية الرياضية,sporting type,Welcher Sporttyp bist du?,A1,A1 Lesen Test 4 / Q10,unassessed,normal
+DR-00523,müde,,,adjective,متعب,tired,Ich bin heute müde.,A1,A1 Lesen Test 4 / Q10,unassessed,normal
+DR-00524,Fitness,die,,noun,لياقة بدنية,fitness,Fitness ist mir wichtig.,A1,A1 Lesen Test 4 / Q10,unassessed,normal
+DR-00525,Trainer,der,Trainer,noun,مدرب,trainer / coach,Der Trainer hilft mir.,A1,A1 Lesen Test 4 / Q10; A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00526,professionell,,,adjective,احترافي / مهني,professional,Sie trainiert mit einem professionellen Trainer.,A1,A1 Lesen Test 4 / Q10,unassessed,normal
+DR-00527,Gymnastik,die,,noun,تمارين بدنية,gymnastics,Wir machen Gymnastik.,A1,A1 Lesen Test 4 / Q10,unassessed,normal
+DR-00528,Aerobic,die,,noun,تمارين أيروبيك,aerobics,Im Club gibt es Aerobic.,A1,A1 Lesen Test 4 / Q10,unassessed,normal
+DR-00529,rund um,,,expression,كل ما يتعلق بـ,all about,Hier gibt es alles rund ums Fahrrad.,A1,A1 Lesen Test 4 / Q10; A1 Lesen Test 10 / Q6,unassessed,normal
+DR-00530,Sport machen,,,expression,يمارس الرياضة,to do sports,Ich mache jeden Morgen Sport.,A1,A1 Lesen Test 4 / Q10; A1 Lesen Test 6 / Q3-5; A1 Lesen Test 6 / Q10; A1 Lesen Test 8 / Q15,unassessed,normal
+DR-00531,von ... bis ...,,,expression,من ... إلى ...,from ... to ...,Wir haben von acht bis zwölf Uhr geöffnet.,A1,A1 Lesen Test 4 / Q10; A1 Lesen Test 4 / Q14; A1 Lesen Test 7 / Q8; A1 Lesen Test 7 / Q11; A1 Lesen Test 8 / Q15; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00532,Bushaltestelle,die,Bushaltestellen,noun,موقف الحافلة,bus stop,Die Bushaltestelle ist dort.,A1,A1 Lesen Test 4 / Q11; A1 Lesen Test 9 / Q11,unassessed,normal
+DR-00533,Haltestelle,die,Haltestellen,noun,محطة توقف,stop,Der Bus hält an der Haltestelle.,A1,A1 Lesen Test 4 / Q11,unassessed,normal
+DR-00534,Achtung,,,expression,انتبه / تحذير,attention / warning,"Achtung, hier sind Bauarbeiten!",A1,A1 Lesen Test 4 / Q11; A1 Lesen Test 4 / Q14; A1 Lesen Test 7 / Q14; A1 Lesen Test 9 / Q11; A1 Lesen Test 10 / Q15,unassessed,normal
+DR-00535,Bauarbeiten,die,Bauarbeiten,plural noun,أعمال البناء,construction work,Wegen Bauarbeiten fährt der Bus anders.,A1,A1 Lesen Test 4 / Q11; A1 Lesen Test 10 / Q13,unassessed,normal
+DR-00536,zwischen,,,preposition,بين,between,Der Laden ist zwischen 12 und 14 Uhr geschlossen.,A1,A1 Lesen Test 4 / Q11; A1 Lesen Test 5 / Q1-2,unassessed,normal
+DR-00537,nachts,,,adverb,ليلًا,at night,Nachts fährt hier kein Bus.,A1,A1 Lesen Test 4 / Q11,unassessed,normal
+DR-00538,Studentenwohnheim,das,Studentenwohnheime,noun,سكن الطلاب,student dormitory,Ich wohne im Studentenwohnheim.,A1,A1 Lesen Test 4 / Q12,unassessed,normal
+DR-00539,Clubraum,der,Clubräume,noun,غرفة النادي,club room,Die Party ist im Clubraum.,A1,A1 Lesen Test 4 / Q12,unassessed,normal
+DR-00540,Snack,der,Snacks,noun,وجبة خفيفة,snack,An der Bar gibt es Snacks.,A1,A1 Lesen Test 4 / Q12,unassessed,normal
+DR-00541,Bar,die,Bars,noun,بار / مكان تقديم المشروبات,bar,Wir sitzen an der Bar.,A1,A1 Lesen Test 4 / Q12,unassessed,normal
+DR-00542,jedes Wochenende,,,expression,كل عطلة نهاية أسبوع,every weekend,Wir feiern jedes Wochenende.,A1,A1 Lesen Test 4 / Q12,unassessed,normal
+DR-00543,Eintritt kostenlos,,,expression,الدخول مجاني,free admission,Heute ist der Eintritt kostenlos.,A1,A1 Lesen Test 4 / Q12,unassessed,normal
+DR-00544,Tennisclub,der,Tennisclubs,noun,نادي التنس,tennis club,Ich bin im Tennisclub.,A1,A1 Lesen Test 4 / Q13,unassessed,normal
+DR-00545,Tenniskurs,der,Tenniskurse,noun,دورة تنس,tennis course,Der Tenniskurs beginnt heute.,A1,A1 Lesen Test 4 / Q13,unassessed,normal
+DR-00546,krank,,,adjective,مريض,ill / sick,Unser Trainer ist krank.,A1,A1 Lesen Test 4 / Q13; A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00547,Viel Spaß!,,,expression,استمتع بوقتك!,have fun!,Viel Spaß beim Training!,A1,A1 Lesen Test 4 / Q13,unassessed,normal
+DR-00548,drei Uhr,,,expression,الساعة الثالثة,three o'clock,Es ist drei Uhr.,A1,A1 Lesen Test 4 / Q14,unassessed,normal
+DR-00549,bis 16 Uhr,,,expression,حتى الساعة الرابعة عصرًا,until 4 p.m.,Am Wochenende gibt es Frühstück bis 16 Uhr.,A1,A1 Lesen Test 4 / Q14,unassessed,normal
+DR-00550,Möbelgeschäft,das,Möbelgeschäfte,noun,محل أثاث,furniture store,Das Möbelgeschäft ist geöffnet.,A1,A1 Lesen Test 4 / Q15,unassessed,normal
+DR-00551,Probewohnen,das,,noun,تجربة السكن / تجربة الأثاث عمليًا,trial living / trying out furniture,Das Möbelgeschäft lädt zum Probewohnen ein.,A1,A1 Lesen Test 4 / Q15,unassessed,normal
+DR-00552,beantworten,,,verb,يجيب عن,to answer,Ich beantworte Ihre Fragen.,A1,A1 Lesen Test 4 / Q15,unassessed,normal
+DR-00553,Frage,die,Fragen,noun,سؤال,question,Haben Sie eine Frage?,A1,A1 Lesen Test 4 / Q15; A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00554,Tasse,die,Tassen,noun,فنجان / كوب,cup,Ich trinke eine Tasse Kaffee.,A1,A1 Lesen Test 4 / Q15,unassessed,normal
+DR-00555,Verkauf,der,Verkäufe,noun,بيع,sale / selling,Heute findet kein Verkauf statt.,A1,A1 Lesen Test 4 / Q15,unassessed,normal
+DR-00556,Möbel,die,Möbel,plural noun,أثاث,furniture,Wir kaufen neue Möbel.,A1,A1 Lesen Test 4 / Q15; A1 Lesen Test 5 / Q7; A1 Lesen Test 5 / Q14,unassessed,normal
+DR-00557,sonntags,,,adverb,أيام الأحد,on Sundays,Sonntags ist der Laden geschlossen.,A1,A1 Lesen Test 4 / Q15; A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00558,kein Verkauf,,,expression,لا يوجد بيع,no sales,"Heute ist geöffnet, aber kein Verkauf.",A1,A1 Lesen Test 4 / Q15,unassessed,normal
+DR-00559,eine Tasse Kaffee,,,expression,فنجان قهوة,a cup of coffee,Ich möchte eine Tasse Kaffee.,A1,A1 Lesen Test 4 / Q15,unassessed,normal
+DR-00560,diesen Sonntag,,,expression,هذا الأحد,this Sunday,Diesen Sonntag besuchen wir das Geschäft.,A1,A1 Lesen Test 4 / Q15,unassessed,normal
+DR-00561,Haus,das,Häuser,noun,منزل,house,Das Haus ist groß.,A1,A1 Lesen Test 4 / Q1-2; A1 Lesen Test 6 / Q6; A1 Lesen Test 7 / Q7,unassessed,normal
+DR-00562,Uhr,die,Uhren,noun,ساعة,clock / o'clock,Der Termin ist um elf Uhr.,A1,A1 Lesen Test 4 / Q3-5; A1 Lesen Test 4 / Q1-2; A1 Lesen Test 4 / Q14; A1 Lesen Test 5 / Q1-2; A1 Lesen Test 7 / Q3-5; A1 Lesen Test 8 / Q1-2; A1 Lesen Test 8 / Q3-5; A1 Lesen Test 8 / Q11; A1 Lesen Test 8 / Q15; A1 Lesen Test 9 / Q1-2; A1 Lesen Test 9 / Q12; A1 Lesen Test 10 / Q1-2; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00563,Verspätung,die,Verspätungen,noun,تأخير,delay,Der Zug hat Verspätung.,A1,A1 Lesen Test 5 / Q1-2,unassessed,normal
+DR-00564,Verspätung haben,,,expression,يتأخر عن الموعد,to be delayed,Der Bus hat heute Verspätung.,A1,A1 Lesen Test 5 / Q1-2,unassessed,normal
+DR-00565,ankommen,,,verb,يصل,to arrive,Ich komme um drei Uhr an.,A1,A1 Lesen Test 5 / Q1-2; A1 Lesen Test 10 / Q1-2,unassessed,normal
+DR-00566,Abend,der,Abende,noun,مساء,evening,Am Abend esse ich mit Freunden.,A1,A1 Lesen Test 5 / Q1-2; A1 Lesen Test 5 / Q10; A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00567,heute Abend,,,expression,هذا المساء,this evening,Wir gehen heute Abend essen.,A1,A1 Lesen Test 5 / Q1-2; A1 Lesen Test 7 / Q6; A1 Lesen Test 7 / Q13; A1 Lesen Test 10 / Q14,unassessed,normal
+DR-00568,zwischen ... und ...,,,expression,بين ... و...,between ... and ...,Ich bin zwischen fünf und sechs zu Hause.,A1,A1 Lesen Test 5 / Q1-2,unassessed,normal
+DR-00569,Schöne Grüße,,,expression,تحياتي الطيبة,best wishes,Schöne Grüße aus Luzern!,A1,A1 Lesen Test 5 / Q1-2,unassessed,normal
+DR-00570,Umzug,der,Umzüge,noun,انتقال إلى منزل جديد,move / relocation,Der Umzug war anstrengend.,A1,A1 Lesen Test 5 / Q3-5,unassessed,normal
+DR-00571,etwas hinter sich haben,,,expression,يكون قد انتهى من أمر ما,to have something behind one,Wir haben den Umzug hinter uns.,A1,A1 Lesen Test 5 / Q3-5,unassessed,normal
+DR-00572,ziemlich,,,adverb,إلى حد كبير,quite / rather,Die Arbeit ist ziemlich schwer.,A1,A1 Lesen Test 5 / Q3-5,unassessed,normal
+DR-00573,anstrengend,,,adjective,مرهق,exhausting,Der Tag war anstrengend.,A1,A1 Lesen Test 5 / Q3-5,unassessed,normal
+DR-00574,Rückenschmerzen,die,Rückenschmerzen,noun,آلام الظهر (جمع),back pain,Ich habe Rückenschmerzen.,A1,A1 Lesen Test 5 / Q3-5,unassessed,normal
+DR-00575,Umzugskarton,der,Umzugskartons,noun,صندوق نقل الأغراض,moving box,Die Bücher sind im Umzugskarton.,A1,A1 Lesen Test 5 / Q3-5,unassessed,normal
+DR-00576,Stock,der,"Stockwerke (auch: Stock, nach Zahl)",noun,طابق,floor / storey,Wir wohnen im dritten Stock.,A1,A1 Lesen Test 5 / Q3-5,unassessed,normal
+DR-00577,hell,,,adjective,مضيء,bright,Das Zimmer ist sehr hell.,A1,A1 Lesen Test 5 / Q3-5,unassessed,normal
+DR-00578,noch immer,,,expression,ما زال / حتى الآن,still,Er hat noch immer Schmerzen.,A1,A1 Lesen Test 5 / Q3-5,unassessed,normal
+DR-00579,sich etwas ansehen,,,expression,يلقي نظرة على شيء,to take a look at something,Wir sehen uns die Wohnung an.,A1,A1 Lesen Test 5 / Q3-5,unassessed,normal
+DR-00580,ansehen,,,verb,ينظر إلى / يتفقد,to look at / view,Ich sehe mir das Zimmer an.,A1,A1 Lesen Test 5 / Q3-5,unassessed,normal
+DR-00581,zum Essen kommen,,,expression,يأتي لتناول الطعام,to come for a meal,Kommt morgen zum Essen!,A1,A1 Lesen Test 5 / Q3-5,unassessed,normal
+DR-00582,viel Platz,,,expression,مساحة كبيرة,plenty of space,Das Büro hat viel Platz.,A1,A1 Lesen Test 5 / Q3-5; A1 Lesen Test 8 / Q6,unassessed,normal
+DR-00583,Polnisch,das,—,noun,اللغة البولندية,Polish language,Ich lerne Polnisch.,A1,A1 Lesen Test 5 / Q6,unassessed,normal
+DR-00584,Partnerregion,die,Partnerregionen,noun,منطقة شريكة,partner region,Die Stadt hat eine Partnerregion in Polen.,A1,A1 Lesen Test 5 / Q6,unassessed,normal
+DR-00585,Schulprojekt,das,Schulprojekte,noun,مشروع مدرسي,school project,Wir machen ein Schulprojekt.,A1,A1 Lesen Test 5 / Q6,unassessed,normal
+DR-00586,deutsch-polnisch,,,adjective,ألماني بولندي,German-Polish,Das ist ein deutsch-polnisches Projekt.,A1,A1 Lesen Test 5 / Q6,unassessed,normal
+DR-00587,Unterricht,der,—,noun,درس / تدريس,lesson / instruction,Der Unterricht beginnt um neun Uhr.,A1,A1 Lesen Test 5 / Q6; A1 Lesen Test 7 / Q12; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00588,Polnischunterricht,der,—,noun,دروس اللغة البولندية,Polish lessons,Der Polnischunterricht findet am Montag statt.,A1,A1 Lesen Test 5 / Q6,unassessed,normal
+DR-00589,Kommunikation,die,Kommunikationen (selten),noun,التواصل,communication,Kommunikation ist wichtig.,A1,A1 Lesen Test 5 / Q6,unassessed,normal
+DR-00590,Reiseinfo,die,Reiseinfos,noun,معلومات السفر,travel information,Hier finden Sie Reiseinfos.,A1,A1 Lesen Test 5 / Q6,unassessed,normal
+DR-00591,Medium,das,Medien,noun,وسيلة إعلام,medium / media,Das Internet ist ein wichtiges Medium.,A1,A1 Lesen Test 5 / Q6,unassessed,normal
+DR-00592,Kleiderschrank,der,Kleiderschränke,noun,دولاب الملابس,wardrobe,Der Kleiderschrank steht im Schlafzimmer.,A1,A1 Lesen Test 5 / Q7,unassessed,normal
+DR-00593,Wohnwelt,die,Wohnwelten,noun,عالم الأثاث والسكن,home furnishing world,Entdecken Sie unsere Wohnwelt.,A1,A1 Lesen Test 5 / Q7,unassessed,normal
+DR-00594,Partner,der,Partner,noun,شريك,partner,Wir sind Ihr Partner für Möbel.,A1,A1 Lesen Test 5 / Q7,unassessed,normal
+DR-00595,weiter,,,adjective,إضافي / آخر,further / additional,Hier finden Sie weitere Informationen.,A1,A1 Lesen Test 5 / Q7,unassessed,normal
+DR-00596,Kinderzimmer,das,Kinderzimmer,noun,غرفة الأطفال,children’s room,Das Kinderzimmer ist groß.,A1,A1 Lesen Test 5 / Q7,unassessed,normal
+DR-00597,Badezimmer,das,Badezimmer,noun,حمام,bathroom,Das Badezimmer ist klein.,A1,A1 Lesen Test 5 / Q7,unassessed,normal
+DR-00598,Möbelprogramm,das,Möbelprogramme,noun,مجموعة الأثاث المعروضة,furniture range,Das Möbelprogramm ist neu.,A1,A1 Lesen Test 5 / Q7,unassessed,normal
+DR-00599,Badmöbel,die,Badmöbel,noun,أثاث الحمام (جمع),bathroom furniture,Wir verkaufen Badmöbel.,A1,A1 Lesen Test 5 / Q7,unassessed,normal
+DR-00600,folgend,,,adjective,التالي,following,Lesen Sie die folgenden Seiten.,A1,A1 Lesen Test 5 / Q7,unassessed,normal
+DR-00601,vorstellen,,,verb,يقدم / يعرض,to present / introduce,Wir stellen Ihnen neue Möbel vor.,A1,A1 Lesen Test 5 / Q7,unassessed,normal
+DR-00602,Angebot an,,,expression,تشكيلة / عرض من,range of,Das Geschäft hat ein großes Angebot an Möbeln.,A1,A1 Lesen Test 5 / Q7,unassessed,normal
+DR-00603,Schiffsreise,die,Schiffsreisen,noun,رحلة بالسفينة,boat trip / cruise,Wir machen eine Schiffsreise.,A1,A1 Lesen Test 5 / Q8,unassessed,normal
+DR-00604,Schiff,das,Schiffe,noun,سفينة,ship / boat,Das Schiff fährt auf dem Fluss.,A1,A1 Lesen Test 5 / Q8,unassessed,normal
+DR-00605,aktuell,,,adjective,حالي / راهن,current,Hier stehen die aktuellen Themen.,A1,A1 Lesen Test 5 / Q8,unassessed,normal
+DR-00606,Thema,das,Themen,noun,موضوع,topic,Das Thema ist Reisen.,A1,A1 Lesen Test 5 / Q8,unassessed,normal
+DR-00607,Winterferien,die,Winterferien,noun,عطلة الشتاء (جمع),winter holidays,In den Winterferien fahren wir weg.,A1,A1 Lesen Test 5 / Q8,unassessed,normal
+DR-00608,Weihnachtsferien,die,Weihnachtsferien,noun,عطلة عيد الميلاد (جمع),Christmas holidays,Die Weihnachtsferien beginnen bald.,A1,A1 Lesen Test 5 / Q8,unassessed,normal
+DR-00609,Ferienwohnung,die,Ferienwohnungen,noun,شقة لقضاء الإجازة,holiday apartment,Wir mieten eine Ferienwohnung.,A1,A1 Lesen Test 5 / Q8,unassessed,normal
+DR-00610,Generation,die,Generationen,noun,جيل,generation,Seit Generationen lebt die Familie hier.,A1,A1 Lesen Test 5 / Q8,unassessed,normal
+DR-00611,faszinieren,,,verb,يسحر / يبهر,to fascinate,Die Natur fasziniert mich.,A1,A1 Lesen Test 5 / Q8,unassessed,normal
+DR-00612,modern,,,adjective,حديث,modern,Das Schiff ist modern.,A1,A1 Lesen Test 5 / Q8; A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00613,Fluss,der,Flüsse,noun,نهر,river,Wir fahren auf dem Fluss.,A1,A1 Lesen Test 5 / Q8,unassessed,normal
+DR-00614,erleben,,,verb,يعيش تجربة,to experience,Hier kann man viel erleben.,A1,A1 Lesen Test 5 / Q8; A1 Lesen Test 7 / Q10,unassessed,normal
+DR-00615,jeden Tag,,,expression,كل يوم,every day,Ich lerne jeden Tag Deutsch.,A1,A1 Lesen Test 5 / Q8,unassessed,normal
+DR-00616,Stellenangebot,das,Stellenangebote,noun,عرض وظيفة / فرصة عمل,job vacancy,Ich lese die Stellenangebote online.,A1,A1 Lesen Test 5 / Q9,unassessed,normal
+DR-00617,Berufsfeld,das,Berufsfelder,noun,مجال مهني,professional field,Welches Berufsfeld interessiert Sie?,A1,A1 Lesen Test 5 / Q9,unassessed,normal
+DR-00618,Schnellsuche,die,Schnellsuchen,noun,بحث سريع,quick search,Nutzen Sie die Schnellsuche.,A1,A1 Lesen Test 5 / Q9,unassessed,normal
+DR-00619,Job-Schnellsuche,die,Job-Schnellsuchen,noun,بحث سريع عن وظيفة,quick job search,Die Job-Schnellsuche hilft mir.,A1,A1 Lesen Test 5 / Q9,unassessed,normal
+DR-00620,Klick,der,Klicks,noun,نقرة,click,Mit einem Klick finden Sie die Seite.,A1,A1 Lesen Test 5 / Q9,unassessed,normal
+DR-00621,Info,die,Infos,noun,معلومة,information,Hier gibt es Infos zum Kurs.,A1,A1 Lesen Test 5 / Q9; A1 Lesen Test 10 / Q8,unassessed,normal
+DR-00622,Ferienregion,die,Ferienregionen,noun,منطقة سياحية لقضاء الإجازة,holiday region,Die Ferienregion ist sehr schön.,A1,A1 Lesen Test 5 / Q9,unassessed,normal
+DR-00623,Freizeitangebot,das,Freizeitangebote,noun,عرض للأنشطة الترفيهية,leisure activity offering,Die Stadt hat viele Freizeitangebote.,A1,A1 Lesen Test 5 / Q9,unassessed,normal
+DR-00624,mit einem Klick,,,expression,بنقرة واحدة,with one click,Mit einem Klick finden Sie einen Job.,A1,A1 Lesen Test 5 / Q9,unassessed,normal
+DR-00625,Kletterkurs,der,Kletterkurse,noun,دورة تسلق,climbing course,Ich mache einen Kletterkurs.,A1,A1 Lesen Test 5 / Q10,unassessed,normal
+DR-00626,Anfänger,der,Anfänger,noun,مبتدئ,beginner,Der Kurs ist für Anfänger.,A1,A1 Lesen Test 5 / Q10; A1 Lesen Test 6 / Q7; A1 Lesen Test 7 / Q8; A1 Lesen Test 9 / Q6,unassessed,normal
+DR-00627,nachmittags,,,adverb,بعد الظهر,in the afternoons,Ich arbeite nachmittags.,A1,A1 Lesen Test 5 / Q10,unassessed,normal
+DR-00628,Kletterclub,der,Kletterclubs,noun,نادي تسلق,climbing club,Er trainiert im Kletterclub.,A1,A1 Lesen Test 5 / Q10,unassessed,normal
+DR-00629,Alpinclub,der,Alpinclubs,noun,نادي رياضات جبلية,alpine club,Der Alpinclub bietet Kurse an.,A1,A1 Lesen Test 5 / Q10,unassessed,normal
+DR-00630,jeden Abend,,,expression,كل مساء,every evening,Der Club ist jeden Abend geöffnet.,A1,A1 Lesen Test 5 / Q10,unassessed,normal
+DR-00631,Sprechzeit,die,Sprechzeiten,noun,مواعيد استقبال المرضى,consultation hours,Die Sprechzeiten stehen an der Tür.,A1,A1 Lesen Test 5 / Q11; A1 Lesen Test 10 / Q12,unassessed,normal
+DR-00632,Arzttür,die,Arzttüren,noun,باب عيادة الطبيب,doctor’s office door,Das Schild hängt an der Arzttür.,A1,A1 Lesen Test 5 / Q11,unassessed,normal
+DR-00633,Mittwoch,der,Mittwoche,noun,الأربعاء,Wednesday,Am Mittwoch arbeite ich.,A1,A1 Lesen Test 5 / Q11; A1 Lesen Test 6 / Q13; A1 Lesen Test 9 / Q3-5; A1 Lesen Test 9 / Q12; A1 Lesen Test 10 / Q12,unassessed,normal
+DR-00634,Mittwochvormittag,der,Mittwochvormittage,noun,صباح الأربعاء,Wednesday morning,Am Mittwochvormittag habe ich Zeit.,A1,A1 Lesen Test 5 / Q11,unassessed,normal
+DR-00635,einen Termin bekommen,,,expression,يحصل على موعد,to get an appointment,Kann ich heute einen Termin bekommen?,A1,A1 Lesen Test 5 / Q11,unassessed,normal
+DR-00636,S-Bahn,die,S-Bahnen,noun,قطار الضواحي,suburban train,Ich fahre mit der S-Bahn.,A1,A1 Lesen Test 5 / Q12,unassessed,normal
+DR-00637,S-Bahnhof,der,S-Bahnhöfe,noun,محطة قطارات الضواحي,suburban railway station,Wir treffen uns am S-Bahnhof.,A1,A1 Lesen Test 5 / Q12,unassessed,normal
+DR-00638,Linie,die,Linien,noun,خط مواصلات,line / route,Nehmen Sie die Linie S2.,A1,A1 Lesen Test 5 / Q12; A1 Lesen Test 9 / Q11,unassessed,normal
+DR-00639,S-Bahn-Linie,die,S-Bahn-Linien,noun,خط قطار الضواحي,suburban train line,Die S-Bahn-Linie fährt zum Zentrum.,A1,A1 Lesen Test 5 / Q12,unassessed,normal
+DR-00640,Hauptbahnhof,der,Hauptbahnhöfe,noun,محطة القطار الرئيسية,main railway station,Der Zug fährt zum Hauptbahnhof.,A1,A1 Lesen Test 5 / Q12; A1 Lesen Test 5 / Q15; A1 Lesen Test 8 / Q3-5; A1 Lesen Test 10 / Q10,unassessed,normal
+DR-00641,Weiterfahrt,die,Weiterfahrten,noun,مواصلة الرحلة,onward journey,Für die Weiterfahrt nehmen Sie den Bus.,A1,A1 Lesen Test 5 / Q12,unassessed,normal
+DR-00642,nehmen,,,verb,يأخذ / يستقل وسيلة مواصلات,to take,Ich nehme die S-Bahn.,A1,A1 Lesen Test 5 / Q12; A1 Lesen Test 10 / Q15,unassessed,normal
+DR-00643,Semmeli,das,Semmeli,noun,خبز صغير (استعمال سويسري),bread roll (Swiss German usage),Ich kaufe zwei Semmeli.,A1,A1 Lesen Test 5 / Q13,unassessed,normal
+DR-00644,Straße,die,Straßen,noun,شارع,street,Die Bäckerei ist in dieser Straße.,A1,A1 Lesen Test 5 / Q13; A1 Lesen Test 6 / Q11; A1 Lesen Test 8 / Q14,unassessed,normal
+DR-00645,Geschäft,das,Geschäfte,noun,متجر / محل,shop / store,Das Geschäft ist geöffnet.,A1,A1 Lesen Test 5 / Q14; A1 Lesen Test 6 / Q12; A1 Lesen Test 6 / Q14; A1 Lesen Test 8 / Q12,unassessed,normal
+DR-00646,verkaufen,,,verb,يبيع,to sell,Wir verkaufen alte Möbel.,A1,A1 Lesen Test 5 / Q14; A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00647,reparieren,,,verb,يصلح,to repair,Kann man den Tisch reparieren?,A1,A1 Lesen Test 5 / Q14,unassessed,normal
+DR-00648,alt,,,adjective,قديم,old,Der Schrank ist alt.,A1,A1 Lesen Test 5 / Q14; A1 Lesen Test 7 / Q1-2; A1 Lesen Test 8 / Q6,unassessed,normal
+DR-00649,Tisch,der,Tische,noun,طاولة,table,Der Tisch steht in der Küche.,A1,A1 Lesen Test 5 / Q14; A1 Lesen Test 8 / Q7,unassessed,normal
+DR-00650,kaputt,,,adjective,تالف / معطل,broken,Mein Tisch ist kaputt.,A1,A1 Lesen Test 5 / Q14; A1 Lesen Test 6 / Q6,unassessed,normal
+DR-00651,Exkursionsprogramm,das,Exkursionsprogramme,noun,برنامج رحلة تعليمية,excursion programme,Hier ist das Exkursionsprogramm.,A1,A1 Lesen Test 5 / Q15,unassessed,normal
+DR-00652,Kurs,der,Kurse,noun,دورة,course,Der Kurs beginnt am Montag.,A1,A1 Lesen Test 5 / Q15; A1 Lesen Test 7 / Q8; A1 Lesen Test 7 / Q12; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00653,Abfahrt,die,Abfahrten,noun,المغادرة / موعد الانطلاق,departure,Die Abfahrt ist um acht Uhr.,A1,A1 Lesen Test 5 / Q15,unassessed,normal
+DR-00654,Stadtbesichtigung,die,Stadtbesichtigungen,noun,جولة لزيارة معالم المدينة,city sightseeing tour,Am Vormittag machen wir eine Stadtbesichtigung.,A1,A1 Lesen Test 5 / Q15; A1 Lesen Test 7 / Q10,unassessed,normal
+DR-00655,Universität,die,Universitäten,noun,جامعة,university,Die Universität ist in der Stadt.,A1,A1 Lesen Test 5 / Q15,unassessed,normal
+DR-00656,Schloss,das,Schlösser,noun,قصر / قلعة,palace / castle,Wir besuchen das Schloss.,A1,A1 Lesen Test 5 / Q15,unassessed,normal
+DR-00657,usw.,,,expression,إلخ,etc. / and so on,"Wir kaufen Brot, Käse usw.",A1,A1 Lesen Test 5 / Q15,unassessed,normal
+DR-00658,frei,,,adjective,متفرغ / لديه وقت حر,free / off,Am Nachmittag haben wir frei.,A1,A1 Lesen Test 5 / Q15; A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00659,Stadtbummel,der,Stadtbummel,noun,التجول في المدينة,stroll around town,Wir machen einen Stadtbummel.,A1,A1 Lesen Test 5 / Q15,unassessed,normal
+DR-00660,Teilnehmer,der,Teilnehmer,noun,مشارك,participant,Die Teilnehmer fahren mit dem Zug.,A1,A1 Lesen Test 5 / Q15,unassessed,normal
+DR-00661,einkaufen gehen,,,expression,يذهب للتسوق,to go shopping,Wir gehen nachmittags einkaufen.,A1,A1 Lesen Test 5 / Q15,unassessed,normal
+DR-00662,Exkursion,die,Exkursionen,noun,رحلة تعليمية,excursion / field trip,Die Exkursion beginnt am Bahnhof.,A1,A1 Lesen Test 5 / Q15,unassessed,normal
+DR-00663,vereinbaren,,,verb,يتفق على / يحدد,to arrange / agree on,Wir vereinbaren einen Termin.,A1,A1 Lesen Test 6 / Q1-2,unassessed,normal
+DR-00664,einen Termin vereinbaren,,,expression,يحدد موعدًا,to arrange an appointment,Ich möchte einen Termin vereinbaren.,A1,A1 Lesen Test 6 / Q1-2,unassessed,normal
+DR-00665,fliegen,,,verb,يطير / يسافر بالطائرة,to fly,Ich fliege morgen nach Berlin.,A1,A1 Lesen Test 6 / Q1-2; A1 Lesen Test 10 / Q1-2,unassessed,normal
+DR-00666,zurückkommen,,,verb,يعود,to come back,Wann kommst du zurück?,A1,A1 Lesen Test 6 / Q1-2,unassessed,normal
+DR-00667,danach,,,adverb,بعد ذلك,afterwards,Danach gehen wir nach Hause.,A1,A1 Lesen Test 6 / Q1-2; A1 Lesen Test 9 / Q1-2,unassessed,normal
+DR-00668,Herzliche Grüße,,,expression,أطيب التحيات,warm regards,Herzliche Grüße aus Berlin!,A1,A1 Lesen Test 6 / Q1-2,unassessed,normal
+DR-00669,keine Termine haben,,,expression,ليس لديه مواعيد,to have no appointments,Am Freitag habe ich keine Termine.,A1,A1 Lesen Test 6 / Q1-2,unassessed,normal
+DR-00670,besser,,,adjective/adverb,أفضل,better,Heute geht es mir besser.,A1,A1 Lesen Test 6 / Q3-5; A1 Lesen Test 8 / Q14,unassessed,normal
+DR-00671,Geht es dir besser?,,,expression,هل أصبحت أفضل؟,Are you feeling better?,"Hallo Max, geht es dir besser?",A1,A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00672,letzte Woche,,,expression,الأسبوع الماضي,last week,Ich war letzte Woche krank.,A1,A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00673,Fitnessstudio,das,Fitnessstudios,noun,صالة لياقة بدنية,gym / fitness studio,Ich gehe ins Fitnessstudio.,A1,A1 Lesen Test 6 / Q3-5; A1 Lesen Test 6 / Q10; A1 Lesen Test 8 / Q15,unassessed,normal
+DR-00674,Schwimmbad,das,Schwimmbäder,noun,حمام سباحة,swimming pool,Das Schwimmbad ist geöffnet.,A1,A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00675,Sauna,die,Saunen,noun,ساونا,sauna,Das Hotel hat eine Sauna.,A1,A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00676,super,,,adjective/adverb,رائع,great,Der Trainer ist super.,A1,A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00677,Fitnessstunde,die,Fitnessstunden,noun,حصة لياقة بدنية,fitness class,Die Fitnessstunde beginnt um acht.,A1,A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00678,Probestunde,die,Probestunden,noun,حصة تجريبية,trial lesson,Die erste Probestunde ist gratis.,A1,A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00679,gratis,,,adjective/adverb,مجانًا,free of charge,Der Eintritt ist gratis.,A1,A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00680,meinen,,,verb,يقصد / يرى,to mean / think,Was meinst du?,A1,A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00681,Was meinst du?,,,expression,ما رأيك؟,What do you think?,Wir gehen schwimmen. Was meinst du?,A1,A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00682,Bis bald,,,expression,إلى اللقاء قريبًا,see you soon,"Bis bald, Anna!",A1,A1 Lesen Test 6 / Q3-5; A1 Lesen Test 9 / Q1-2; A1 Lesen Test 9 / Q3-5; A1 Lesen Test 10 / Q1-2,unassessed,normal
+DR-00683,Fitnesstrainer,der,Fitnesstrainer,noun,مدرب لياقة بدنية,fitness trainer,Er arbeitet als Fitnesstrainer.,A1,A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00684,dieses Jahr,,,expression,هذا العام,this year,Ich lerne dieses Jahr Deutsch.,A1,A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00685,mehr,,,adverb,أكثر,more,Ich möchte mehr Sport machen.,A1,A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00686,etwas,,,pronoun,شيء / بعض,something / some,Ich möchte etwas essen.,A1,A1 Lesen Test 6 / Q3-5,unassessed,normal
+DR-00687,erst-,,,adjective,الأول / الأولى,first,Die erste Stunde ist gratis.,A1,A1 Lesen Test 6 / Q3-5; A1 Lesen Test 7 / Q12,unassessed,normal
+DR-00688,Stunde,die,Stunden,noun,ساعة / حصة,hour / lesson,Der Kurs dauert eine Stunde.,A1,A1 Lesen Test 6 / Q3-5; A1 Lesen Test 7 / Q12; A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00689,bezahlen,,,verb,يدفع,to pay,Ich bezahle an der Kasse.,A1,A1 Lesen Test 6 / Q3-5; A1 Lesen Test 7 / Q12,unassessed,normal
+DR-00690,nichts,,,pronoun,لا شيء,nothing,Du musst nichts bezahlen.,A1,A1 Lesen Test 6 / Q3-5; A1 Lesen Test 7 / Q12,unassessed,normal
+DR-00691,Heizung,die,Heizungen,noun,نظام التدفئة / المدفأة,heating / heater,Die Heizung ist kaputt.,A1,A1 Lesen Test 6 / Q6,unassessed,normal
+DR-00692,schnell,,,adjective/adverb,سريع / بسرعة,fast / quickly,Ich brauche schnell Hilfe.,A1,A1 Lesen Test 6 / Q6; A1 Lesen Test 9 / Q3-5; A1 Lesen Test 9 / Q8; A1 Lesen Test 10 / Q1-2,unassessed,normal
+DR-00693,Hilfe,die,Hilfen,noun,مساعدة,help,Vielen Dank für deine Hilfe.,A1,A1 Lesen Test 6 / Q6; A1 Lesen Test 9 / Q8,unassessed,normal
+DR-00694,Heiztechnik,die,,noun,تقنيات التدفئة,heating technology,Die Firma arbeitet mit moderner Heiztechnik.,A1,A1 Lesen Test 6 / Q6,unassessed,normal
+DR-00695,Sanitär,,,adjective,متعلق بالصرف الصحي والتجهيزات الصحية,sanitary / plumbing-related,Die Firma bietet auch sanitäre Installationen an.,A1,A1 Lesen Test 6 / Q6,unassessed,normal
+DR-00696,Solarinstallation,die,Solarinstallationen,noun,تركيب نظام للطاقة الشمسية,solar installation,Die Solarinstallation ist fertig.,A1,A1 Lesen Test 6 / Q6,unassessed,normal
+DR-00697,Reparatur-Notdienst,der,Reparatur-Notdienste,noun,خدمة الإصلاح الطارئ,emergency repair service,Der Reparatur-Notdienst kommt heute.,A1,A1 Lesen Test 6 / Q6,unassessed,normal
+DR-00698,Energie,die,Energien,noun,طاقة,energy,Wir brauchen weniger Energie.,A1,A1 Lesen Test 6 / Q6,unassessed,normal
+DR-00699,sparen,,,verb,يوفر / يدخر,to save,Ich möchte Geld sparen.,A1,A1 Lesen Test 6 / Q6,unassessed,normal
+DR-00700,Energie sparen,,,expression,يوفر الطاقة,to save energy,Mit dieser Heizung können wir Energie sparen.,A1,A1 Lesen Test 6 / Q6,unassessed,normal
+DR-00701,installieren,,,verb,يركب / يثبت,to install,Wir installieren eine neue Heizung.,A1,A1 Lesen Test 6 / Q6,unassessed,normal
+DR-00702,Solaranlage,die,Solaranlagen,noun,منظومة طاقة شمسية,solar power system,Auf dem Dach ist eine Solaranlage.,A1,A1 Lesen Test 6 / Q6,unassessed,normal
+DR-00703,energiesparend,,,adjective,موفر للطاقة,energy-saving,Die neue Heizung ist energiesparend.,A1,A1 Lesen Test 6 / Q6,unassessed,normal
+DR-00704,Heizungssystem,das,Heizungssysteme,noun,نظام تدفئة,heating system,Das Heizungssystem ist modern.,A1,A1 Lesen Test 6 / Q6,unassessed,normal
+DR-00705,Chinesisch,das,,noun,اللغة الصينية,Chinese language,Ich lerne Chinesisch.,A1,A1 Lesen Test 6 / Q7,unassessed,normal
+DR-00706,Niveau,das,Niveaus,noun,مستوى,level,Der Kurs ist auf A1-Niveau.,A1,A1 Lesen Test 6 / Q7,unassessed,normal
+DR-00707,auf allen Niveaus,,,expression,على جميع المستويات,at all levels,Wir bieten Kurse auf allen Niveaus.,A1,A1 Lesen Test 6 / Q7,unassessed,normal
+DR-00708,europäisch,,,adjective,أوروبي,European,Deutsch ist eine europäische Sprache.,A1,A1 Lesen Test 6 / Q7,unassessed,normal
+DR-00709,asiatisch,,,adjective,آسيوي,Asian,Sie lernt eine asiatische Sprache.,A1,A1 Lesen Test 6 / Q7,unassessed,normal
+DR-00710,Sprache,die,Sprachen,noun,لغة,language,Welche Sprache sprichst du?,A1,A1 Lesen Test 6 / Q7,unassessed,normal
+DR-00711,Anmeldung,die,Anmeldungen,noun,تسجيل,registration,Die Anmeldung ist bis Freitag möglich.,A1,A1 Lesen Test 6 / Q7; A1 Lesen Test 7 / Q8,unassessed,normal
+DR-00712,möglich,,,adjective,ممكن / متاح,possible,Eine Anmeldung ist online möglich.,A1,A1 Lesen Test 6 / Q7; A1 Lesen Test 7 / Q8,unassessed,normal
+DR-00713,fremd,,,adjective,أجنبي / غير مألوف,foreign / unfamiliar,Ich möchte fremde Kulturen kennenlernen.,A1,A1 Lesen Test 6 / Q7,unassessed,normal
+DR-00714,kennenlernen,,,verb,يتعرف على,to get to know,Ich möchte neue Leute kennenlernen.,A1,A1 Lesen Test 6 / Q7,unassessed,normal
+DR-00715,Reise,die,Reisen,noun,رحلة,trip / journey,Wir planen eine Reise nach Japan.,A1,A1 Lesen Test 6 / Q7; A1 Lesen Test 9 / Q3-5; A1 Lesen Test 10 / Q7,unassessed,normal
+DR-00716,Turnschuh,der,Turnschuhe,noun,حذاء رياضي,sneaker / trainer,Ich brauche neue Turnschuhe.,A1,A1 Lesen Test 6 / Q8,unassessed,normal
+DR-00717,Tasche,die,Taschen,noun,حقيبة,bag,Die Tasche kostet 20 Euro.,A1,A1 Lesen Test 6 / Q8,unassessed,normal
+DR-00718,Schuh,der,Schuhe,noun,حذاء,shoe,Die Schuhe sind bequem.,A1,A1 Lesen Test 6 / Q8; A1 Lesen Test 6 / Q10,unassessed,normal
+DR-00719,Lederwaren,die,Lederwaren,plural noun,منتجات جلدية,leather goods,Das Geschäft verkauft Lederwaren.,A1,A1 Lesen Test 6 / Q8,unassessed,normal
+DR-00720,schauen,,,verb,ينظر / يشاهد,to look / watch,Schauen Sie auf unsere Website.,A1,A1 Lesen Test 6 / Q8,unassessed,normal
+DR-00721,Website,die,Websites,noun,موقع إلكتروني,website,Die Preise stehen auf der Website.,A1,A1 Lesen Test 6 / Q8,unassessed,normal
+DR-00722,interessiert,,,adjective,مهتم,interested,Wir sind an der Wohnung interessiert.,A1,A1 Lesen Test 6 / Q8,unassessed,normal
+DR-00723,sammeln,,,verb,يجمع,to collect,Wir sammeln gebrauchte Kleidung.,A1,A1 Lesen Test 6 / Q8,unassessed,normal
+DR-00724,5-Sterne-Hotel,das,5-Sterne-Hotels,noun,فندق خمس نجوم,five-star hotel,Das ist ein 5-Sterne-Hotel.,A1,A1 Lesen Test 6 / Q9,unassessed,normal
+DR-00725,Luxuszimmer,das,Luxuszimmer,noun,غرفة فاخرة,luxury room,Das Hotel bietet Luxuszimmer.,A1,A1 Lesen Test 6 / Q9,unassessed,normal
+DR-00726,historisch,,,adjective,تاريخي,historic / historical,Das Hotel liegt in einem historischen Haus.,A1,A1 Lesen Test 6 / Q9,unassessed,normal
+DR-00727,Flair,das,,noun,طابع / أجواء مميزة,flair / atmosphere,Das Café hat ein besonderes Flair.,A1,A1 Lesen Test 6 / Q9,unassessed,normal
+DR-00728,Wellness,die,,noun,الاسترخاء والعناية بالصحة,wellness,Das Hotel bietet Wellness an.,A1,A1 Lesen Test 6 / Q9,unassessed,normal
+DR-00729,Spa,das,Spas,noun,منتجع صحي / سبا,spa,Im Hotel gibt es ein Spa.,A1,A1 Lesen Test 6 / Q9,unassessed,normal
+DR-00730,eigen,,,adjective,خاص / مملوك للشخص,own,Wir haben einen eigenen Garten.,A1,A1 Lesen Test 6 / Q9,unassessed,normal
+DR-00731,anzeigen,,,verb,يعرض / يظهر,to display / show,Die Website zeigt alle Hotels an.,A1,A1 Lesen Test 6 / Q9,unassessed,normal
+DR-00732,sortieren,,,verb,يرتب / يصنف,to sort,Sie können die Hotels nach Preis sortieren.,A1,A1 Lesen Test 6 / Q9,unassessed,normal
+DR-00733,Lage,die,Lagen,noun,موقع / مكان,location,Das Hotel hat eine gute Lage.,A1,A1 Lesen Test 6 / Q9; A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00734,nach Preis sortieren,,,expression,يرتب حسب السعر,to sort by price,Ich möchte die Hotels nach Preis sortieren.,A1,A1 Lesen Test 6 / Q9,unassessed,normal
+DR-00735,nach Lage sortieren,,,expression,يرتب حسب الموقع,to sort by location,Auf der Website kann man nach Lage sortieren.,A1,A1 Lesen Test 6 / Q9,unassessed,normal
+DR-00736,Lehrer,der,Lehrer,noun,معلم / مدرس,teacher,Die Lehrer sind engagiert.,A1,A1 Lesen Test 6 / Q10,unassessed,normal
+DR-00737,fit,,,adjective,لائق بدنيًا,fit,Ich möchte fit sein.,A1,A1 Lesen Test 6 / Q10,unassessed,normal
+DR-00738,bleiben,,,verb,يبقى,to stay / remain,Ich bleibe heute zu Hause.,A1,A1 Lesen Test 6 / Q10; A1 Lesen Test 9 / Q3-5; A1 Lesen Test 10 / Q1-2,unassessed,normal
+DR-00739,fit bleiben,,,expression,يحافظ على لياقته,to stay fit,"Ich mache Sport, um fit zu bleiben.",A1,A1 Lesen Test 6 / Q10,unassessed,normal
+DR-00740,Pilateskurs,der,Pilateskurse,noun,دورة بيلاتس,Pilates class,Der Pilateskurs ist am Montag.,A1,A1 Lesen Test 6 / Q10,unassessed,normal
+DR-00741,Yogakurs,der,Yogakurse,noun,دورة يوغا,yoga class,Ich besuche einen Yogakurs.,A1,A1 Lesen Test 6 / Q10,unassessed,normal
+DR-00742,Spinning,das,,noun,تمرين الدراجة الثابتة الجماعي,indoor cycling,Im Fitnessstudio gibt es Spinning.,A1,A1 Lesen Test 6 / Q10,unassessed,normal
+DR-00743,Sportart,die,Sportarten,noun,نوع الرياضة,type of sport,Welche Sportart magst du?,A1,A1 Lesen Test 6 / Q10,unassessed,normal
+DR-00744,engagiert,,,adjective,متفانٍ / ملتزم,dedicated / committed,Die Lehrer sind sehr engagiert.,A1,A1 Lesen Test 6 / Q10,unassessed,normal
+DR-00745,Beratung,die,Beratungen,noun,استشارة / إرشاد,advice / consultation,Das Geschäft bietet eine gute Beratung.,A1,A1 Lesen Test 6 / Q10,unassessed,normal
+DR-00746,auswählen,,,verb,يختار,to select,Wählen Sie bitte einen Kurs aus.,A1,A1 Lesen Test 6 / Q10,unassessed,normal
+DR-00747,gewünscht,,,adjective,مرغوب / مطلوب,desired / requested,Wählen Sie den gewünschten Termin aus.,A1,A1 Lesen Test 6 / Q10,unassessed,normal
+DR-00748,Sportartikel,der,Sportartikel,noun,مستلزمات رياضية,sporting goods / sports item,Wir verkaufen Sportartikel.,A1,A1 Lesen Test 6 / Q10,unassessed,normal
+DR-00749,Fitnesskleidung,die,,noun,ملابس التمارين الرياضية,fitness clothing,Ich kaufe Fitnesskleidung.,A1,A1 Lesen Test 6 / Q10,unassessed,normal
+DR-00750,Sportgerät,das,Sportgeräte,noun,جهاز رياضي,sports equipment / exercise machine,Das Studio hat moderne Sportgeräte.,A1,A1 Lesen Test 6 / Q10,unassessed,normal
+DR-00751,ander,,,adjective,آخر / مختلف,other,Wir bieten auch andere Sportarten an.,A1,A1 Lesen Test 6 / Q10; A1 Lesen Test 9 / Q10,unassessed,normal
+DR-00752,Parken,das,,noun,ركن السيارة,parking,Hier ist das Parken verboten.,A1,A1 Lesen Test 6 / Q11,unassessed,normal
+DR-00753,sich ändern,,,verb,يتغير,to change,Die Öffnungszeiten haben sich geändert.,A1,A1 Lesen Test 6 / Q12,unassessed,normal
+DR-00754,montags,,,adverb,كل يوم اثنين,on Mondays,Montags ist das Geschäft geschlossen.,A1,A1 Lesen Test 6 / Q12; A1 Lesen Test 8 / Q11,unassessed,normal
+DR-00755,danken,,,verb,يشكر,to thank,Wir danken Ihnen für Ihre Hilfe.,A1,A1 Lesen Test 6 / Q12,unassessed,normal
+DR-00756,Verständnis,das,,noun,تفهم,understanding,Vielen Dank für Ihr Verständnis.,A1,A1 Lesen Test 6 / Q12; A1 Lesen Test 8 / Q13,unassessed,normal
+DR-00757,Wir danken für Ihr Verständnis.,,,expression,نشكركم على تفهمكم,Thank you for your understanding.,Das Geschäft ist geschlossen. Wir danken für Ihr Verständnis.,A1,A1 Lesen Test 6 / Q12,unassessed,normal
+DR-00758,Juni,der,,noun,يونيو,June,Der Kurs beginnt im Juni.,A1,A1 Lesen Test 6 / Q12,unassessed,normal
+DR-00759,Friseursalon,der,Friseursalons,noun,صالون حلاقة / تصفيف شعر,hair salon,Der Friseursalon ist am Samstag geöffnet.,A1,A1 Lesen Test 6 / Q13; A1 Lesen Test 8 / Q11,unassessed,normal
+DR-00760,individuell,,,adjective,فردي / مخصص,individual / tailored,Wir bieten individuelle Termine an.,A1,A1 Lesen Test 6 / Q13,unassessed,normal
+DR-00761,in den nächsten Tagen,,,expression,خلال الأيام القادمة,in the next few days,Wir ziehen in den nächsten Tagen um.,A1,A1 Lesen Test 6 / Q14,unassessed,normal
+DR-00762,sich freuen auf,,,verb,يتطلع إلى / ينتظر بسرور,to look forward to,Ich freue mich auf deinen Besuch.,A1,A1 Lesen Test 6 / Q14,unassessed,normal
+DR-00763,Besuch,der,Besuche,noun,زيارة,visit,Wir freuen uns auf Ihren Besuch.,A1,A1 Lesen Test 6 / Q14,unassessed,normal
+DR-00764,Sprachinstitut,das,Sprachinstitute,noun,معهد لغات,language institute,Ich lerne Deutsch im Sprachinstitut.,A1,A1 Lesen Test 6 / Q15,unassessed,normal
+DR-00765,belegt,,,adjective,محشو / مغطى بمكونات الطعام,filled / topped (food),Die Brötchen sind mit Käse belegt.,A1,A1 Lesen Test 6 / Q15,unassessed,normal
+DR-00766,belegtes Brötchen,das,belegte Brötchen,noun,ساندويتش من خبز صغير,filled bread roll,Ich esse ein belegtes Brötchen.,A1,A1 Lesen Test 6 / Q15,unassessed,normal
+DR-00767,Cafeteria,die,Cafeterias,noun,كافتيريا,cafeteria,Die Cafeteria ist im Erdgeschoss.,A1,A1 Lesen Test 6 / Q15,unassessed,normal
+DR-00768,erhältlich,,,adjective,متاح / متوفر,available,Getränke sind hier erhältlich.,A1,A1 Lesen Test 6 / Q15,unassessed,normal
+DR-00769,Mahlzeit,die,Mahlzeiten,noun,وجبة,meal,Das ist eine warme Mahlzeit.,A1,A1 Lesen Test 6 / Q15,unassessed,normal
+DR-00770,warme Mahlzeit,die,warme Mahlzeiten,noun,وجبة ساخنة,hot meal,Ich möchte eine warme Mahlzeit essen.,A1,A1 Lesen Test 6 / Q15,unassessed,normal
+DR-00771,Hallo,,,expression,مرحبًا,hello,"Hallo, wie geht es dir?",A1,A1 Lesen Test 7 / Q1-2; A1 Lesen Test 10 / Q1-2,unassessed,normal
+DR-00772,wirklich,,,adverb,حقًا,really,Es tut mir wirklich leid.,A1,A1 Lesen Test 7 / Q1-2,unassessed,normal
+DR-00773,Mutter,die,Mütter,noun,الأم,mother,Meine Mutter hat heute Geburtstag.,A1,A1 Lesen Test 7 / Q1-2,unassessed,normal
+DR-00774,Geburtstag haben,,,expression,يحل عيد ميلاده,to have a birthday,Meine Schwester hat morgen Geburtstag.,A1,A1 Lesen Test 7 / Q1-2,unassessed,normal
+DR-00775,denn,,,conjunction,لأن,because,"Ich bleibe zu Hause, denn ich bin krank.",A1,A1 Lesen Test 7 / Q1-2,unassessed,normal
+DR-00776,nächst-,,,adjective,التالي / القادم,next,Die nächste Party ist am Samstag.,A1,A1 Lesen Test 7 / Q1-2; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00777,bestimmt,,,adverb,بالتأكيد,certainly,Ich komme bestimmt morgen.,A1,A1 Lesen Test 7 / Q1-2,unassessed,normal
+DR-00778,ganz bestimmt,,,expression,بكل تأكيد,definitely,Ich komme ganz bestimmt zu deiner Party.,A1,A1 Lesen Test 7 / Q1-2,unassessed,normal
+DR-00779,lieber,,,adverb,يفضل / بالأحرى,rather / preferably,Ich möchte lieber zu Hause bleiben.,A1,A1 Lesen Test 7 / Q1-2,unassessed,normal
+DR-00780,an diesem Tag,,,expression,في هذا اليوم,on that day,An diesem Tag habe ich keine Zeit.,A1,A1 Lesen Test 7 / Q1-2,unassessed,normal
+DR-00781,auf eine Party gehen,,,expression,يذهب إلى حفلة,to go to a party,Wir gehen am Samstag auf eine Party.,A1,A1 Lesen Test 7 / Q1-2,unassessed,normal
+DR-00782,Sehr geehrte Frau,,,expression,السيدة المحترمة (تحية رسمية),Dear Ms. (formal),"Sehr geehrte Frau Müller, vielen Dank für Ihre Nachricht.",A1,A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00783,Anzeige,die,Anzeigen,noun,إعلان,advertisement,Ich habe Ihre Anzeige gelesen.,A1,A1 Lesen Test 7 / Q3-5; A1 Lesen Test 10 / Q6; A1 Lesen Test 10 / Q7; A1 Lesen Test 10 / Q8; A1 Lesen Test 10 / Q9; A1 Lesen Test 10 / Q10,unassessed,normal
+DR-00784,Zeitung,die,Zeitungen,noun,جريدة,newspaper,Ich lese morgens die Zeitung.,A1,A1 Lesen Test 7 / Q3-5; A1 Lesen Test 10 / Q11,unassessed,normal
+DR-00785,glauben,,,verb,يعتقد,to believe / think,"Ich glaube, das ist richtig.",A1,A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00786,ideal,,,adjective,مثالي,ideal,Der Kurs ist ideal für Anfänger.,A1,A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00787,Babysitter,der,Babysitter,noun,جليس أطفال,babysitter,Wir suchen einen Babysitter.,A1,A1 Lesen Test 7 / Q3-5; A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00788,sechsjährig,,,adjective,عمره ست سنوات,six-year-old,Sie hat eine sechsjährige Tochter.,A1,A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00789,betreuen,,,verb,يعتني بـ / يرعى,to look after / supervise,Ich betreue am Wochenende zwei Kinder.,A1,A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00790,regelmäßig,,,adjective/adverb,منتظم / بانتظام,regular / regularly,Ich lerne regelmäßig Deutsch.,A1,A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00791,zufrieden,,,adjective,راضٍ,satisfied,Die Eltern sind sehr zufrieden.,A1,A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00792,zufrieden sein mit,,,expression,يكون راضيًا عن,to be satisfied with,Ich bin mit dem Kurs zufrieden.,A1,A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00793,spielen,,,verb,يلعب,to play,Ich spiele gern mit Kindern.,A1,A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00794,Hausaufgabe,die,Hausaufgaben,noun,واجب منزلي,homework assignment,Ich mache meine Hausaufgaben.,A1,A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00795,bei den Hausaufgaben helfen,,,expression,يساعد في الواجبات المنزلية,to help with homework,Ich helfe meiner Tochter bei den Hausaufgaben.,A1,A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00796,weitere Informationen,,,expression,معلومات إضافية,further information,Für weitere Informationen rufen Sie uns an.,A1,A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00797,telefonisch,,,adjective/adverb,هاتفيًا / عبر الهاتف,by phone,Sie können mich telefonisch erreichen.,A1,A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00798,erreichen,,,verb,يصل إلى / يتمكن من التواصل مع,to reach / get hold of,Sie können mich ab 18 Uhr erreichen.,A1,A1 Lesen Test 7 / Q3-5; A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00799,telefonisch erreichen,,,expression,يتواصل معه هاتفيًا,to reach by phone,Sie können uns telefonisch erreichen.,A1,A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00800,abends,,,adverb,مساءً,in the evenings,Ich lerne abends Deutsch.,A1,A1 Lesen Test 7 / Q3-5; A1 Lesen Test 9 / Q1-2,unassessed,normal
+DR-00801,nach 18 Uhr,,,expression,بعد الساعة السادسة مساءً,after 6 p.m.,Sie können mich nach 18 Uhr anrufen.,A1,A1 Lesen Test 7 / Q3-5,unassessed,normal
+DR-00802,Kinoprogramm,das,Kinoprogramme,noun,برنامج عروض السينما,cinema schedule,Das Kinoprogramm steht im Internet.,A1,A1 Lesen Test 7 / Q6,unassessed,normal
+DR-00803,Was läuft heute Abend?,,,expression,ما الذي يُعرض هذا المساء؟,What is showing tonight?,Was läuft heute Abend im Kino?,A1,A1 Lesen Test 7 / Q6,unassessed,normal
+DR-00804,Waldkino,das,Waldkinos,noun,سينما في الغابة,woodland cinema,Im Sommer besuchen wir das Waldkino.,A1,A1 Lesen Test 7 / Q6,unassessed,normal
+DR-00805,Filmtheater,das,Filmtheater,noun,دار سينما,movie theater,Das Filmtheater zeigt alte Filme.,A1,A1 Lesen Test 7 / Q6,unassessed,normal
+DR-00806,Filmpalast,der,Filmpaläste,noun,دار سينما كبيرة,large movie theater,Wir treffen uns vor dem Filmpalast.,A1,A1 Lesen Test 7 / Q6,unassessed,normal
+DR-00807,buchen,,,verb,يحجز,to book,Ich möchte eine Eintrittskarte buchen.,A1,A1 Lesen Test 7 / Q6; A1 Lesen Test 7 / Q10,unassessed,normal
+DR-00808,Eintrittskarte,die,Eintrittskarten,noun,تذكرة دخول,admission ticket,Die Eintrittskarte kostet zehn Euro.,A1,A1 Lesen Test 7 / Q6,unassessed,normal
+DR-00809,Kartenbestellung,die,Kartenbestellungen,noun,طلب التذاكر,ticket ordering,Die Kartenbestellung ist online möglich.,A1,A1 Lesen Test 7 / Q6,unassessed,normal
+DR-00810,Konzert,das,Konzerte,noun,حفل موسيقي,concert,Wir gehen heute zu einem Konzert.,A1,A1 Lesen Test 7 / Q6,unassessed,normal
+DR-00811,Kinokritik,die,Kinokritiken,noun,نقد سينمائي,film review,Ich lese eine Kinokritik.,A1,A1 Lesen Test 7 / Q6,unassessed,normal
+DR-00812,Umgebung,die,Umgebungen,noun,المنطقة المحيطة,surroundings / surrounding area,Wir suchen ein Haus in Berlin und Umgebung.,A1,A1 Lesen Test 7 / Q7; A1 Lesen Test 7 / Q9,unassessed,normal
+DR-00813,Ausland,das,—,noun,الخارج / بلاد أجنبية,abroad / foreign countries,Meine Schwester lebt im Ausland.,A1,A1 Lesen Test 7 / Q7,unassessed,normal
+DR-00814,im Ausland,,,expression,في الخارج,abroad,Ich möchte im Ausland arbeiten.,A1,A1 Lesen Test 7 / Q7,unassessed,normal
+DR-00815,Foto,das,Fotos,noun,صورة,photo,Das Angebot enthält viele Fotos.,A1,A1 Lesen Test 7 / Q7,unassessed,normal
+DR-00816,über uns,,,expression,عنا (قسم تعريفي),about us,Auf der Website finden Sie die Seite „Über uns“.,A1,A1 Lesen Test 7 / Q7,unassessed,normal
+DR-00817,Herbst,der,Herbste,noun,الخريف,autumn / fall,Im Herbst beginne ich einen Kurs.,A1,A1 Lesen Test 7 / Q8,unassessed,normal
+DR-00818,Spanischkurs,der,Spanischkurse,noun,دورة لغة إسبانية,Spanish course,Ich besuche einen Spanischkurs.,A1,A1 Lesen Test 7 / Q8,unassessed,normal
+DR-00819,Fortgeschrittene,der / die,Fortgeschrittene,noun,متعلم متقدم / متعلمة متقدمة,advanced learner,Dieser Kurs ist für Fortgeschrittene.,A1,A1 Lesen Test 7 / Q8; A1 Lesen Test 9 / Q6,unassessed,normal
+DR-00820,über das ganze Jahr,,,expression,على مدار العام,throughout the year,Wir bieten Kurse über das ganze Jahr an.,A1,A1 Lesen Test 7 / Q8,unassessed,normal
+DR-00821,Lehrbuch,das,Lehrbücher,noun,كتاب تعليمي,textbook,Ich kaufe ein neues Lehrbuch.,A1,A1 Lesen Test 7 / Q8,unassessed,normal
+DR-00822,Spanisch,das,—,noun,اللغة الإسبانية,Spanish language,Ich lerne Spanisch.,A1,A1 Lesen Test 7 / Q8,unassessed,normal
+DR-00823,Englisch,das,—,noun,اللغة الإنجليزية,English language,Sie spricht Englisch.,A1,A1 Lesen Test 7 / Q8,unassessed,normal
+DR-00824,Französisch,das,—,noun,اللغة الفرنسية,French language,Er lernt Französisch.,A1,A1 Lesen Test 7 / Q8,unassessed,normal
+DR-00825,Einstufungstest,der,Einstufungstests,noun,اختبار تحديد المستوى,placement test,Vor dem Kurs mache ich einen Einstufungstest.,A1,A1 Lesen Test 7 / Q8,unassessed,normal
+DR-00826,Mai,der,—,noun,مايو,May,Der Kurs beginnt im Mai.,A1,A1 Lesen Test 7 / Q8; A1 Lesen Test 9 / Q1-2,unassessed,normal
+DR-00827,einen Kurs besuchen,,,expression,يحضر دورة,to attend a course,Ich möchte einen Deutschkurs besuchen.,A1,A1 Lesen Test 7 / Q8; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00828,pünktlich,,,adjective/adverb,في الموعد المحدد,punctual / on time,Der Zug ist heute pünktlich.,A1,A1 Lesen Test 7 / Q9,unassessed,normal
+DR-00829,am Ziel sein,,,expression,يكون قد وصل إلى وجهته,to be at one's destination,Um zehn Uhr sind wir am Ziel.,A1,A1 Lesen Test 7 / Q9,unassessed,normal
+DR-00830,Fahrzeit,die,Fahrzeiten,noun,مدة الرحلة / وقت السير,travel time,Die Fahrzeit beträgt zwei Stunden.,A1,A1 Lesen Test 7 / Q9,unassessed,normal
+DR-00831,Zugverbindung,die,Zugverbindungen,noun,رحلة قطار متاحة بين مكانين,train connection,Ich suche eine Zugverbindung nach Berlin.,A1,A1 Lesen Test 7 / Q9,unassessed,normal
+DR-00832,Wochenendangebot,das,Wochenendangebote,noun,عرض عطلة نهاية الأسبوع,weekend offer,Die Bahn hat ein günstiges Wochenendangebot.,A1,A1 Lesen Test 7 / Q9,unassessed,normal
+DR-00833,Verkehr,der,—,noun,حركة المرور / النقل,traffic / transport,In der Stadt gibt es viel Verkehr.,A1,A1 Lesen Test 7 / Q9,unassessed,normal
+DR-00834,allgemein,,,adjective,عام,general,Hier finden Sie allgemeine Informationen.,A1,A1 Lesen Test 7 / Q9,unassessed,normal
+DR-00835,Fahrplan,der,Fahrpläne,noun,جدول مواعيد المواصلات,timetable,Ich schaue auf den Fahrplan.,A1,A1 Lesen Test 7 / Q9,unassessed,normal
+DR-00836,Störung,die,Störungen,noun,عطل / اضطراب في الخدمة,disruption / malfunction,Wegen einer Störung fährt der Zug nicht.,A1,A1 Lesen Test 7 / Q9,unassessed,normal
+DR-00837,suchen nach,,,expression,يبحث عن,to look for,Ich suche nach einem günstigen Hotel.,A1,A1 Lesen Test 7 / Q10,unassessed,normal
+DR-00838,Stadtgeschichte,die,Stadtgeschichten,noun,تاريخ المدينة,city history,Im Museum lernen wir etwas über die Stadtgeschichte.,A1,A1 Lesen Test 7 / Q10,unassessed,normal
+DR-00839,Übernachtungsmöglichkeit,die,Übernachtungsmöglichkeiten,noun,إمكانية المبيت / مكان للإقامة,accommodation option,Wir suchen eine günstige Übernachtungsmöglichkeit.,A1,A1 Lesen Test 7 / Q10,unassessed,normal
+DR-00840,am besten,,,expression,من الأفضل / على أفضل نحو,best / preferably,Am besten fahren wir mit dem Zug.,A1,A1 Lesen Test 7 / Q10,unassessed,normal
+DR-00841,Reiseführer,der,Reiseführer,noun,مرشد سياحي / دليل سفر,tour guide / guidebook,Der Reiseführer zeigt uns die Stadt.,A1,A1 Lesen Test 7 / Q10; A1 Lesen Test 9 / Q10,unassessed,normal
+DR-00842,Führung,die,Führungen,noun,جولة إرشادية,guided tour,Wir buchen eine Führung im Museum.,A1,A1 Lesen Test 7 / Q10,unassessed,normal
+DR-00843,eine Führung buchen,,,expression,يحجز جولة إرشادية,to book a guided tour,Ich möchte eine Führung buchen.,A1,A1 Lesen Test 7 / Q10,unassessed,normal
+DR-00844,Kunst,die,Künste,noun,الفن,art,Ich interessiere mich für Kunst.,A1,A1 Lesen Test 7 / Q10,unassessed,normal
+DR-00845,öffnen,,,verb,يفتح,to open,Das Restaurant öffnet um elf Uhr.,A1,A1 Lesen Test 7 / Q11,unassessed,normal
+DR-00846,wieder öffnen,,,expression,يفتح من جديد,to reopen,Das Geschäft öffnet morgen wieder.,A1,A1 Lesen Test 7 / Q11,unassessed,normal
+DR-00847,September,der,—,noun,سبتمبر,September,Der Kurs beginnt im September.,A1,A1 Lesen Test 7 / Q11; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00848,wegen,,,preposition,بسبب,because of,Wegen des Urlaubs ist das Geschäft geschlossen.,A1,A1 Lesen Test 7 / Q11; A1 Lesen Test 10 / Q13,unassessed,normal
+DR-00849,wegen Urlaub geschlossen,,,expression,مغلق بسبب الإجازة,closed for vacation,Unser Restaurant ist wegen Urlaub geschlossen.,A1,A1 Lesen Test 7 / Q11,unassessed,normal
+DR-00850,Gitarrenstunde,die,Gitarrenstunden,noun,حصة جيتار,guitar lesson,Meine erste Gitarrenstunde ist heute.,A1,A1 Lesen Test 7 / Q12,unassessed,normal
+DR-00851,Gitarrenunterricht,der,—,noun,دروس الجيتار,guitar instruction,Ich gebe Gitarrenunterricht.,A1,A1 Lesen Test 7 / Q12,unassessed,normal
+DR-00852,Individualkurs,der,Individualkurse,noun,دورة فردية,individual course,Ich besuche einen Individualkurs.,A1,A1 Lesen Test 7 / Q12,unassessed,normal
+DR-00853,Gruppenkurs,der,Gruppenkurse,noun,دورة جماعية,group course,Der Gruppenkurs beginnt morgen.,A1,A1 Lesen Test 7 / Q12,unassessed,normal
+DR-00854,Unterrichtszeit,die,Unterrichtszeiten,noun,موعد الدرس,lesson time,Die Unterrichtszeiten sind flexibel.,A1,A1 Lesen Test 7 / Q12,unassessed,normal
+DR-00855,Unterrichtsstunde,die,Unterrichtsstunden,noun,حصة دراسية,lesson / teaching period,Eine Unterrichtsstunde kostet 20 Euro.,A1,A1 Lesen Test 7 / Q12,unassessed,normal
+DR-00856,pro,,,preposition,لكل / في كل,per,Der Kurs kostet 20 Euro pro Stunde.,A1,A1 Lesen Test 7 / Q12; A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00857,Euro,der,Euro,noun,يورو,euro,Das Buch kostet zehn Euro.,A1,A1 Lesen Test 7 / Q12; A1 Lesen Test 8 / Q6; A1 Lesen Test 8 / Q7; A1 Lesen Test 8 / Q8; A1 Lesen Test 8 / Q9; A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00858,nichts kosten,,,expression,لا يكلف شيئًا,to cost nothing,Die erste Stunde kostet nichts.,A1,A1 Lesen Test 7 / Q12,unassessed,normal
+DR-00859,Vorstellung,die,Vorstellungen,noun,عرض مسرحي أو سينمائي,performance / showing,Die Vorstellung beginnt um 20 Uhr.,A1,A1 Lesen Test 7 / Q13,unassessed,normal
+DR-00860,Theatervorstellung,die,Theatervorstellungen,noun,عرض مسرحي,theater performance,Wir besuchen eine Theatervorstellung.,A1,A1 Lesen Test 7 / Q13,unassessed,normal
+DR-00861,heutig,,,adjective,الخاص باليوم / اليوم الحالي,today's,Die heutige Vorstellung beginnt um acht Uhr.,A1,A1 Lesen Test 7 / Q13,unassessed,normal
+DR-00862,Karte,die,Karten,noun,تذكرة / بطاقة,ticket / card,Ich kaufe zwei Karten für das Theater.,A1,A1 Lesen Test 7 / Q13,unassessed,normal
+DR-00863,ausverkauft,,,adjective,نفدت تذاكره / بيع بالكامل,sold out,Alle Karten sind ausverkauft.,A1,A1 Lesen Test 7 / Q13,unassessed,normal
+DR-00864,Flugzeug,das,Flugzeuge,noun,طائرة,airplane,Wir sitzen im Flugzeug.,A1,A1 Lesen Test 7 / Q14,unassessed,normal
+DR-00865,Handy,das,Handys,noun,هاتف محمول,mobile phone,Mein Handy ist in der Tasche.,A1,A1 Lesen Test 7 / Q14,unassessed,normal
+DR-00866,telefonieren,,,verb,يتحدث عبر الهاتف,to make a phone call,Ich telefoniere mit meiner Mutter.,A1,A1 Lesen Test 7 / Q14,unassessed,normal
+DR-00867,benutzen,,,verb,يستخدم,to use,Hier dürfen Sie Ihr Handy nicht benutzen.,A1,A1 Lesen Test 7 / Q14,unassessed,normal
+DR-00868,Benutzen,das,—,noun,الاستخدام,use / using,Das Benutzen von Handys ist hier verboten.,A1,A1 Lesen Test 7 / Q14,unassessed,normal
+DR-00869,Februar,der,—,noun,فبراير,February,Die Wohnung ist ab Februar frei.,A1,A1 Lesen Test 7 / Q15,unassessed,normal
+DR-00870,vermieten,,,verb,يؤجر للغير,to rent out,Wir vermieten eine Wohnung.,A1,A1 Lesen Test 7 / Q15,unassessed,normal
+DR-00871,zu vermieten,,,expression,للإيجار,for rent,Diese Wohnung ist ab Februar zu vermieten.,A1,A1 Lesen Test 7 / Q15,unassessed,normal
+DR-00872,3-Zimmer-Wohnung,die,3-Zimmer-Wohnungen,noun,شقة من ثلاث غرف,three-room apartment,Wir suchen eine 3-Zimmer-Wohnung.,A1,A1 Lesen Test 7 / Q15; A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00873,Tiefgarage,die,Tiefgaragen,noun,مرآب تحت الأرض,underground parking garage,Das Auto steht in der Tiefgarage.,A1,A1 Lesen Test 7 / Q15,unassessed,normal
+DR-00874,Innenstadt,die,Innenstädte,noun,وسط المدينة,city center,Die Wohnung liegt in der Innenstadt.,A1,A1 Lesen Test 7 / Q15,unassessed,normal
+DR-00875,Mitbewohner,der,Mitbewohner,noun,شريك السكن أو ساكن المبنى نفسه,flatmate / fellow resident,Mein Mitbewohner kommt heute nach Hause.,A1,A1 Lesen Test 8 / Q1-2,unassessed,normal
+DR-00876,Mitbewohnerin,die,Mitbewohnerinnen,noun,شريكة السكن أو ساكنة المبنى نفسه,female flatmate / fellow resident,Meine Mitbewohnerin lernt Deutsch.,A1,A1 Lesen Test 8 / Q1-2,unassessed,normal
+DR-00877,herzlich,,,adjective/adverb,بحرارة / ودي,warmly / cordial,Ich lade dich herzlich ein.,A1,A1 Lesen Test 8 / Q1-2,unassessed,normal
+DR-00878,Geburtstagsparty,die,Geburtstagspartys,noun,حفلة عيد ميلاد,birthday party,Meine Geburtstagsparty ist am Dienstag.,A1,A1 Lesen Test 8 / Q1-2,unassessed,normal
+DR-00879,Bescheid,der,,noun,إبلاغ أو معلومة,notification / information,Danke für den Bescheid.,A1,A1 Lesen Test 8 / Q1-2,unassessed,normal
+DR-00880,Bescheid geben,,,expression,يبلغ شخصًا / يخبره,let someone know,Bitte gib mir morgen Bescheid.,A1,A1 Lesen Test 8 / Q1-2,unassessed,normal
+DR-00881,ob,,,conjunction,ما إذا / هل,whether / if,"Ich weiß nicht, ob er kommt.",A1,A1 Lesen Test 8 / Q1-2,unassessed,normal
+DR-00882,Antwort,die,Antworten,noun,إجابة / رد,answer / reply,Ich warte auf deine Antwort.,A1,A1 Lesen Test 8 / Q1-2,unassessed,normal
+DR-00883,herzlich einladen,,,expression,يدعو بحرارة,warmly invite,Wir möchten Sie herzlich einladen.,A1,A1 Lesen Test 8 / Q1-2,unassessed,normal
+DR-00884,zu Kaffee und Kuchen einladen,,,expression,يدعو لتناول القهوة والكعك,invite for coffee and cake,Ich lade euch zu Kaffee und Kuchen ein.,A1,A1 Lesen Test 8 / Q1-2,unassessed,normal
+DR-00885,Nebel,der,,noun,ضباب,fog,Heute gibt es viel Nebel.,A1,A1 Lesen Test 8 / Q3-5,unassessed,normal
+DR-00886,wegkommen,,,verb,يتمكن من المغادرة,get away / leave,Bei dem Nebel komme ich hier nicht weg.,A1,A1 Lesen Test 8 / Q3-5,unassessed,normal
+DR-00887,einen Platz bekommen,,,expression,يحصل على مكان أو مقعد,get a seat,Ich habe im Zug einen Platz bekommen.,A1,A1 Lesen Test 8 / Q3-5,unassessed,normal
+DR-00888,abholen,,,verb,يذهب لإحضار شخص أو شيء,pick up,Kannst du mich am Bahnhof abholen?,A1,A1 Lesen Test 8 / Q3-5,unassessed,normal
+DR-00889,Beste Grüße,,,expression,أطيب التحيات,best regards,Beste Grüße aus Berlin!,A1,A1 Lesen Test 8 / Q3-5,unassessed,normal
+DR-00890,halb drei,,,expression,الثانية والنصف,half past two,Wir treffen uns um halb drei.,A1,A1 Lesen Test 8 / Q3-5,unassessed,normal
+DR-00891,am Morgen,,,expression,في الصباح,in the morning,Am Morgen trinke ich Kaffee.,A1,A1 Lesen Test 8 / Q3-5,unassessed,normal
+DR-00892,Zustand,der,Zustände,noun,حالة,condition,Der Kühlschrank ist in gutem Zustand.,A1,A1 Lesen Test 8 / Q6,unassessed,normal
+DR-00893,guter Zustand,,,expression,حالة جيدة,good condition,Das Fahrrad ist in gutem Zustand.,A1,A1 Lesen Test 8 / Q6,unassessed,normal
+DR-00894,breit,,,adjective,عريض,wide,Der Tisch ist 80 Zentimeter breit.,A1,A1 Lesen Test 8 / Q6,unassessed,normal
+DR-00895,Eisschrank,der,Eisschränke,noun,خزانة تبريد أو تجميد,icebox / freezer,Der alte Eisschrank ist kaputt.,A1,A1 Lesen Test 8 / Q6,unassessed,normal
+DR-00896,Kühl-/Eisschrank-Kombination,die,Kühl-/Eisschrank-Kombinationen,noun,ثلاجة وفريزر مدمجان,fridge-freezer combination,Wir kaufen eine Kühl-/Eisschrank-Kombination.,A1,A1 Lesen Test 8 / Q6,unassessed,normal
+DR-00897,Kombination,die,Kombinationen,noun,تركيبة / دمج,combination,Diese Kombination ist praktisch.,A1,A1 Lesen Test 8 / Q6,unassessed,normal
+DR-00898,amerikanisch,,,adjective,أمريكي,American,Das ist ein amerikanisches Fabrikat.,A1,A1 Lesen Test 8 / Q6,unassessed,normal
+DR-00899,Fabrikat,das,Fabrikate,noun,ماركة أو منتج من مصنع معين,make / manufactured product,Welches Fabrikat ist der Kühlschrank?,A1,A1 Lesen Test 8 / Q6,unassessed,normal
+DR-00900,Zentimeter,der,Zentimeter,noun,سنتيمتر,centimeter,Das Regal ist 50 Zentimeter breit.,A1,A1 Lesen Test 8 / Q6,unassessed,normal
+DR-00901,im Freien,,,expression,في الهواء الطلق,outdoors,Wir feiern im Freien.,A1,A1 Lesen Test 8 / Q7,unassessed,normal
+DR-00902,Holztisch,der,Holztische,noun,طاولة خشبية,wooden table,Der Holztisch steht im Garten.,A1,A1 Lesen Test 8 / Q7,unassessed,normal
+DR-00903,Terrasse,die,Terrassen,noun,تراس / شرفة أرضية,terrace,Wir essen auf der Terrasse.,A1,A1 Lesen Test 8 / Q7,unassessed,normal
+DR-00904,Klappstuhl,der,Klappstühle,noun,كرسي قابل للطي,folding chair,Ich brauche vier Klappstühle.,A1,A1 Lesen Test 8 / Q7,unassessed,normal
+DR-00905,Nachttisch,der,Nachttische,noun,طاولة بجانب السرير,bedside table,Die Lampe steht auf dem Nachttisch.,A1,A1 Lesen Test 8 / Q7,unassessed,normal
+DR-00906,Kiefernholz,das,,noun,خشب الصنوبر,pinewood,Der Tisch ist aus Kiefernholz.,A1,A1 Lesen Test 8 / Q7,unassessed,normal
+DR-00907,Schublade,die,Schubladen,noun,درج,drawer,Die Schlüssel sind in der Schublade.,A1,A1 Lesen Test 8 / Q7,unassessed,normal
+DR-00908,etc.,,,expression,إلى آخره,etcetera,"Wir brauchen Tische, Stühle etc.",A1,A1 Lesen Test 8 / Q7,unassessed,normal
+DR-00909,Mann,der,Männer,noun,رجل / زوج,man / husband,Der Mann sucht eine Wohnung.,A1,A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00910,3ZKB,,,expression,ثلاث غرف ومطبخ وحمام,"three rooms, kitchen and bathroom",Die Anzeige bietet 3ZKB an.,A1,A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00911,3ZKBB,,,expression,ثلاث غرف ومطبخ وحمام وشرفة,"three rooms, kitchen, bathroom and balcony",Wir suchen eine Wohnung mit 3ZKBB.,A1,A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00912,Neubau,der,Neubauten,noun,مبنى حديث الإنشاء,new building,Die Wohnung liegt in einem Neubau.,A1,A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00913,Stadtrand,der,Stadtränder,noun,أطراف المدينة,outskirts of town,Wir wohnen am Stadtrand.,A1,A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00914,ruhig,,,adjective,هادئ,quiet,Die Wohnung ist sehr ruhig.,A1,A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00915,kinderlos,,,adjective,بلا أطفال,childless,Das Ehepaar ist kinderlos.,A1,A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00916,Ehepaar,das,Ehepaare,noun,زوجان,married couple,Ein Ehepaar sucht eine Wohnung.,A1,A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00917,kalt,,,adjective,بارد / دون تكاليف إضافية في الإيجار,cold / excluding additional rental costs,Die Wohnung kostet 600 Euro kalt.,A1,A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00918,Altbau,der,Altbauten,noun,مبنى قديم,old building,Sie wohnt in einem Altbau.,A1,A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00919,zentral,,,adjective,مركزي,central,Das Hotel liegt zentral.,A1,A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00920,zentrale Lage,,,expression,موقع مركزي,central location,Die Wohnung hat eine zentrale Lage.,A1,A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00921,frei ab sofort,,,expression,متاح فورًا,available immediately,Das Zimmer ist frei ab sofort.,A1,A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00922,inklusive,,,preposition,شامل / بما في ذلك,including,Der Preis ist inklusive Nebenkosten.,A1,A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00923,inkl.,,,expression,اختصار شامل,incl. / including,Die Miete beträgt 750 Euro inkl. Nebenkosten.,A1,A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00924,Nebenkosten,die,Nebenkosten,plural noun,التكاليف الإضافية للسكن,additional housing costs,Die Nebenkosten sind im Preis enthalten.,A1,A1 Lesen Test 8 / Q8,unassessed,normal
+DR-00925,morgens,,,adverb,صباحًا بشكل معتاد,in the mornings,Ich lerne morgens Deutsch.,A1,A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00926,zweimal,,,adverb,مرتين,twice,Ich arbeite zweimal pro Woche.,A1,A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00927,zweimal pro Woche,,,expression,مرتين أسبوعيًا,twice a week,Sie arbeitet zweimal pro Woche.,A1,A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00928,Altstadtbistro,das,Altstadtbistros,noun,مطعم صغير في المدينة القديمة,old-town bistro,Er arbeitet in einem Altstadtbistro.,A1,A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00929,Trinkgeld,das,Trinkgelder,noun,بقشيش / إكرامية,tip,Der Kellner bekommt Trinkgeld.,A1,A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00930,pro Abend,,,expression,لكل مساء,per evening,Sie verdient 50 Euro pro Abend.,A1,A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00931,pro Stunde,,,expression,لكل ساعة,per hour,Ich bekomme fünf Euro pro Stunde.,A1,A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00932,ca.,,,expression,تقريبًا,approximately,Der Kurs dauert ca. vier Stunden.,A1,A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00933,Std.,,,expression,اختصار ساعة أو ساعات,hr / hrs,Der Kurs dauert 4 Std.,A1,A1 Lesen Test 8 / Q9,unassessed,normal
+DR-00934,Fernsehgerät,das,Fernsehgeräte,noun,جهاز تلفزيون,television set,Wir suchen ein billiges Fernsehgerät.,A1,A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00935,Haushaltsauflösung,die,Haushaltsauflösungen,noun,تصفية محتويات المنزل,household clearance,Bei der Haushaltsauflösung werden Möbel verkauft.,A1,A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00936,Stereo-Radio,das,Stereo-Radios,noun,راديو ستيريو,stereo radio,Das Stereo-Radio kostet 40 Euro.,A1,A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00937,Box,die,Boxen,noun,سماعة صوت في هذا السياق,speaker,Die Boxen kosten zehn Euro.,A1,A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00938,Fernsehantenne,die,Fernsehantennen,noun,هوائي التلفزيون,TV antenna,Die Fernsehantenne ist auf dem Dach.,A1,A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00939,Kombiverstärker,der,Kombiverstärker,noun,مضخم إشارة أو صوت مدمج,combined amplifier,Die Antenne hat einen Kombiverstärker.,A1,A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00940,Videorecorder,der,Videorecorder,noun,مسجل فيديو,video recorder,Der Videorecorder ist gebraucht.,A1,A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00941,abgeben,,,verb,يسلم / يبيع أو يتنازل عن شيء,hand over / give away / sell,Ich möchte meinen alten Fernseher abgeben.,A1,A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00942,günstig abzugeben,,,expression,معروض للبيع بسعر مناسب,available at a low price,Das Radio ist günstig abzugeben.,A1,A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00943,Kabel,das,Kabel,noun,كابل,cable,Das Gerät ist für Kabel geeignet.,A1,A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00944,SAT-Receiver,der,SAT-Receiver,noun,جهاز استقبال فضائي,satellite receiver,Der SAT-Receiver kostet 50 Euro.,A1,A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00945,Farbfernseher,der,Farbfernseher,noun,تلفزيون ملون,color television,Der Farbfernseher ist noch in gutem Zustand.,A1,A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00946,Stereo,das,,noun,صوت ستيريو,stereo sound,Der Fernseher hat Stereo.,A1,A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00947,Videotext,der,,noun,خدمة النصوص التلفزيونية,teletext,Der Fernseher hat Videotext.,A1,A1 Lesen Test 8 / Q10,unassessed,normal
+DR-00948,Laden,der,Läden,noun,متجر,shop,Der Laden ist heute geschlossen.,A1,A1 Lesen Test 8 / Q11,unassessed,normal
+DR-00949,Ruhetag,der,Ruhetage,noun,يوم الراحة / الإغلاق الأسبوعي,day off / closing day,Montag ist unser Ruhetag.,A1,A1 Lesen Test 8 / Q11,unassessed,normal
+DR-00950,Fenster,das,Fenster,noun,نافذة / واجهة عرض,window,Im Fenster hängt ein Schild.,A1,A1 Lesen Test 8 / Q12,unassessed,normal
+DR-00951,Sommerschlussverkauf,der,Sommerschlussverkäufe,noun,تخفيضات نهاية الصيف,summer clearance sale,Der Sommerschlussverkauf beginnt heute.,A1,A1 Lesen Test 8 / Q12,unassessed,normal
+DR-00952,Sommermode,die,,noun,أزياء الصيف,summer fashion,Die Sommermode ist jetzt billiger.,A1,A1 Lesen Test 8 / Q12,unassessed,normal
+DR-00953,zum halben Preis,,,expression,بنصف السعر,at half price,Die Kleidung gibt es zum halben Preis.,A1,A1 Lesen Test 8 / Q12,unassessed,normal
+DR-00954,Kaufpark,der,Kaufparks,noun,مجمع تجاري,shopping complex,Im Kaufpark gibt es viele Geschäfte.,A1,A1 Lesen Test 8 / Q12,unassessed,normal
+DR-00955,zoologischer Garten,der,zoologische Gärten,noun,حديقة حيوان,zoological garden,Wir besuchen den zoologischen Garten.,A1,A1 Lesen Test 8 / Q13,unassessed,normal
+DR-00956,Renovierungsarbeit,die,Renovierungsarbeiten,noun,أعمال تجديد وترميم,renovation work,Wegen Renovierungsarbeiten ist das Haus geschlossen.,A1,A1 Lesen Test 8 / Q13,unassessed,normal
+DR-00957,Elefantenhaus,das,Elefantenhäuser,noun,بيت الفيلة,elephant house,Das Elefantenhaus ist geschlossen.,A1,A1 Lesen Test 8 / Q13,unassessed,normal
+DR-00958,Besucher,der,Besucher,noun,زائر,visitor,Viele Besucher kommen in den Zoo.,A1,A1 Lesen Test 8 / Q13,unassessed,normal
+DR-00959,Zoo,der,Zoos,noun,حديقة حيوان,zoo,Wir gehen morgen in den Zoo.,A1,A1 Lesen Test 8 / Q13,unassessed,normal
+DR-00960,bitten,,,verb,يطلب / يرجو,ask / request,Ich bitte dich um Hilfe.,A1,A1 Lesen Test 8 / Q13,unassessed,normal
+DR-00961,um Verständnis bitten,,,expression,يطلب التفهم,ask for understanding,Wir bitten um Ihr Verständnis.,A1,A1 Lesen Test 8 / Q13,unassessed,normal
+DR-00962,bis zum,,,expression,حتى تاريخ أو موعد معين,until / up to,Der Laden ist bis zum 1. Juli geschlossen.,A1,A1 Lesen Test 8 / Q13; A1 Lesen Test 9 / Q1-2,unassessed,normal
+DR-00963,Computerladen,der,Computerläden,noun,متجر حواسيب,computer shop,Der Computerladen ist umgezogen.,A1,A1 Lesen Test 8 / Q14,unassessed,normal
+DR-00964,Computerdiscount,der,Computerdiscounts,noun,متجر حواسيب بأسعار مخفضة,discount computer store,Der Computerdiscount hat eine neue Adresse.,A1,A1 Lesen Test 8 / Q14,unassessed,normal
+DR-00965,Studio,das,Studios,noun,استوديو / صالة تدريب,studio,Unser Studio ist heute geöffnet.,A1,A1 Lesen Test 8 / Q15,unassessed,normal
+DR-00966,Dezember,der,Dezember,noun,ديسمبر,December,Im Dezember ist es kalt.,A1,A1 Lesen Test 8 / Q15; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00967,vormittags,,,adverb,في الفترة قبل الظهر,in the mornings / before noon,Ich trainiere vormittags.,A1,A1 Lesen Test 8 / Q15,unassessed,normal
+DR-00968,an Weihnachten,,,expression,في عيد الميلاد,at Christmas,An Weihnachten besuchen wir unsere Familie.,A1,A1 Lesen Test 8 / Q15,unassessed,normal
+DR-00969,heiraten,,,verb,يتزوج,to get married,Wir heiraten im Mai.,A1,A1 Lesen Test 9 / Q1-2,unassessed,normal
+DR-00970,Hochzeit,die,Hochzeiten,noun,حفل الزفاف,wedding,Die Hochzeit beginnt um 15 Uhr.,A1,A1 Lesen Test 9 / Q1-2,unassessed,normal
+DR-00971,Freitagnachmittag,der,Freitagnachmittage,noun,بعد ظهر الجمعة,Friday afternoon,Am Freitagnachmittag habe ich Zeit.,A1,A1 Lesen Test 9 / Q1-2,unassessed,normal
+DR-00972,Kaffeetrinken,das,,noun,جلسة شرب القهوة,having coffee,Wir treffen uns zum Kaffeetrinken.,A1,A1 Lesen Test 9 / Q1-2,unassessed,normal
+DR-00973,übernachten,,,verb,يبيت,to stay overnight,Wir übernachten bei Freunden.,A1,A1 Lesen Test 9 / Q1-2; A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00974,sich melden,,,verb,يتواصل أو يخبر عن نفسه,to get in touch,Bitte melde dich bis Freitag bei mir.,A1,A1 Lesen Test 9 / Q1-2,unassessed,normal
+DR-00975,ganz,,,adverb,تمامًا أو بالكامل,quite / completely,Wir feiern ganz groß.,A1,A1 Lesen Test 9 / Q1-2; A1 Lesen Test 9 / Q3-5; A1 Lesen Test 10 / Q6,unassessed,normal
+DR-00976,beginnen,,,verb,يبدأ,to begin,Das Fest beginnt um drei Uhr.,A1,A1 Lesen Test 9 / Q1-2; A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-00977,April,der,,noun,أبريل,April,Im April haben wir Urlaub.,A1,A1 Lesen Test 9 / Q1-2,unassessed,normal
+DR-00978,bei Freunden übernachten,,,expression,يبيت عند الأصدقاء,to stay overnight with friends,Ich kann bei Freunden übernachten.,A1,A1 Lesen Test 9 / Q1-2,unassessed,normal
+DR-00979,ganz groß feiern,,,expression,يحتفل على نطاق كبير,to celebrate in a big way,Wir wollen die Hochzeit ganz groß feiern.,A1,A1 Lesen Test 9 / Q1-2,unassessed,normal
+DR-00980,also,,,adverb,إذن أو حسنًا,so / well,"Also, wir fahren morgen los.",A1,A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00981,Nacht,die,Nächte,noun,ليلة,night,Wir bleiben eine Nacht im Hotel.,A1,A1 Lesen Test 9 / Q3-5; A1 Lesen Test 9 / Q11; A1 Lesen Test 10 / Q1-2,unassessed,normal
+DR-00982,hoffen,,,verb,يأمل,to hope,"Ich hoffe, du hast Zeit.",A1,A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00983,okay,,,adjective,مقبول أو حسن,okay / all right,Ist das für dich okay?,A1,A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00984,Sonntagmorgen,der,Sonntagmorgen,noun,صباح الأحد,Sunday morning,Am Sonntagmorgen gehen wir wandern.,A1,A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00985,wandern,,,verb,يتنزه سيرًا لمسافة طويلة,to hike,Wir wandern am Wochenende.,A1,A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00986,wunderschön,,,adjective,جميل للغاية,beautiful / gorgeous,Der Wald ist wunderschön.,A1,A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00987,weg sein,,,expression,يكون غائبًا أو خارج المكان,to be away,"Ich bin morgen nicht da, ich bin weg.",A1,A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00988,weg,,,adverb,بعيد أو غير موجود,away / gone,Ich bin morgen weg.,A1,A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00989,E-Mail,die,E-Mails,noun,بريد إلكتروني,email,Schick mir bitte eine E-Mail.,A1,A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00990,sofort,,,adverb,فورًا,immediately,Ich antworte dir sofort.,A1,A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00991,nur noch,,,adverb,لم يتبق إلا,only left,Es gibt nur noch ein Zimmer.,A1,A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00992,eine E-Mail schicken,,,expression,يرسل بريدًا إلكترونيًا,to send an email,Kannst du mir eine E-Mail schicken?,A1,A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00993,das ganze Wochenende,,,expression,طوال عطلة نهاية الأسبوع,the whole weekend,Wir bleiben das ganze Wochenende dort.,A1,A1 Lesen Test 9 / Q3-5,unassessed,normal
+DR-00994,Fotokamera,die,Fotokameras,noun,كاميرا تصوير,camera,Ich bestelle eine Fotokamera.,A1,A1 Lesen Test 9 / Q6,unassessed,normal
+DR-00995,Fotokurs,der,Fotokurse,noun,دورة تصوير,photography course,Ich besuche einen Fotokurs.,A1,A1 Lesen Test 9 / Q6,unassessed,normal
+DR-00996,optimal,,,adjective,مثالي أو أمثل,optimal,Das Licht ist optimal.,A1,A1 Lesen Test 9 / Q6,unassessed,normal
+DR-00997,Kamera,die,Kameras,noun,كاميرا,camera,Ich arbeite mit einer Kamera.,A1,A1 Lesen Test 9 / Q6,unassessed,normal
+DR-00998,Bildbearbeitung,die,,noun,تعديل الصور,image editing,Ich lerne Bildbearbeitung am Computer.,A1,A1 Lesen Test 9 / Q6,unassessed,normal
+DR-00999,fair,,,adjective,عادل أو منصف,fair,Die Preise sind fair.,A1,A1 Lesen Test 9 / Q6,unassessed,normal
+DR-01000,Modell,das,Modelle,noun,طراز أو نموذج,model,Wir haben neue Modelle.,A1,A1 Lesen Test 9 / Q6,unassessed,normal
+DR-01001,Mobiltelefon,das,Mobiltelefone,noun,هاتف محمول,mobile phone,Ich kaufe ein Mobiltelefon.,A1,A1 Lesen Test 9 / Q6,unassessed,normal
+DR-01002,Fernseher,der,Fernseher,noun,جهاز تلفاز,television set,Der Fernseher ist neu.,A1,A1 Lesen Test 9 / Q6,unassessed,normal
+DR-01003,das neueste Modell,,,expression,أحدث طراز,the latest model,Das ist das neueste Modell.,A1,A1 Lesen Test 9 / Q6,unassessed,normal
+DR-01004,regionale Küche,,,expression,مأكولات المنطقة المحلية,regional cuisine,Das Restaurant bietet regionale Küche.,A1,A1 Lesen Test 9 / Q7,unassessed,normal
+DR-01005,unter Bäumen,,,expression,تحت الأشجار,under trees,Wir sitzen unter Bäumen.,A1,A1 Lesen Test 9 / Q7,unassessed,normal
+DR-01006,Problem,das,Probleme,noun,مشكلة,problem,Ich habe ein Problem mit dem Computer.,A1,A1 Lesen Test 9 / Q8,unassessed,normal
+DR-01007,Computerprofi,der,Computerprofis,noun,خبير كمبيوتر,computer expert,Ein Computerprofi hilft mir.,A1,A1 Lesen Test 9 / Q8,unassessed,normal
+DR-01008,24-h-Notdienst,der,24-h-Notdienste,noun,خدمة طوارئ على مدار الساعة,24-hour emergency service,Die Firma hat einen 24-h-Notdienst.,A1,A1 Lesen Test 9 / Q8,unassessed,normal
+DR-01009,Notrufnummer,die,Notrufnummern,noun,رقم الطوارئ,emergency number,Hier steht die Notrufnummer.,A1,A1 Lesen Test 9 / Q8,unassessed,normal
+DR-01010,Computerhändler,der,Computerhändler,noun,تاجر أجهزة الكمبيوتر,computer dealer,Der Computerhändler verkauft Laptops.,A1,A1 Lesen Test 9 / Q8,unassessed,normal
+DR-01011,Computerlösung,die,Computerlösungen,noun,حل حاسوبي,computer solution,Wir suchen eine passende Computerlösung.,A1,A1 Lesen Test 9 / Q8,unassessed,normal
+DR-01012,Software,die,,noun,برمجيات,software,Die Software funktioniert gut.,A1,A1 Lesen Test 9 / Q8,unassessed,normal
+DR-01013,Hardware,die,,noun,المكونات المادية للحاسوب,hardware,Die Hardware ist neu.,A1,A1 Lesen Test 9 / Q8,unassessed,normal
+DR-01014,Installation,die,Installationen,noun,تركيب أو تثبيت,installation,Die Installation dauert eine Stunde.,A1,A1 Lesen Test 9 / Q8,unassessed,normal
+DR-01015,Firmenservice,der,,noun,خدمة للشركات,business support service,Wir bieten Firmenservice an.,A1,A1 Lesen Test 9 / Q8,unassessed,normal
+DR-01016,Hilfe bei Problemen,,,expression,مساعدة في حل المشكلات,help with problems,Hier bekommen Sie Hilfe bei Problemen.,A1,A1 Lesen Test 9 / Q8,unassessed,normal
+DR-01017,Roman,der,Romane,noun,رواية,novel,Ich lese einen Roman.,A1,A1 Lesen Test 9 / Q10,unassessed,normal
+DR-01018,Sachbuch,das,Sachbücher,noun,كتاب معلومات غير روائي,nonfiction book,Das Sachbuch erklärt die Natur.,A1,A1 Lesen Test 9 / Q10,unassessed,normal
+DR-01019,Kochbuch,das,Kochbücher,noun,كتاب طبخ,cookbook,Ich kaufe ein Kochbuch.,A1,A1 Lesen Test 9 / Q10,unassessed,normal
+DR-01020,Schulbuch,das,Schulbücher,noun,كتاب مدرسي,schoolbook,Die Kinder brauchen Schulbücher.,A1,A1 Lesen Test 9 / Q10,unassessed,normal
+DR-01021,beruflich,,,adjective,مهني,vocational / professional,Ich mache eine berufliche Weiterbildung.,A1,A1 Lesen Test 9 / Q10,unassessed,normal
+DR-01022,Bildung,die,,noun,تعليم,education,Bildung ist wichtig.,A1,A1 Lesen Test 9 / Q10,unassessed,normal
+DR-01023,berufliche Bildung,,,expression,التعليم المهني,vocational education,Das Zentrum bietet berufliche Bildung an.,A1,A1 Lesen Test 9 / Q10,unassessed,normal
+DR-01024,Gesundheit,die,,noun,الصحة,health,Sport ist gut für die Gesundheit.,A1,A1 Lesen Test 9 / Q10,unassessed,normal
+DR-01025,kreativ,,,adjective,إبداعي,creative,Die Kinder sind kreativ.,A1,A1 Lesen Test 9 / Q10,unassessed,normal
+DR-01026,Gestalten,das,,noun,التشكيل أو التصميم,designing / creative work,Kreatives Gestalten macht Spaß.,A1,A1 Lesen Test 9 / Q10,unassessed,normal
+DR-01027,kreatives Gestalten,,,expression,التشكيل والتصميم الإبداعي,creative design,Der Kurs heißt kreatives Gestalten.,A1,A1 Lesen Test 9 / Q10,unassessed,normal
+DR-01028,Neujahrsnacht,die,Neujahrsnächte,noun,ليلة رأس السنة,New Year's Eve night,In der Neujahrsnacht fährt der Bus.,A1,A1 Lesen Test 9 / Q11,unassessed,normal
+DR-01029,Minute,die,Minuten,noun,دقيقة,minute,Ich warte fünf Minuten.,A1,A1 Lesen Test 9 / Q11,unassessed,normal
+DR-01030,alle 15 Minuten,,,expression,كل خمس عشرة دقيقة,every 15 minutes,Der Bus fährt alle 15 Minuten.,A1,A1 Lesen Test 9 / Q11,unassessed,normal
+DR-01031,Kassenzeit,die,Kassenzeiten,noun,موعد عمل شباك المعاملات,cash counter opening hours,Bitte beachten Sie die Kassenzeiten.,A1,A1 Lesen Test 9 / Q12,unassessed,normal
+DR-01032,manch-,,,pronoun,بعض,some,An manchen Orten darf man rauchen.,A1,A1 Lesen Test 9 / Q13,unassessed,normal
+DR-01033,zum Rauchen,,,expression,للتدخين,for smoking,Bitte gehen Sie zum Rauchen nach draußen.,A1,A1 Lesen Test 9 / Q13,unassessed,normal
+DR-01034,Nachricht,die,Nachrichten,noun,رسالة / خبر,message / news,Ich lese eine Nachricht von Maria.,A1,A1 Lesen Test 10 / Q1-2,unassessed,normal
+DR-01035,verschieden,,,adjective,مختلف,different,Wir lernen verschiedene Wörter.,A1,A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-01036,Interesse,das,,noun,اهتمام,interest,Vielen Dank für Ihr Interesse.,A1,A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-01037,Assistentin,die,Assistentinnen,noun,مساعدة,assistant (female),Anke arbeitet als Assistentin.,A1,A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-01038,aufhören,,,verb,ينتهي / يتوقف,to end / to stop,Der Kurs hört im Dezember auf.,A1,A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-01039,scheinen,,,verb,تشرق / تلمع,to shine,Heute scheint die Sonne.,A1,A1 Lesen Test 10 / Q6,unassessed,normal
+DR-01040,Wetterzentrale,die,Wetterzentralen,noun,مركز الأرصاد الجوية,weather center,Die Wetterzentrale zeigt das Wetter.,A1,A1 Lesen Test 10 / Q6,unassessed,normal
+DR-01041,Wetterinfo,die,Wetterinfos,noun,معلومة/معلومات الطقس,weather info,Ich lese die Wetterinfos im Internet.,A1,A1 Lesen Test 10 / Q6,unassessed,normal
+DR-01042,Mittelmeer,das,,noun,البحر المتوسط,Mediterranean Sea,Viele Menschen fahren ans Mittelmeer.,A1,A1 Lesen Test 10 / Q6,unassessed,normal
+DR-01043,Urlaubszeit,die,Urlaubszeiten,noun,وقت الإجازة,holiday season,Im Sommer ist Urlaubszeit.,A1,A1 Lesen Test 10 / Q6,unassessed,normal
+DR-01044,Flugticket,das,Flugtickets,noun,تذكرة طيران,flight ticket,Ich kaufe ein Flugticket nach Berlin.,A1,A1 Lesen Test 10 / Q7,unassessed,normal
+DR-01045,Pauschalreise,die,Pauschalreisen,noun,رحلة شاملة,package holiday,Sie buchen eine Pauschalreise.,A1,A1 Lesen Test 10 / Q7,unassessed,normal
+DR-01046,Sprachreise,die,Sprachreisen,noun,رحلة لتعلم اللغة,language trip,Eine Sprachreise nach Deutschland ist interessant.,A1,A1 Lesen Test 10 / Q7,unassessed,normal
+DR-01047,Studienreise,die,Studienreisen,noun,رحلة دراسية,study trip,Die Gruppe macht eine Studienreise.,A1,A1 Lesen Test 10 / Q7,unassessed,normal
+DR-01048,Abenteuerreise,die,Abenteuerreisen,noun,رحلة مغامرة,adventure trip,Er möchte eine Abenteuerreise machen.,A1,A1 Lesen Test 10 / Q7,unassessed,normal
+DR-01049,Ticketbestellung,die,Ticketbestellungen,noun,حجز / طلب التذاكر,ticket booking / ticket order,Die Ticketbestellung ist online möglich.,A1,A1 Lesen Test 10 / Q7,unassessed,normal
+DR-01050,weltweit,,,adverb,في جميع أنحاء العالم,worldwide,Die Firma arbeitet weltweit.,A1,A1 Lesen Test 10 / Q7,unassessed,normal
+DR-01051,Fußballspieler,der,Fußballspieler,noun,لاعب كرة قدم,football player,Mein Bruder ist ein guter Fußballspieler.,A1,A1 Lesen Test 10 / Q8,unassessed,normal
+DR-01052,Verein,der,Vereine,noun,نادي / جمعية,club / association,Der Verein spielt in der Bundesliga.,A1,A1 Lesen Test 10 / Q8,unassessed,normal
+DR-01053,Stadion,das,Stadien,noun,ملعب,stadium,Das Stadion ist groß.,A1,A1 Lesen Test 10 / Q8,unassessed,normal
+DR-01054,Spielbericht,der,Spielberichte,noun,تقرير المباراة,match report,Ich lese einen Spielbericht im Internet.,A1,A1 Lesen Test 10 / Q8,unassessed,normal
+DR-01055,Länderspiel,das,Länderspiele,noun,مباراة دولية,international match,Heute gibt es ein Länderspiel.,A1,A1 Lesen Test 10 / Q8,unassessed,normal
+DR-01056,Behörde,die,Behörden,noun,هيئة / مصلحة حكومية,authority / government office,Die Behörde ist in der Stadtmitte.,A1,A1 Lesen Test 10 / Q9,unassessed,normal
+DR-01057,Dauer,die,,noun,المدة,duration,Die Dauer der Reise ist kurz.,A1,A1 Lesen Test 10 / Q10,unassessed,normal
+DR-01058,umsteigen,,,verb,يبدّل القطار / يغيّر وسيلة النقل,to change trains / transfer,In Frankfurt müssen wir nicht umsteigen.,A1,A1 Lesen Test 10 / Q10,unassessed,normal
+DR-01059,Zeitungsladen,der,Zeitungsläden,noun,كشك جرائد,newsstand,Ich kaufe die Zeitung im Zeitungsladen.,A1,A1 Lesen Test 10 / Q11,unassessed,normal
+DR-01060,Dom,der,Dome,noun,الكاتدرائية,cathedral,Der Dom ist am Wochenende geschlossen.,A1,A1 Lesen Test 10 / Q13,unassessed,normal
+DR-01061,letzt-,,,adjective,الأخير / الأحدث,last / latest,Das sind die letzten Nachrichten.,A1,A1 Lesen Test 10 / Q1-2,unassessed,normal
+DR-01062,letzte Nachrichten,,,expression,آخر الأخبار / المستجدات,latest news / updates,Hier sind die letzten Nachrichten von Anna.,A1,A1 Lesen Test 10 / Q1-2,unassessed,normal
+DR-01063,Samstagmorgen,der,Samstagmorgen,noun,صباح السبت,Saturday morning,Am Samstagmorgen fahre ich nach Berlin.,A1,A1 Lesen Test 10 / Q1-2,unassessed,normal
+DR-01064,weiterfliegen,,,verb,يواصل السفر بالطائرة,to fly onward,Morgen fliegen wir nach Rom weiter.,A1,A1 Lesen Test 10 / Q1-2,unassessed,normal
+DR-01065,Sehr geehrter Herr,,,expression,السيد المحترم (افتتاح خطاب رسمي),Dear Mr. (formal),"Sehr geehrter Herr Müller, vielen Dank für Ihre Nachricht.",A1,A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-01066,anbieten,,,verb,يقدم / يعرض,to offer,Die Schule bietet drei Kurse an.,A1,A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-01067,deshalb,,,adverb,لذلك,therefore / that's why,"Ich bin krank, deshalb bleibe ich zu Hause.",A1,A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-01068,bei der Ankunft,,,expression,عند الوصول,upon arrival,Bei der Ankunft zeigen Sie bitte Ihren Pass.,A1,A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-01069,zuerst,,,adverb,أولًا,first / at first,Zuerst machen wir einen Test.,A1,A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-01070,einen Test machen,,,expression,يجري اختبارًا,to take a test,Am Montag muss ich einen Test machen.,A1,A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-01071,zur gleichen Zeit,,,expression,في الوقت نفسه,at the same time,Beide Kurse beginnen zur gleichen Zeit.,A1,A1 Lesen Test 10 / Q3-5,unassessed,normal
+DR-01072,Sonne,die,Sonnen,noun,الشمس,sun,Die Sonne scheint heute.,A1,A1 Lesen Test 10 / Q6,unassessed,normal
+DR-01073,Wetter,das,,noun,الطقس,weather,Das Wetter ist heute schön.,A1,A1 Lesen Test 10 / Q6,unassessed,normal
+DR-01074,Land,das,Länder,noun,دولة / بلد,country,Ich möchte viele Länder besuchen.,A1,A1 Lesen Test 10 / Q6,unassessed,normal
+DR-01075,Bahnreise,die,Bahnreisen,noun,رحلة بالقطار,train trip,Wir planen eine Bahnreise nach Wien.,A1,A1 Lesen Test 10 / Q7,unassessed,normal
+DR-01076,Busreise,die,Busreisen,noun,رحلة بالحافلة,coach trip,Die Busreise dauert fünf Stunden.,A1,A1 Lesen Test 10 / Q7,unassessed,normal
+DR-01077,Flugreise,die,Flugreisen,noun,رحلة بالطائرة,air journey,Unsere Flugreise beginnt am Freitag.,A1,A1 Lesen Test 10 / Q7,unassessed,normal
+DR-01078,Bundesliga,die,Bundesligen,noun,الدوري الاتحادي / الألماني لكرة القدم,Bundesliga / federal league,Er spielt in der Bundesliga.,A1,A1 Lesen Test 10 / Q8,unassessed,normal
+DR-01079,Fußballspiel,das,Fußballspiele,noun,مباراة كرة قدم,football match,Wir sehen heute ein Fußballspiel.,A1,A1 Lesen Test 10 / Q8,unassessed,normal
+DR-01080,Fußball,der,Fußbälle,noun,كرة القدم / كرة للعب,football / soccer,Meine Freunde spielen gern Fußball.,A1,A1 Lesen Test 10 / Q8,unassessed,normal
+DR-01081,Spieler,der,Spieler,noun,لاعب,player,Der Spieler kommt aus Hamburg.,A1,A1 Lesen Test 10 / Q8,unassessed,normal
+DR-01082,Urlaub machen,,,expression,يقضي إجازة,to go on holiday,Wir machen im Sommer Urlaub.,A1,A1 Lesen Test 10 / Q9; A1 Lesen Test 10 / Q11,unassessed,normal
+DR-01083,Amt,das,Ämter,noun,مكتب أو مصلحة حكومية,public office,Das Amt ist heute geschlossen.,A1,A1 Lesen Test 10 / Q9,unassessed,normal
+DR-01084,Krankenhaus,das,Krankenhäuser,noun,مستشفى,hospital,Meine Schwester arbeitet im Krankenhaus.,A1,A1 Lesen Test 10 / Q9,unassessed,normal
+DR-01085,Firma,die,Firmen,noun,شركة,company,Die Firma hat viele Mitarbeiter.,A1,A1 Lesen Test 10 / Q9,unassessed,normal
+DR-01086,Auskunft,die,Auskünfte,noun,معلومة / إفادة / استعلام,information / inquiry,Am Bahnhof bekomme ich Auskunft.,A1,A1 Lesen Test 10 / Q10,unassessed,normal
+DR-01087,Datum,das,Daten,noun,التاريخ,date,Bitte schreiben Sie das Datum auf.,A1,A1 Lesen Test 10 / Q10,unassessed,normal
+DR-01088,ICE,der,ICEs,noun,قطار سريع بين المدن,Intercity Express train,Wir fahren mit dem ICE nach Berlin.,A1,A1 Lesen Test 10 / Q10,unassessed,normal
+DR-01089,Hbf,,,abbreviation,اختصار محطة القطار الرئيسية,main railway station (abbreviation),Der Zug fährt vom Hamburg Hbf ab.,A1,A1 Lesen Test 10 / Q10,unassessed,normal
+DR-01090,beim Arzt,,,expression,عند الطبيب,at the doctor's,Ich bin heute beim Arzt.,A1,A1 Lesen Test 10 / Q12,unassessed,normal
+DR-01091,Dienstagabend,der,Dienstagabende,noun,مساء الثلاثاء,Tuesday evening,Am Dienstagabend habe ich frei.,A1,A1 Lesen Test 10 / Q12,unassessed,normal
+DR-01092,zum Arzt gehen,,,expression,يذهب إلى الطبيب,to go to the doctor,Ich muss morgen zum Arzt gehen.,A1,A1 Lesen Test 10 / Q12,unassessed,normal
+DR-01093,Spezialitätenrestaurant,das,Spezialitätenrestaurants,noun,مطعم متخصص في أطباق مميزة,specialty restaurant,Wir essen in einem italienischen Spezialitätenrestaurant.,A1,A1 Lesen Test 10 / Q14,unassessed,normal
+DR-01094,singen,,,verb,يغني,to sing,Meine Schwester singt gern.,A1,A1 Lesen Test 10 / Q14,unassessed,normal
+DR-01095,Lied,das,Lieder,noun,أغنية,song,Die Kinder singen ein Lied.,A1,A1 Lesen Test 10 / Q14,unassessed,normal
+DR-01096,Heimat,die,,noun,الوطن / الموطن الأصلي,homeland,Ich vermisse meine Heimat.,A1,A1 Lesen Test 10 / Q14,unassessed,normal
+DR-01097,Musik hören,,,expression,يستمع إلى الموسيقى,to listen to music,Abends höre ich gern Musik.,A1,A1 Lesen Test 10 / Q14,unassessed,normal
+DR-01098,Liegewiese,die,Liegewiesen,noun,مساحة عشبية للاسترخاء والاستلقاء,sunbathing lawn,Im Park gibt es eine große Liegewiese.,A1,A1 Lesen Test 10 / Q15,unassessed,normal
+DR-01099,Hund,der,Hunde,noun,كلب,dog,Der Hund spielt im Garten.,A1,A1 Lesen Test 10 / Q15,unassessed,normal
+DR-01100,Leine,die,Leinen,noun,مقود / حبل,leash / lead,Der Hund hat eine Leine.,A1,A1 Lesen Test 10 / Q15,unassessed,normal
+DR-01101,an die Leine nehmen,,,expression,يضع المقود للكلب,to put on a leash,Bitte nehmen Sie Ihren Hund an die Leine.,A1,A1 Lesen Test 10 / Q15,unassessed,normal
+DR-01102,an der Leine sein,,,expression,يكون مربوطًا بالمقود,to be on a leash,Hier müssen Hunde an der Leine sein.,A1,A1 Lesen Test 10 / Q15,unassessed,normal
