@@ -91,7 +91,7 @@ export default function Triage() {
             <button onClick={() => choose('known')} className="min-h-16 rounded-2xl bg-emerald-600 font-semibold text-white hover:bg-emerald-500">I know it<span className="block text-xs font-normal opacity-70">1 / →</span></button>
           </div>
           <p className="mt-2 text-center text-xs text-slate-500">
-            "I know it" schedules the word in about {s.settings.knownIntervalDays} days. "I don't know it" puts it first in the new-card queue.
+            "I know it" schedules the word in {s.settings.knownIntervalDays}–{Math.round(s.settings.knownIntervalDays * 1.4)} days. "I don't know it" puts it first in the new-card queue.
           </p>
         </>
       )}

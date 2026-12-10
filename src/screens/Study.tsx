@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { answerItem, getQueue, previewItem, undoLast, updateMeta, useStore, lastLog } from '../lib/store';
-import { pickNext, LEARN_AHEAD_MS, type QueueItem } from '../lib/queue';
+import { pickNext, type QueueItem } from '../lib/queue';
 import { cardKey, formatInterval, GRADES, Rating, State, type Grade } from '../lib/srs';
 import { checkTyping, type TypingResult } from '../lib/text';
 import { speak, speakableLemma } from '../lib/tts';
@@ -61,7 +61,7 @@ export default function Study() {
     if (current) return;
     const t = setInterval(() => {
       const n = Date.now();
-      const item = pickNext(getQueue(n), n, reviewsSinceNew.current);
+      const item = pickNext(getQueue(n), n, reviewsSinceNew.current, lastKey.current);
       if (item) showItem(item);
       else setNow(n);
     }, 5000);
@@ -130,8 +130,8 @@ export default function Study() {
       if (e.ctrlKey || e.metaKey || e.altKey) return;
       const inInput = (e.target as HTMLElement)?.tagName === 'INPUT' || (e.target as HTMLElement)?.tagName === 'TEXTAREA';
       if (inInput) return;
-      if (!current) return;
       if (e.key === 'z' || e.key === 'u') { undo(); return; }
+      if (!current) return;
       if (current.type === 'article' && !articlePick) {
         const a = { '1': 'der', '2': 'die', '3': 'das' }[e.key];
         if (a) { e.preventDefault(); pickArticle(a); }
@@ -190,7 +190,7 @@ export default function Study() {
               <h2 className="text-2xl font-bold">Almost done</h2>
               <p className="text-slate-500">
                 {queue.learningLater.length} learning card{queue.learningLater.length > 1 ? 's' : ''} left. The next one is due in{' '}
-                <b>{formatInterval(Math.max(0, nextLearn - now - LEARN_AHEAD_MS) + 1)}</b> (at {new Date(nextLearn).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}).
+                <b>{formatInterval(Math.max(0, nextLearn - now))}</b> (at {new Date(nextLearn).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}).
               </p>
               <p className="text-sm text-slate-500">This page will continue by itself.</p>
             </>
