@@ -347,6 +347,181 @@ erreichen = er* + reichen
 übernachten = über* + nachten[Nacht]
 überweisen = über* + weisen
 
+# ---- Added with v16 ----
+# Time
+Mittwochnachmittag = Mittwoch + Nachmittag
+Samstagnacht = Samstag + Nacht
+Montagmittag = Montag + Mittag
+Freitagabend = Freitag + Abend
+Sonntagnachmittag = Sonntag + Nachmittag
+Donnerstagabend = Donnerstag + Abend
+Sonntagabend = Sonntag + Abend
+samstagvormittags = Samstag + vormittags
+Elternabend = Eltern + Abend
+Landezeit = Lande[landen] + Zeit
+Startzeit = Start + Zeit
+Telefonsprechzeit = Telefon + Sprechzeit
+Notfallsprechstunde = Notfall + Sprechstunde
+Zeitarbeit = Zeit + Arbeit
+Winterurlaub = Winter + Urlaub
+Saisonangebot = Saison + Angebot
+2-Monatskurs = 2 + Monat + -s- + Kurs
+vierwöchig = vier + wöchig[Woche]
+einmal = ein + mal
+
+# Town, travel & places
+Treffpunkt = Treff[treffen] + Punkt
+Domplatz = Dom + Platz
+Rathausplatz = Rathaus + Platz
+Stadtbibliothek = Stadt + Bibliothek
+Stadtrundfahrt = Stadt + Rund[rund] + Fahrt
+Stadtplan = Stadt + Plan
+Stadtzentrum = Stadt + Zentrum
+Stadtpark = Stadt + Park
+Stadtmitte = Stadt + Mitte
+Stadtführung = Stadt + Führung
+Großstadt = groß + Stadt
+Städtereise = Städte[Stadt] + Reise
+Flugplatz = Flug + Platz
+Campingplatz = Camping + Platz
+Busfahrt = Bus + Fahrt
+Busverkehr = Bus + Verkehr
+Buslinie = Bus + Linie
+Straßenbahn = Straße + -n- + Bahn
+Straßenbahnlinie = Straßenbahn + Linie
+Fahrgast = Fahr[fahren] + Gast
+Fahrkarte = Fahr[fahren] + Karte
+Probefahrt = Probe + Fahrt
+Abreise = ab + Reise
+Gruppenreise = Gruppe + -n- + Reise
+Individualreise = Individual + Reise
+Jugendherberge = Jugend + Herberge
+Ferienhaus = Ferien + Haus
+Hotelreservierung = Hotel + Reservierung
+Sondertarif = Sonder + Tarif
+Spezialpreis = Spezial + Preis
+Preisnachlass = Preis + Nachlass
+Urlaubskombination = Urlaub + -s- + Kombination
+Süddeutschland = Süd + Deutschland
+Südeuropa = Süd + Europa
+Südamerika = Süd + Amerika
+Nordamerika = Nord + Amerika
+Ostsee = Ost + See
+
+# Services & work
+Serviceleistung = Service + Leistung
+Ticketservice = Ticket + Service
+Telefonservice = Telefon + Service
+Partyservice = Party + Service
+Straßenservice = Straße + -n- + Service
+Zeitungsdienst = Zeitung + -s- + Dienst
+Tourismus-Info-Dienst = Tourismus + Info + Dienst
+Handynummer = Handy + Nummer
+Telefonnummer = Telefon + Nummer
+Geschäftsführerin = Geschäft + -s- + Führerin
+Schreibarbeit = Schreib[schreiben] + Arbeit
+Übersetzungsbüro = Übersetzung + -s- + Büro
+Sprachen-Assistent = Sprachen[Sprache] + Assistent
+Praxisteam = Praxis + Team
+PC-Kenntnisse = PC + Kenntnisse[Kenntnis]
+PKW-Führerschein = PKW[Pkw] + Führerschein
+Freizeitpartner = Freizeit + Partner
+Kinderbetreuung = Kind + -er- + Betreuung
+Allgemeinmedizin = allgemein + Medizin
+Voranmeldung = vor + Anmeldung
+Anruf = an + Ruf
+Umbau = um + Bau
+Visitenkarte = Visite + -n- + Karte
+
+# School & languages
+Schulfest = Schul[Schule] + Fest
+Klassenzimmer = Klasse + -n- + Zimmer
+Kindergarten = Kind + -er- + Garten
+Fremdsprache = fremd + Sprache
+Muttersprache = Mutter + Sprache
+Weltsprache = Welt + Sprache
+Sprachenzentrum = Sprachen[Sprache] + Zentrum
+Deutsch-Sprachkurs = Deutsch + Sprachkurs
+Intensivkurs = intensiv + Kurs
+Deutsch-Intensivkurs = Deutsch + Intensivkurs
+Deutschlehrerin = Deutsch + Lehrerin
+Prüfungsvorbereitung = Prüfung + -s- + Vorbereitung
+Skilehrer = Ski + Lehrer
+Lieblingsbuch = Liebling + -s- + Buch
+
+# Free time, culture & food
+Theaterkarte = Theater + Karte
+Theaterfestival = Theater + Festival
+Musikfestival = Musik + Festival
+Theater-Fan = Theater + Fan
+Theaterinteressierte = Theater + Interessierte
+Literaturcafé = Literatur + Café
+Kaffeehaus = Kaffee + Haus
+Kaffeesorte = Kaffee + Sorte
+Piano-Bar = Piano + Bar
+Mozarttorte = Mozart + Torte
+Mittagskarte = Mittag + -s- + Karte#menu
+Mittagsmenü = Mittag + -s- + Menü
+Kocherlebnis = Koch[kochen] + Erlebnis
+Sommerparty = Sommer + Party
+Elektrogrill = Elektro + Grill
+Showhalle = Show + Halle
+Verkaufsmarkt = Verkauf + -s- + Markt
+Morgensport = Morgen + Sport
+Tischtennis = Tisch + Tennis
+Ping-Pong-Spieler = Ping-Pong + Spieler
+Ping-Pong-Spielerin = Ping-Pong + Spielerin
+Traumauto = Traum + Auto
+
+# Health & weather
+Halskrankheit = Hals + Krankheit
+Nasenkrankheit = Nase + -n- + Krankheit
+Ohrenkrankheit = Ohr + -en- + Krankheit
+Regenbogen = Regen + Bogen
+Regenmacher = Regen + Macher
+Wetterbericht = Wetter + Bericht
+Wetteränderung = Wetter + Änderung
+Wettertrend = Wetter + Trend
+Alpenwetter = Alpen + Wetter
+Biowetter = Bio + Wetter
+Satellitenbild = Satellit + -en- + Bild
+
+# Home & furniture
+Wohngemeinschaft = Wohn[wohnen] + Gemeinschaft
+Einfamilienhaus = ein + Familie + -n- + Haus
+4-Zimmer-Wohnung = 4 + Zimmer + Wohnung
+5-Zimmer-Wohnung = 5 + Zimmer + Wohnung
+1,5-Zimmer-Wohnung = 1,5 + Zimmer + Wohnung
+Einbauküche = Einbau + Küche
+Eingangstür = Eingang + -s- + Tür
+Bauernschrank = Bauer + -n- + Schrank
+Gartenstuhl = Garten + Stuhl
+Gartentisch = Garten + Tisch
+Gartenmöbel = Garten + Möbel
+Hollywoodschaukel = Hollywood + Schaukel
+Secondhand-Möbel = Secondhand + Möbel
+Hausfrau = Haus + Frau
+Großeltern = groß + Eltern
+überregional = über + regional
+
+# Separable verbs (v16)
+zusammenwohnen = zusammen~ + wohnen
+einrichten = ein~ + richten
+aufstehen = auf~ + stehen
+absagen = ab~ + sagen
+vorbereiten = vor~ + bereiten
+anfordern = an~ + fordern
+anschauen = an~ + schauen
+stattfinden = statt~ + finden | "statt" is an old word for "place": something "finds its place" = takes place.
+ausgehen = aus~ + gehen
+ausfallen = aus~ + fallen
+
+# Inseparable prefix verbs (v16)
+erklären = er* + klären
+erwarten = er* + warten
+erteilen = er* + teilen
+beachten = be* + achten
+
 ## LEXICON
 # base | article | arabic | english       (article "-" = none)
 
@@ -630,3 +805,91 @@ Art | die | نوع | type / kind
 Typ | der | نوع / شخصية | type
 Öffnung | die | فتح | opening
 Leben | das | حياة | life
+
+# ---- lexicon added with v16 ----
+2 | - | اثنان | two
+4 | - | أربعة | four
+1,5 | - | واحد ونصف | one and a half
+vier | - | أربعة | four
+wöchig[Woche] | - | ...أسابيع | -week
+Treff[treffen] | - | لقاء | meeting (treffen = to meet)
+Punkt | der | نقطة | point
+Dom | der | كاتدرائية | cathedral
+Rathaus | das | مبنى البلدية | town hall
+Rund[rund] | - | جولة / دائري | round / tour
+Städte[Stadt] | die | مدن | cities (plural of die Stadt)
+Jugend | die | شباب | youth
+Herberge | die | نُزُل | hostel / inn
+Tarif | der | تعريفة / سعر | rate / fare
+Spezial | - | خاص | special
+Nachlass | der | تخفيض | reduction
+Süd | - | جنوب | south
+Nord | - | شمال | north
+Amerika | - | أمريكا | America
+Leistung | die | خدمة / أداء | service / performance
+Führerin | die | مديرة / قائدة | leader / manager (female)
+Schreib[schreiben] | - | كتابة | writing
+Übersetzung | die | ترجمة | translation
+Sprachen[Sprache] | die | لغات | languages (plural)
+Assistent | der | مساعد | assistant
+Team | das | فريق | team
+PC | der | كمبيوتر | PC / computer
+Kenntnisse[Kenntnis] | die | معارف / مهارات | knowledge / skills (plural)
+Betreuung | die | رعاية | care
+Medizin | die | طب | medicine
+allgemein | - | عام | general
+Anmeldung | die | تسجيل | registration
+um | - | تغيير / حول | re- / around
+Ruf | der | نداء | call
+Visite | die | زيارة | visit
+Klasse | die | فصل دراسي | class
+Garten | der | حديقة | garden
+fremd | - | أجنبي / غريب | foreign
+Mutter | die | أم | mother
+intensiv | - | مكثّف | intensive
+Prüfung | die | امتحان | exam
+Liebling | der | المفضّل / الحبيب | favourite / darling
+Festival | das | مهرجان | festival
+Café | das | مقهى | café
+Sorte | die | نوع / صنف | type / variety
+Piano | das | بيانو | piano
+Mozart | - | موتسارت | Mozart
+Torte | die | تورتة | cake / gateau
+Karte#menu | die | قائمة الطعام | menu
+Erlebnis | das | تجربة | experience
+Elektro | - | كهربائي | electric
+Grill | der | شوّاية | grill
+Show | die | عرض | show
+Ping-Pong | das | تنس الطاولة | ping-pong
+Spielerin | die | لاعبة | player (female)
+Krankheit | die | مرض | illness
+Bogen | der | قوس | arch / bow
+Macher | der | صانع | maker
+Änderung | die | تغيير | change
+Trend | der | اتجاه | trend
+Bio | - | حيوي | bio(logical)
+Satellit | der | قمر صناعي | satellite
+Gemeinschaft | die | مجتمع / شراكة | community
+Familie | die | عائلة | family
+Einbau | der | تركيب مدمج | built-in (fitting)
+Bauer | der | فلاح | farmer
+Hollywood | - | هوليوود | Hollywood
+Schaukel | die | أرجوحة | swing
+Secondhand | - | مستعمل | second-hand
+Frau | die | امرأة | woman
+groß | - | كبير | big / grand
+regional | - | إقليمي | regional
+zusammen~ | - | معًا | together
+richten | - | يرتّب / يجهّز | to arrange / set up
+stehen | - | يقف | to stand
+bereiten | - | يُعِدّ / يحضّر | to prepare
+fordern | - | يطالب | to demand
+statt~ | - | مكان (كلمة قديمة) | place (old word)
+fallen | - | يسقط | to fall
+klären | - | يوضّح | to clarify
+warten | - | ينتظر | to wait
+teilen | - | يقسم / يشارك | to share / divide
+achten | - | ينتبه / يحترم | to pay attention / respect
+Lande[landen] | - | هبوط | landing (landen = to land)
+Saison | die | موسم | season
+Halle | die | قاعة | hall

@@ -1,17 +1,18 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { parseCsv } from '../src/lib/csv';
+import { MASTER_CSV_PATH } from '../src/lib/master';
 import { effectiveBreakdown, joinsToWord } from '../src/lib/breakdowns';
 import type { Breakdown, BreakdownEdit } from '../src/lib/progress';
 
-const words = parseCsv(readFileSync('data/DeutschRecall_Vocabulary_Master_v10.csv', 'utf8')).words;
+const words = parseCsv(readFileSync(MASTER_CSV_PATH, 'utf8')).words;
 const byId = new Map(words.map((w) => [w.id, w]));
 const breakdowns: Record<string, Breakdown> = JSON.parse(readFileSync('data/breakdowns.json', 'utf8'));
 const entries = Object.entries(breakdowns);
 
 describe('generated breakdowns', () => {
   it('has a breakdown for a few hundred words, keyed by existing card ids', () => {
-    expect(entries.length).toBeGreaterThan(200);
+    expect(entries.length).toBeGreaterThan(400);
     for (const [id] of entries) expect(byId.has(id), id).toBe(true);
   });
 
@@ -47,8 +48,9 @@ describe('generated breakdowns', () => {
       const w = byId.get(id)!;
       if (w.pos !== 'noun' && w.pos !== 'plural noun') continue;
       const last = [...b.parts].reverse().find((p) => p.type !== 'linking')!;
-      expect(w.genders, `${w.lemma}`).toContain(last.article);
-      expect(b.rule).toBe(`The last part decides the article: ${last.article} ${last.part} → ${w.article} ${w.lemma}.`);
+      const article = w.genders.join(' / ');
+      expect(last.article, w.lemma).toBe(article);
+      expect(b.rule).toBe(`The last part decides the article: ${last.article} ${last.part} → ${article} ${w.lemma}.`);
     }
   });
 

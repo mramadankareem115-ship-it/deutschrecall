@@ -27,6 +27,8 @@ export interface Word {
   arabic: string;
   english: string;
   example: string;
+  /** Arabic translation of the example ('' if the CSV has none) */
+  exampleAr: string;
   level: string;
   sources: Source[];
   /** Number of exam appearances (= number of sources) */

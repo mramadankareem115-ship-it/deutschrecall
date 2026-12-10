@@ -5,12 +5,13 @@
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { parseCsv } from '../src/lib/csv';
+import { MASTER_CSV_PATH } from '../src/lib/master';
 import { articleRule, joinsToWord } from '../src/lib/breakdowns';
 import type { Breakdown, BreakdownPart } from '../src/lib/progress';
 import { isNoun } from '../src/lib/types';
 
 const SRC = 'data/breakdowns.src.txt';
-const CSV = 'data/DeutschRecall_Vocabulary_Master_v10.csv';
+const CSV = MASTER_CSV_PATH;
 const OUT = 'data/breakdowns.json';
 
 const { words } = parseCsv(readFileSync(CSV, 'utf8'));
@@ -72,7 +73,7 @@ for (const l of lines(entryBlock.replace(/^## ENTRIES\s*$/m, ''))) {
       if (lexicon.has(k)) { lx = lexicon.get(k); used.add(k); break; }
     }
     const card = byLemma.get(base);
-    if (!lx && card) lx = { article: card.genders.length === 1 ? card.genders[0] : undefined, arabic: card.arabic, english: card.english };
+    if (!lx && card) lx = { article: card.genders.length ? card.genders.join(' / ') : undefined, arabic: card.arabic, english: card.english };
     if (!lx) { problems.push(`${lemma}: no meaning for "${base}"`); lx = { arabic: '', english: '' }; }
     const p: BreakdownPart = { part: surface };
     if (base !== surface) p.base = base;
@@ -89,8 +90,8 @@ for (const l of lines(entryBlock.replace(/^## ENTRIES\s*$/m, ''))) {
   if (isNoun(word)) {
     const last = [...parts].reverse().find((p) => p.type !== 'linking');
     if (!last?.article) problems.push(`${lemma}: last part "${last?.part}" has no article`);
-    else if (!word.genders.includes(last.article as never)) problems.push(`${lemma}: last part is ${last.article} but word is ${word.article}`);
-    const rule = articleRule(lemma, word.article, parts);
+    else if (last.article !== word.genders.join(' / ')) problems.push(`${lemma}: last part is ${last.article} but word is ${word.article}`);
+    const rule = articleRule(lemma, word.genders.join(' / '), parts);
     if (rule) bd.rule = rule;
   }
   if (note) bd.note = note;

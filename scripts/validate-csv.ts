@@ -1,7 +1,8 @@
 import { readFileSync } from 'node:fs';
 import { parseCsv } from '../src/lib/csv';
+import { MASTER_CSV_PATH } from '../src/lib/master';
 
-const file = process.argv[2] ?? 'data/DeutschRecall_Vocabulary_Master_v10.csv';
+const file = process.argv[2] ?? MASTER_CSV_PATH;
 const { words, errors, warnings } = parseCsv(readFileSync(file, 'utf8'));
 
 const count = (f: (w: (typeof words)[number]) => string) => {

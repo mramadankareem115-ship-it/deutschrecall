@@ -6,7 +6,6 @@ import { Arabic, GermanWord } from '../components/word';
 import { Badge, Screen, STATUS_STYLE, cls } from '../components/ui';
 import { navigate } from '../router';
 
-const POS = ['noun', 'plural noun', 'verb', 'adjective', 'adverb', 'adjective/adverb', 'expression', 'preposition', 'pronoun', 'conjunction', 'abbreviation'];
 const STATUSES: WordStatus[] = ['new', 'learning', 'review', 'known', 'suspended'];
 
 type Filters = { pos: string; article: string; test: string; priority: string; status: string };
@@ -21,6 +20,12 @@ export default function Browse() {
   const [f, setF] = useState<Filters>(saved.f);
   const [limit, setLimit] = useState(saved.limit);
   const dq = useDeferredValue(q);
+  const posList = useMemo(() => {
+    const n = new Map<string, number>();
+    s.words.forEach((w) => n.set(w.pos, (n.get(w.pos) ?? 0) + 1));
+    return [...n.entries()].sort((a, b) => b[1] - a[1]).map(([p]) => p);
+  }, [s.words]);
+  const testList = useMemo(() => [...new Set(s.words.flatMap((w) => w.tests))].sort((a, b) => a - b), [s.words]);
   saved = { q, f, limit };
 
   const results = useMemo(() => {
@@ -60,9 +65,9 @@ export default function Browse() {
         autoCapitalize="off" autoCorrect="off" spellCheck={false}
       />
       <div className="mt-3 flex flex-wrap gap-2">
-        {sel('pos', 'Part of speech', POS.map((p) => [p, p]))}
+        {sel('pos', 'Part of speech', posList.map((p) => [p, p]))}
         {sel('article', 'Article', [['der', 'der'], ['die', 'die'], ['das', 'das'], ['none', 'no article']])}
-        {sel('test', 'Lesen test', Array.from({ length: 10 }, (_, i) => [String(i + 1), `Test ${i + 1}`]))}
+        {sel('test', 'Lesen test', testList.map((t) => [String(t), `Test ${t}`]))}
         {sel('priority', 'Priority', [['high', 'high'], ['normal', 'normal'], ['low', 'low']])}
         {sel('status', 'Status', STATUSES.map((x) => [x, x]))}
         {(Object.values(f).some(Boolean) || q) && (

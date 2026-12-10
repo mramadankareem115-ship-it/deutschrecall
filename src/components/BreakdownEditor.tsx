@@ -39,7 +39,7 @@ export default function BreakdownEditor({ word, initial, onDone }: { word: Word;
     const bd: Breakdown = { kind: isVerb ? 'verb' : 'compound', parts: cleaned };
     if (isVerb) bd.separable = separable;
     if (isNounWord) {
-      const rule = articleRule(word.lemma, word.article, cleaned);
+      const rule = articleRule(word.lemma, word.genders.join(' / ') || word.article, cleaned);
       if (rule) bd.rule = rule;
     }
     if (note.trim()) bd.note = note.trim();

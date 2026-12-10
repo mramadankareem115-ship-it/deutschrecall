@@ -1,37 +1,50 @@
-# Validation report: data/DeutschRecall_Vocabulary_Master_v10.csv
+# Validation report: data/DeutschRecall_Vocabulary_Master_v16_AR.csv
 
-Rows parsed: 1102
+Rows parsed: 1635
 Parse errors: 0
 
 ## part_of_speech
-  noun                   599
-  expression             194
-  verb                   130
-  adjective              89
-  adverb                 56
-  adjective/adverb       11
-  plural noun            9
-  preposition            7
-  pronoun                4
-  conjunction            2
-  abbreviation           1
+  noun                   844
+  expression             332
+  verb                   168
+  adjective              124
+  adverb                 73
+  preposition            19
+  adjective/adverb       17
+  plural noun            14
+  proper noun            14
+  pronoun                8
+  abbreviation           8
+  conjunction            6
+  particle               2
+  interjection           2
+  determiner             2
+  numeral                2
 
 ## article
-  (empty)                495
-  die                    233
-  der                    227
-  das                    146
-  der / die              1
+  (empty)                775
+  die                    344
+  der                    317
+  das                    194
+  der/die                3
+  der / die              2
 
 ## Unusual article values
   DR-00819 Fortgeschrittene: "der / die"
+  DR-01200 Interessierte: "der / die"
+  DR-01341 Gleichgesinnte: "der/die"
+  DR-01370 Theaterinteressierte: "der/die"
+  DR-01383 Studierende: "der/die"
   Nouns with no article:
     DR-00152 Weihnachten (noun)
   Non-nouns with an article:
+    DR-01424 GmbH (abbreviation)
+    DR-01553 Tessin (proper noun)
+    DR-01587 Ostsee (proper noun)
 
 ## Plural
-  empty: 545 (nouns: 51)
-  "—": 13
+  empty: 827 (nouns: 51)
+  "—": 37
     DR-00583 Polnisch
     DR-00587 Unterricht
     DR-00588 Polnischunterricht
@@ -45,6 +58,30 @@ Parse errors: 0
     DR-00851 Gitarrenunterricht
     DR-00868 Benutzen
     DR-00869 Februar
+    DR-01126 Januar
+    DR-01150 Tourismus
+    DR-01171 Bed and Breakfast
+    DR-01205 Busverkehr
+    DR-01247 Alter
+    DR-01250 Liebe
+    DR-01283 Charme
+    DR-01316 Montagmittag
+    DR-01343 Morgensport
+    DR-01344 Tischtennis
+    DR-01357 Kinderbetreuung
+    DR-01361 Literatur
+    DR-01396 Allgemeinmedizin
+    DR-01434 Zeitarbeit
+    DR-01445 Stadtmitte
+    DR-01476 Beginn
+    DR-01477 Deutsch
+    DR-01496 Oktober
+    DR-01577 Babysitting
+    DR-01589 Schnee
+    DR-01596 See
+    DR-01598 Italienisch
+    DR-01608 Alpenwetter
+    DR-01615 Biowetter
   Nouns with empty plural:
     DR-00010 Wasser, DR-00018 Gemüse, DR-00068 Fleisch, DR-00072 Mittelmeerraum, DR-00141 Post, DR-00152 Weihnachten, DR-00242 Sport, DR-00278 Essen, DR-00342 Kleidung, DR-00371 Obst, DR-00372 Feinkost, DR-00395 Lust, DR-00401 Musik, DR-00411 Natur, DR-00437 Internet, DR-00454 Regen, DR-00483 Moderne, DR-00513 Handel, DR-00524 Fitness, DR-00527 Gymnastik, DR-00528 Aerobic, DR-00551 Probewohnen, DR-00694 Heiztechnik, DR-00705 Chinesisch, DR-00727 Flair, DR-00728 Wellness, DR-00742 Spinning, DR-00749 Fitnesskleidung, DR-00752 Parken, DR-00756 Verständnis, DR-00758 Juni, DR-00879 Bescheid, DR-00885 Nebel, DR-00906 Kiefernholz, DR-00946 Stereo, DR-00947 Videotext, DR-00952 Sommermode, DR-00972 Kaffeetrinken, DR-00977 April, DR-00998 Bildbearbeitung, DR-01012 Software, DR-01013 Hardware, DR-01015 Firmenservice, DR-01022 Bildung, DR-01024 Gesundheit, DR-01026 Gestalten, DR-01036 Interesse, DR-01042 Mittelmeer, DR-01057 Dauer, DR-01073 Wetter, DR-01096 Heimat
   Free-text plurals:
@@ -52,40 +89,49 @@ Parse errors: 0
     DR-00589 Kommunikation: "Kommunikationen (selten)"
 
 ## Sources
-  total source refs: 2400, unparsed: 0
+  total source refs: 4152, unparsed: 0
   non-Q question labels: Beispiel Teil 3, instructions
   frequency distribution (sources per word):
-  1                      704
-  2                      175
-  3                      75
-  4                      48
-  5                      18
-  6                      19
-  7                      12
-  8                      11
-  9                      4
+  1                      997
+  2                      285
+  3                      110
+  4                      56
+  5                      40
+  6                      27
+  7                      17
+  8                      17
+  9                      14
   10                     8
-  11                     5
-  12                     5
-  13                     6
-  14                     2
-  15                     1
-  17                     3
-  18                     1
-  19                     1
+  11                     11
+  12                     4
+  13                     9
+  14                     5
+  15                     4
+  16                     6
+  17                     1
+  18                     2
+  19                     3
+  20                     2
   22                     1
-  24                     1
-  27                     1
-  40                     1
-  words per test: T1=188 T2=238 T3=162 T4=195 T5=193 T6=214 T7=202 T8=193 T9=210 T10=184
-  top 10 by frequency: können(40), möchten(27), suchen(24), sein(22), ankreuzen(19), Information(18), kommen(17), haben(17), finden(17), lesen(15)
+  23                     3
+  24                     3
+  25                     1
+  30                     2
+  36                     1
+  37                     2
+  39                     1
+  45                     1
+  48                     1
+  56                     1
+  words per test: T1=188 T2=238 T3=162 T4=195 T5=193 T6=214 T7=202 T8=193 T9=210 T10=184 T11=256 T12=222 T13=208 T14=249 T15=218 T16=257
+  top 10 by frequency: können(56), ankreuzen(48), möchten(45), suchen(39), lesen(37), richtig(37), falsch(36), sein(30), Text(30), Information(25)
 
 ## Other
-  level: A1=1102
-  review_status: unassessed=1102
-  priority: normal=1102
-  examples containing commas (quoted fields): 24
-  lemmas with "/" or "(": DR-00386 "liebe / lieber", DR-00417 "an (Fahrplan)", DR-00896 "Kühl-/Eisschrank-Kombination"
-  multi-meaning arabic (" / "): 181, english: 183
+  level: A1=1635
+  review_status: unassessed=1635
+  priority: normal=1635
+  examples containing commas (quoted fields): 41
+  lemmas with "/" or "(": DR-00386 "liebe / lieber", DR-00417 "an (Fahrplan)", DR-00896 "Kühl-/Eisschrank-Kombination", DR-01161 "welcher / welche / welches", DR-01238 "kein / keine"
+  multi-meaning arabic (" / "): 317, english: 280
 
 Warnings: 0

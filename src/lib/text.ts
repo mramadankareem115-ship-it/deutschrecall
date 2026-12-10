@@ -136,6 +136,15 @@ export const IRREGULAR_FORMS: Record<string, string[]> = {
   leihen: ['lieh', 'geliehen'],
   laden: ['lädt', 'lud'],
   steigen: ['stieg', 'gestiegen'],
+  vergessen: ['vergiss', 'vergisst', 'vergaß'],
+  stehen: ['stand', 'gestanden'],
+  fallen: ['fällt', 'fiel', 'gefallen'],
+  waschen: ['wäscht', 'wusch', 'gewaschen'],
+  schneiden: ['schnitt', 'geschnitten'],
+  gießen: ['goss', 'gegossen'],
+  schließen: ['schloss', 'geschlossen'],
+  heißen: ['hieß', 'geheißen'],
+  liegen: ['lag', 'gelegen'],
   stellen: [],
 };
 

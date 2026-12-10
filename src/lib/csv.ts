@@ -5,6 +5,8 @@ export const CSV_COLUMNS = [
   'id', 'lemma', 'article', 'plural', 'part_of_speech', 'arabic', 'english',
   'example_de', 'level', 'sources', 'review_status', 'priority',
 ] as const;
+/** Columns added in later versions; missing ones are fine. */
+export const OPTIONAL_COLUMNS = ['example_ar'] as const;
 
 export interface ParseIssue {
   row: number | null;
@@ -109,6 +111,7 @@ export function parseCsv(text: string): ParseResult {
       arabic: get('arabic'),
       english: get('english'),
       example: get('example_de'),
+      exampleAr: get('example_ar'),
       level: get('level'),
       sources,
       frequency: sources.length,

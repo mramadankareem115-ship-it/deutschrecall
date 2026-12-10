@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react';
-import bundledCsv from '../../data/DeutschRecall_Vocabulary_Master_v10.csv?raw';
+import bundledCsv from '../../data/DeutschRecall_Vocabulary_Master_v16_AR.csv?raw';
+import { MASTER_CSV_NAME } from './master';
 import generatedBreakdowns from '../../data/breakdowns.json';
 import { parseCsv } from './csv';
 import { getDB, loadAll, replaceAll, type DB, type ImportedCsv, type Snapshot } from './db';
@@ -16,7 +17,7 @@ import { effectiveBreakdown } from './breakdowns';
 import type { Word } from './types';
 import { searchKeys } from './text';
 
-export const BUNDLED_CSV_NAME = 'DeutschRecall_Vocabulary_Master_v10.csv';
+export const BUNDLED_CSV_NAME = MASTER_CSV_NAME;
 export const GENERATED_BREAKDOWNS = generatedBreakdowns as Record<string, Breakdown>;
 
 export interface AppState {

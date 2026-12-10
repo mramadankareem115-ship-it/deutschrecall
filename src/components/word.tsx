@@ -1,5 +1,3 @@
-import { useState } from 'react';
-import { formatSources } from '../lib/csv';
 import { highlightExample, IRREGULAR_FORMS } from '../lib/text';
 import { speak, speakableLemma, ttsAvailable } from '../lib/tts';
 import { isNoun, type Word } from '../lib/types';
@@ -77,10 +75,16 @@ export function Example({ word }: { word: Word }) {
     const root = bd.parts.filter((p) => p.type !== 'prefix').map((p) => p.base ?? p.part).join('');
     extra.push(root);
     exact.push(...(IRREGULAR_FORMS[root] ?? []));
-    if (bd.separable) exact.push(...bd.parts.filter((p) => p.type === 'prefix').map((p) => p.part));
+    if (bd.separable) {
+      const prefixes = bd.parts.filter((p) => p.type === 'prefix').map((p) => p.part);
+      exact.push(...prefixes);
+      // umgezogen, angerufen: prefix + participle
+      for (const pre of prefixes) for (const f of IRREGULAR_FORMS[root] ?? []) if (f.startsWith('ge')) exact.push(pre + f);
+    }
   }
   const segs = highlightExample(word.example, word.lemma, extra, exact);
   return (
+    <div className="flex flex-col gap-1">
     <div className="flex items-start gap-2">
       <p lang="de" className="flex-1 text-lg leading-relaxed">
         {segs.map((s, i) =>
@@ -92,6 +96,8 @@ export function Example({ word }: { word: Word }) {
         )}
       </p>
       <SpeakButton text={word.example} label="Play example" className="h-9 w-9 text-base" />
+    </div>
+    {word.exampleAr && <Arabic text={word.exampleAr} className="text-base text-slate-600 dark:text-slate-400" />}
     </div>
   );
 }
@@ -107,24 +113,6 @@ export function PluralLine({ word }: { word: Word }) {
         </>
       )}
     </div>
-  );
-}
-
-export function SeenIn({ word }: { word: Word }) {
-  const [all, setAll] = useState(false);
-  if (!word.sources.length) return null;
-  const MAX = 4;
-  const shown = all ? word.sources : word.sources.slice(0, MAX);
-  const more = word.sources.length - shown.length;
-  return (
-    <p className="text-xs text-slate-500">
-      Seen in: {formatSources(shown)}
-      {more > 0 && (
-        <button type="button" className="ml-1 underline" onClick={(e) => { e.stopPropagation(); setAll(true); }}>
-          +{more} more ({word.tests.length} tests)
-        </button>
-      )}
-    </p>
   );
 }
 
@@ -150,7 +138,7 @@ export function BreakdownChips({ breakdown, onNavigate }: { breakdown: Breakdown
               <span lang="de" className="font-semibold">
                 {p.type === 'prefix' ? `${p.part}-` : linking ? `-${p.part}-` : (
                   <>
-                    {p.article && <span className={cls('mr-1 text-xs font-normal', ARTICLE_COLOR[p.article])}>{p.article}</span>}
+                    {p.article && <ArticleText article={p.article} className="mr-1 text-xs font-normal" />}
                     <span className={cls(linked && 'underline decoration-dotted')}>{p.part}</span>
                   </>
                 )}
@@ -208,7 +196,6 @@ export function WordInfo({ word, showHeader = true, compact = false }: { word: W
       <PluralLine word={word} />
       {!compact && <Example word={word} />}
       {note && <p className="rounded-lg bg-amber-100 p-2 text-sm text-amber-900 dark:bg-amber-900/30 dark:text-amber-200">📝 {note}</p>}
-      <SeenIn word={word} />
     </div>
   );
 }

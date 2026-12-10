@@ -73,7 +73,7 @@ export default function Triage() {
             <div className="flex flex-col items-center gap-2 text-center">
               <h2 lang="de" className="text-4xl font-bold sm:text-5xl"><GermanWord word={word} /></h2>
               <div className="flex items-center gap-2 text-slate-500">
-                <span>{word.pos} · seen {word.frequency}× in exams</span>
+                <span>{word.pos}</span>
                 <SpeakButton text={speakableLemma(word.lemma, word.article)} />
               </div>
             </div>

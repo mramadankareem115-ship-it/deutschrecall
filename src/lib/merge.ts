@@ -1,7 +1,7 @@
 import type { Word } from './types';
 
 const COMPARED: (keyof Word)[] = [
-  'lemma', 'article', 'plural', 'pos', 'arabic', 'english', 'example', 'level', 'priority', 'reviewStatus',
+  'lemma', 'article', 'plural', 'pos', 'arabic', 'english', 'example', 'exampleAr', 'level', 'priority', 'reviewStatus',
 ];
 const sourcesKey = (w: Word) => w.sources.map((s) => s.raw).join('; ');
 

@@ -41,7 +41,7 @@ After the first load, the app works without internet.
 
 | File | What it is |
 |---|---|
-| `data/DeutschRecall_Vocabulary_Master_v10.csv` | Source of truth. Never modified by the app. |
+| `data/DeutschRecall_Vocabulary_Master_v16_AR.csv` | Source of truth (with Arabic example translations in `example_ar`). Never modified by the app. |
 | `data/breakdowns.src.txt` | Hand-written word breakdowns (compounds, prefix verbs) and a lexicon of part meanings. |
 | `data/breakdowns.json` | Generated from the file above with `npm run breakdowns`. Also writes `data/breakdowns-list.txt` for review. |
 | `data/validation-report.txt` | Output of `npm run validate`. |
@@ -51,7 +51,7 @@ All progress (cards, review history, sort status, priority overrides, suspension
 ### Shipping a new CSV version (v11, v12…)
 
 - **Option A:** import it in the app via *Settings → Word list → Import new CSV version*. You'll see "X new, Y changed, Z removed" before it is applied.
-- **Option B:** replace the bundled file. Put the new CSV in `data/`, update the import path in `src/lib/store.ts` and `BUNDLED_CSV_NAME`, then rebuild.
+- **Option B:** replace the bundled file. Put the new CSV in `data/`, update the name in `src/lib/master.ts` and the import path in `src/lib/store.ts`, run `npm run validate`, `npm run breakdowns` and `npm test`, then rebuild.
 
 Either way:
 - New ids become new cards.

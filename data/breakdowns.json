@@ -6,7 +6,8 @@
         "part": "Mittag",
         "article": "der",
         "arabic": "الظهر",
-        "english": "midday / noon"
+        "english": "midday / noon",
+        "link": "DR-01632"
       },
       {
         "part": "s",
@@ -61,7 +62,8 @@
         "part": "Ende",
         "article": "das",
         "arabic": "نهاية",
-        "english": "end"
+        "english": "end",
+        "link": "DR-01435"
       }
     ],
     "rule": "The last part decides the article: das Ende → das Wochenende."
@@ -124,7 +126,8 @@
         "part": "Mittag",
         "article": "der",
         "arabic": "الظهر",
-        "english": "midday / noon"
+        "english": "midday / noon",
+        "link": "DR-01632"
       }
     ],
     "rule": "The last part decides the article: der Mittag → der Sonntagmittag."
@@ -161,7 +164,8 @@
         "base": "Sache",
         "article": "die",
         "arabic": "أغراض / أشياء",
-        "english": "things (plural)"
+        "english": "things (plural)",
+        "link": "DR-01197"
       }
     ],
     "rule": "The last part decides the article: die Sachen → die Campingsachen."
@@ -259,7 +263,8 @@
         "part": "Raum",
         "article": "der",
         "arabic": "منطقة / غرفة",
-        "english": "area / room"
+        "english": "area / room",
+        "link": "DR-01356"
       }
     ],
     "rule": "The last part decides the article: der Raum → der Mittelmeerraum."
@@ -295,7 +300,8 @@
         "part": "Leben",
         "article": "das",
         "arabic": "حياة",
-        "english": "life"
+        "english": "life",
+        "link": "DR-01251"
       },
       {
         "part": "s",
@@ -379,7 +385,8 @@
         "part": "Deutsch",
         "article": "das",
         "arabic": "اللغة الألمانية",
-        "english": "German (language)"
+        "english": "German (language)",
+        "link": "DR-01477"
       },
       {
         "part": "Kurs",
@@ -439,7 +446,8 @@
       {
         "part": "über",
         "arabic": "فوق / كل",
-        "english": "over / all over"
+        "english": "over / all over",
+        "link": "DR-01268"
       },
       {
         "part": "all",
@@ -504,7 +512,8 @@
         "part": "Schrank",
         "article": "der",
         "arabic": "خزانة",
-        "english": "cupboard"
+        "english": "cupboard",
+        "link": "DR-01380"
       }
     ],
     "rule": "The last part decides the article: der Schrank → der Kühlschrank."
@@ -547,7 +556,8 @@
         "part": "Spezialist",
         "article": "der",
         "arabic": "متخصص",
-        "english": "specialist"
+        "english": "specialist",
+        "link": "DR-01481"
       }
     ],
     "rule": "The last part decides the article: der Spezialist → der Küchenspezialist."
@@ -566,7 +576,8 @@
         "part": "Rezept",
         "article": "das",
         "arabic": "وصفة",
-        "english": "recipe"
+        "english": "recipe",
+        "link": "DR-01573"
       }
     ],
     "rule": "The last part decides the article: das Rezept → das Kochrezept."
@@ -817,7 +828,8 @@
         "part": "Mittag",
         "article": "der",
         "arabic": "الظهر",
-        "english": "midday / noon"
+        "english": "midday / noon",
+        "link": "DR-01632"
       }
     ],
     "rule": "The last part decides the article: der Mittag → der Vormittag."
@@ -1247,7 +1259,8 @@
         "part": "Raum",
         "article": "der",
         "arabic": "منطقة / غرفة",
-        "english": "area / room"
+        "english": "area / room",
+        "link": "DR-01356"
       }
     ],
     "rule": "The last part decides the article: der Raum → der Gastraum."
@@ -1514,7 +1527,8 @@
         "part": "Fall",
         "article": "der",
         "arabic": "حالة",
-        "english": "case"
+        "english": "case",
+        "link": "DR-01514"
       }
     ],
     "rule": "The last part decides the article: der Fall → der Notfall."
@@ -1527,7 +1541,8 @@
         "base": "Kleid",
         "article": "die",
         "arabic": "ملابس",
-        "english": "clothes (plural of das Kleid)"
+        "english": "clothes (plural of das Kleid)",
+        "link": "DR-01199"
       },
       {
         "part": "Geschäft",
@@ -1882,7 +1897,8 @@
         "part": "Mittag",
         "article": "der",
         "arabic": "الظهر",
-        "english": "midday / noon"
+        "english": "midday / noon",
+        "link": "DR-01632"
       }
     ],
     "rule": "The last part decides the article: der Mittag → der Samstagmittag."
@@ -1894,7 +1910,8 @@
         "part": "Mittag",
         "article": "der",
         "arabic": "الظهر",
-        "english": "midday / noon"
+        "english": "midday / noon",
+        "link": "DR-01632"
       },
       {
         "part": "s",
@@ -1917,13 +1934,15 @@
       {
         "part": "nach",
         "arabic": "بعد",
-        "english": "after"
+        "english": "after",
+        "link": "DR-01208"
       },
       {
         "part": "Mittag",
         "article": "der",
         "arabic": "الظهر",
-        "english": "midday / noon"
+        "english": "midday / noon",
+        "link": "DR-01632"
       }
     ],
     "rule": "The last part decides the article: der Mittag → der Nachmittag."
@@ -2169,7 +2188,8 @@
         "part": "Mittag",
         "article": "der",
         "arabic": "الظهر",
-        "english": "midday / noon"
+        "english": "midday / noon",
+        "link": "DR-01632"
       },
       {
         "part": "Essen",
@@ -2214,7 +2234,8 @@
         "part": "Welt",
         "article": "die",
         "arabic": "عالم",
-        "english": "world"
+        "english": "world",
+        "link": "DR-01601"
       }
     ],
     "rule": "The last part decides the article: die Welt → die Filmwelt."
@@ -2343,7 +2364,8 @@
         "part": "Halte",
         "base": "halten",
         "arabic": "توقف",
-        "english": "stopping (to stop)"
+        "english": "stopping (to stop)",
+        "link": "DR-01160"
       },
       {
         "part": "Stelle",
@@ -2412,7 +2434,8 @@
         "part": "Raum",
         "article": "der",
         "arabic": "منطقة / غرفة",
-        "english": "area / room"
+        "english": "area / room",
+        "link": "DR-01356"
       }
     ],
     "rule": "The last part decides the article: der Raum → der Clubraum."
@@ -2641,7 +2664,8 @@
       {
         "part": "deutsch",
         "arabic": "ألماني",
-        "english": "German"
+        "english": "German",
+        "link": "DR-01585"
       },
       {
         "part": "polnisch",
@@ -2698,13 +2722,15 @@
         "base": "Kleid",
         "article": "die",
         "arabic": "ملابس",
-        "english": "clothes (plural of das Kleid)"
+        "english": "clothes (plural of das Kleid)",
+        "link": "DR-01199"
       },
       {
         "part": "Schrank",
         "article": "der",
         "arabic": "خزانة",
-        "english": "cupboard"
+        "english": "cupboard",
+        "link": "DR-01380"
       }
     ],
     "rule": "The last part decides the article: der Schrank → der Kleiderschrank."
@@ -2723,7 +2749,8 @@
         "part": "Welt",
         "article": "die",
         "arabic": "عالم",
-        "english": "world"
+        "english": "world",
+        "link": "DR-01601"
       }
     ],
     "rule": "The last part decides the article: die Welt → die Wohnwelt."
@@ -3069,7 +3096,8 @@
         "part": "Kletter",
         "base": "klettern",
         "arabic": "تسلق",
-        "english": "climbing (to climb)"
+        "english": "climbing (to climb)",
+        "link": "DR-01554"
       },
       {
         "part": "Kurs",
@@ -3088,7 +3116,8 @@
         "part": "Kletter",
         "base": "klettern",
         "arabic": "تسلق",
-        "english": "climbing (to climb)"
+        "english": "climbing (to climb)",
+        "link": "DR-01554"
       },
       {
         "part": "Club",
@@ -3248,7 +3277,8 @@
         "part": "Fahrt",
         "article": "die",
         "arabic": "رحلة / مشوار",
-        "english": "ride / trip"
+        "english": "ride / trip",
+        "link": "DR-01156"
       }
     ],
     "rule": "The last part decides the article: die Fahrt → die Weiterfahrt."
@@ -3310,7 +3340,8 @@
         "part": "Fahrt",
         "article": "die",
         "arabic": "رحلة / مشوار",
-        "english": "ride / trip"
+        "english": "ride / trip",
+        "link": "DR-01156"
       }
     ],
     "rule": "The last part decides the article: die Fahrt → die Abfahrt."
@@ -3329,7 +3360,8 @@
         "part": "Besichtigung",
         "article": "die",
         "arabic": "زيارة / جولة",
-        "english": "sightseeing / viewing"
+        "english": "sightseeing / viewing",
+        "link": "DR-01502"
       }
     ],
     "rule": "The last part decides the article: die Besichtigung → die Stadtbesichtigung."
@@ -3899,7 +3931,8 @@
       {
         "part": "sechs",
         "arabic": "ستة",
-        "english": "six"
+        "english": "six",
+        "link": "DR-01545"
       },
       {
         "part": "jährig",
@@ -4634,7 +4667,8 @@
       {
         "part": "mit",
         "arabic": "مع",
-        "english": "with / co-"
+        "english": "with / co-",
+        "link": "DR-01223"
       },
       {
         "part": "Bewohner",
@@ -4651,7 +4685,8 @@
       {
         "part": "mit",
         "arabic": "مع",
-        "english": "with / co-"
+        "english": "with / co-",
+        "link": "DR-01223"
       },
       {
         "part": "Bewohnerin",
@@ -4737,7 +4772,8 @@
         "part": "Schrank",
         "article": "der",
         "arabic": "خزانة",
-        "english": "cupboard"
+        "english": "cupboard",
+        "link": "DR-01380"
       }
     ],
     "rule": "The last part decides the article: der Schrank → der Eisschrank."
@@ -4975,7 +5011,8 @@
       {
         "part": "mal",
         "arabic": "مرة",
-        "english": "time(s)"
+        "english": "time(s)",
+        "link": "DR-01402"
       }
     ]
   },
@@ -5184,7 +5221,8 @@
         "part": "Schluss",
         "article": "der",
         "arabic": "نهاية",
-        "english": "end / close"
+        "english": "end / close",
+        "link": "DR-01415"
       },
       {
         "part": "Verkauf",
@@ -5599,7 +5637,8 @@
         "base": "Sache",
         "article": "die",
         "arabic": "شيء / موضوع",
-        "english": "thing / matter"
+        "english": "thing / matter",
+        "link": "DR-01197"
       },
       {
         "part": "Buch",
@@ -5869,7 +5908,8 @@
         "base": "Studium",
         "article": "das",
         "arabic": "دراسة جامعية",
-        "english": "studies"
+        "english": "studies",
+        "link": "DR-01330"
       },
       {
         "part": "Reise",
@@ -5926,7 +5966,8 @@
         "part": "Welt",
         "article": "die",
         "arabic": "عالم",
-        "english": "world"
+        "english": "world",
+        "link": "DR-01601"
       },
       {
         "part": "weit",
@@ -6290,7 +6331,8 @@
         "part": "Liege",
         "base": "liegen",
         "arabic": "استلقاء",
-        "english": "lying (to lie)"
+        "english": "lying (to lie)",
+        "link": "DR-01263"
       },
       {
         "part": "Wiese",
@@ -6300,5 +6342,3144 @@
       }
     ],
     "rule": "The last part decides the article: die Wiese → die Liegewiese."
+  },
+  "DR-01110": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Treff",
+        "base": "treffen",
+        "arabic": "لقاء",
+        "english": "meeting (treffen = to meet)",
+        "link": "DR-00250"
+      },
+      {
+        "part": "Punkt",
+        "article": "der",
+        "arabic": "نقطة",
+        "english": "point"
+      }
+    ],
+    "rule": "The last part decides the article: der Punkt → der Treffpunkt."
+  },
+  "DR-01111": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Dom",
+        "article": "der",
+        "arabic": "كاتدرائية",
+        "english": "cathedral",
+        "link": "DR-01060"
+      },
+      {
+        "part": "Platz",
+        "article": "der",
+        "arabic": "ميدان / مكان",
+        "english": "square / place",
+        "link": "DR-00476"
+      }
+    ],
+    "rule": "The last part decides the article: der Platz → der Domplatz."
+  },
+  "DR-01113": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Handy",
+        "article": "das",
+        "arabic": "هاتف محمول",
+        "english": "mobile phone",
+        "link": "DR-00865"
+      },
+      {
+        "part": "Nummer",
+        "article": "die",
+        "arabic": "رقم",
+        "english": "number"
+      }
+    ],
+    "rule": "The last part decides the article: die Nummer → die Handynummer."
+  },
+  "DR-01125": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Stadt",
+        "article": "die",
+        "arabic": "مدينة",
+        "english": "town / city",
+        "link": "DR-00059"
+      },
+      {
+        "part": "Bibliothek",
+        "article": "die",
+        "arabic": "مكتبة",
+        "english": "library",
+        "link": "DR-01218"
+      }
+    ],
+    "rule": "The last part decides the article: die Bibliothek → die Stadtbibliothek."
+  },
+  "DR-01132": {
+    "kind": "verb",
+    "parts": [
+      {
+        "part": "zusammen",
+        "type": "prefix",
+        "arabic": "معًا",
+        "english": "together",
+        "note": "separable prefix"
+      },
+      {
+        "part": "wohnen",
+        "arabic": "يسكن",
+        "english": "to live / reside",
+        "link": "DR-00380"
+      }
+    ],
+    "separable": true
+  },
+  "DR-01141": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Theater",
+        "article": "das",
+        "arabic": "مسرح",
+        "english": "theater",
+        "link": "DR-00494"
+      },
+      {
+        "part": "Karte",
+        "article": "die",
+        "arabic": "تذكرة / بطاقة",
+        "english": "ticket / card",
+        "link": "DR-00862"
+      }
+    ],
+    "rule": "The last part decides the article: die Karte → die Theaterkarte."
+  },
+  "DR-01142": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Service",
+        "article": "der",
+        "arabic": "خدمة",
+        "english": "service",
+        "link": "DR-00319"
+      },
+      {
+        "part": "Leistung",
+        "article": "die",
+        "arabic": "خدمة / أداء",
+        "english": "service / performance"
+      }
+    ],
+    "rule": "The last part decides the article: die Leistung → die Serviceleistung."
+  },
+  "DR-01144": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Hotel",
+        "article": "das",
+        "arabic": "فندق",
+        "english": "hotel",
+        "link": "DR-00060"
+      },
+      {
+        "part": "Reservierung",
+        "article": "die",
+        "arabic": "حجز",
+        "english": "reservation",
+        "link": "DR-01152"
+      }
+    ],
+    "rule": "The last part decides the article: die Reservierung → die Hotelreservierung."
+  },
+  "DR-01146": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Flug",
+        "article": "der",
+        "arabic": "رحلة طيران",
+        "english": "flight",
+        "link": "DR-00309"
+      },
+      {
+        "part": "Platz",
+        "article": "der",
+        "arabic": "ميدان / مكان",
+        "english": "square / place",
+        "link": "DR-00476"
+      }
+    ],
+    "rule": "The last part decides the article: der Platz → der Flugplatz."
+  },
+  "DR-01147": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Ticket",
+        "article": "das",
+        "arabic": "تذكرة",
+        "english": "ticket",
+        "link": "DR-00442"
+      },
+      {
+        "part": "Service",
+        "article": "der",
+        "arabic": "خدمة",
+        "english": "service",
+        "link": "DR-00319"
+      }
+    ],
+    "rule": "The last part decides the article: der Service → der Ticketservice."
+  },
+  "DR-01149": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Stadt",
+        "article": "die",
+        "arabic": "مدينة",
+        "english": "town / city",
+        "link": "DR-00059"
+      },
+      {
+        "part": "Rund",
+        "base": "rund",
+        "arabic": "جولة / دائري",
+        "english": "round / tour"
+      },
+      {
+        "part": "Fahrt",
+        "article": "die",
+        "arabic": "رحلة / مشوار",
+        "english": "ride / trip",
+        "link": "DR-01156"
+      }
+    ],
+    "rule": "The last part decides the article: die Fahrt → die Stadtrundfahrt."
+  },
+  "DR-01151": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Tourismus",
+        "article": "der",
+        "arabic": "السياحة",
+        "english": "tourism",
+        "link": "DR-01150"
+      },
+      {
+        "part": "Info",
+        "article": "die",
+        "arabic": "معلومة",
+        "english": "information",
+        "link": "DR-00621"
+      },
+      {
+        "part": "Dienst",
+        "article": "der",
+        "arabic": "خدمة",
+        "english": "service / duty"
+      }
+    ],
+    "rule": "The last part decides the article: der Dienst → der Tourismus-Info-Dienst."
+  },
+  "DR-01153": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "über",
+        "arabic": "فوق / كل",
+        "english": "over / all over",
+        "link": "DR-01268"
+      },
+      {
+        "part": "regional",
+        "arabic": "إقليمي",
+        "english": "regional",
+        "link": "DR-00279"
+      }
+    ]
+  },
+  "DR-01154": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Bus",
+        "article": "der",
+        "arabic": "حافلة",
+        "english": "bus",
+        "link": "DR-00313"
+      },
+      {
+        "part": "Fahrt",
+        "article": "die",
+        "arabic": "رحلة / مشوار",
+        "english": "ride / trip",
+        "link": "DR-01156"
+      }
+    ],
+    "rule": "The last part decides the article: die Fahrt → die Busfahrt."
+  },
+  "DR-01155": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Sonder",
+        "arabic": "خاص",
+        "english": "special"
+      },
+      {
+        "part": "Tarif",
+        "article": "der",
+        "arabic": "تعريفة / سعر",
+        "english": "rate / fare"
+      }
+    ],
+    "rule": "The last part decides the article: der Tarif → der Sondertarif."
+  },
+  "DR-01157": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Theater",
+        "article": "das",
+        "arabic": "مسرح",
+        "english": "theater",
+        "link": "DR-00494"
+      },
+      {
+        "part": "Festival",
+        "article": "das",
+        "arabic": "مهرجان",
+        "english": "festival"
+      }
+    ],
+    "rule": "The last part decides the article: das Festival → das Theaterfestival."
+  },
+  "DR-01164": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Regen",
+        "article": "der",
+        "arabic": "مطر",
+        "english": "rain",
+        "link": "DR-00454"
+      },
+      {
+        "part": "Bogen",
+        "article": "der",
+        "arabic": "قوس",
+        "english": "arch / bow"
+      }
+    ],
+    "rule": "The last part decides the article: der Bogen → der Regenbogen."
+  },
+  "DR-01165": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Regen",
+        "article": "der",
+        "arabic": "مطر",
+        "english": "rain",
+        "link": "DR-00454"
+      },
+      {
+        "part": "Macher",
+        "article": "der",
+        "arabic": "صانع",
+        "english": "maker"
+      }
+    ],
+    "rule": "The last part decides the article: der Macher → der Regenmacher."
+  },
+  "DR-01166": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Zeitung",
+        "article": "die",
+        "arabic": "جريدة",
+        "english": "newspaper",
+        "link": "DR-00784"
+      },
+      {
+        "part": "s",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Dienst",
+        "article": "der",
+        "arabic": "خدمة",
+        "english": "service / duty"
+      }
+    ],
+    "rule": "The last part decides the article: der Dienst → der Zeitungsdienst."
+  },
+  "DR-01167": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Straße",
+        "article": "die",
+        "arabic": "شارع",
+        "english": "street",
+        "link": "DR-00644"
+      },
+      {
+        "part": "n",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Service",
+        "article": "der",
+        "arabic": "خدمة",
+        "english": "service",
+        "link": "DR-00319"
+      }
+    ],
+    "rule": "The last part decides the article: der Service → der Straßenservice."
+  },
+  "DR-01168": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Stadt",
+        "article": "die",
+        "arabic": "مدينة",
+        "english": "town / city",
+        "link": "DR-00059"
+      },
+      {
+        "part": "Plan",
+        "article": "der",
+        "arabic": "خريطة / خطة",
+        "english": "map / plan",
+        "link": "DR-00257"
+      }
+    ],
+    "rule": "The last part decides the article: der Plan → der Stadtplan."
+  },
+  "DR-01172": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Jugend",
+        "article": "die",
+        "arabic": "شباب",
+        "english": "youth"
+      },
+      {
+        "part": "Herberge",
+        "article": "die",
+        "arabic": "نُزُل",
+        "english": "hostel / inn"
+      }
+    ],
+    "rule": "The last part decides the article: die Herberge → die Jugendherberge."
+  },
+  "DR-01178": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Hals",
+        "article": "der",
+        "arabic": "عنق / حلق",
+        "english": "neck / throat",
+        "link": "DR-01174"
+      },
+      {
+        "part": "Krankheit",
+        "article": "die",
+        "arabic": "مرض",
+        "english": "illness",
+        "link": "DR-01177"
+      }
+    ],
+    "rule": "The last part decides the article: die Krankheit → die Halskrankheit."
+  },
+  "DR-01179": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Nase",
+        "article": "die",
+        "arabic": "أنف",
+        "english": "nose",
+        "link": "DR-01175"
+      },
+      {
+        "part": "n",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Krankheit",
+        "article": "die",
+        "arabic": "مرض",
+        "english": "illness",
+        "link": "DR-01177"
+      }
+    ],
+    "rule": "The last part decides the article: die Krankheit → die Nasenkrankheit."
+  },
+  "DR-01180": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Ohr",
+        "article": "das",
+        "arabic": "أذن",
+        "english": "ear",
+        "link": "DR-01176"
+      },
+      {
+        "part": "en",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Krankheit",
+        "article": "die",
+        "arabic": "مرض",
+        "english": "illness",
+        "link": "DR-01177"
+      }
+    ],
+    "rule": "The last part decides the article: die Krankheit → die Ohrenkrankheit."
+  },
+  "DR-01181": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Mittwoch",
+        "article": "der",
+        "arabic": "الأربعاء",
+        "english": "Wednesday",
+        "link": "DR-00633"
+      },
+      {
+        "part": "Nachmittag",
+        "article": "der",
+        "arabic": "بعد الظهر",
+        "english": "afternoon",
+        "link": "DR-00413"
+      }
+    ],
+    "rule": "The last part decides the article: der Nachmittag → der Mittwochnachmittag."
+  },
+  "DR-01183": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Eltern",
+        "article": "die",
+        "arabic": "الوالدان",
+        "english": "parents",
+        "link": "DR-00217"
+      },
+      {
+        "part": "Abend",
+        "article": "der",
+        "arabic": "مساء",
+        "english": "evening",
+        "link": "DR-00566"
+      }
+    ],
+    "rule": "The last part decides the article: der Abend → der Elternabend."
+  },
+  "DR-01191": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Schul",
+        "base": "Schule",
+        "article": "die",
+        "arabic": "مدرسة",
+        "english": "school",
+        "link": "DR-00240"
+      },
+      {
+        "part": "Fest",
+        "article": "das",
+        "arabic": "احتفال",
+        "english": "celebration",
+        "link": "DR-00360"
+      }
+    ],
+    "rule": "The last part decides the article: das Fest → das Schulfest."
+  },
+  "DR-01192": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Verkauf",
+        "article": "der",
+        "arabic": "بيع",
+        "english": "sale",
+        "link": "DR-00555"
+      },
+      {
+        "part": "s",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Markt",
+        "article": "der",
+        "arabic": "سوق",
+        "english": "market",
+        "link": "DR-00272"
+      }
+    ],
+    "rule": "The last part decides the article: der Markt → der Verkaufsmarkt."
+  },
+  "DR-01196": {
+    "kind": "verb",
+    "parts": [
+      {
+        "part": "ein",
+        "type": "prefix",
+        "arabic": "إلى الداخل",
+        "english": "in / into",
+        "note": "separable prefix"
+      },
+      {
+        "part": "richten",
+        "arabic": "يرتّب / يجهّز",
+        "english": "to arrange / set up"
+      }
+    ],
+    "separable": true
+  },
+  "DR-01202": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Musik",
+        "article": "die",
+        "arabic": "موسيقى",
+        "english": "music",
+        "link": "DR-00401"
+      },
+      {
+        "part": "Festival",
+        "article": "das",
+        "arabic": "مهرجان",
+        "english": "festival"
+      }
+    ],
+    "rule": "The last part decides the article: das Festival → das Musikfestival."
+  },
+  "DR-01205": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Bus",
+        "article": "der",
+        "arabic": "حافلة",
+        "english": "bus",
+        "link": "DR-00313"
+      },
+      {
+        "part": "Verkehr",
+        "article": "der",
+        "arabic": "حركة المرور / النقل",
+        "english": "traffic / transport",
+        "link": "DR-00833"
+      }
+    ],
+    "rule": "The last part decides the article: der Verkehr → der Busverkehr."
+  },
+  "DR-01209": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Samstag",
+        "article": "der",
+        "arabic": "السبت",
+        "english": "Saturday",
+        "link": "DR-00016"
+      },
+      {
+        "part": "Nacht",
+        "article": "die",
+        "arabic": "ليلة",
+        "english": "night",
+        "link": "DR-00981"
+      }
+    ],
+    "rule": "The last part decides the article: die Nacht → die Samstagnacht."
+  },
+  "DR-01217": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Telefon",
+        "article": "das",
+        "arabic": "هاتف",
+        "english": "telephone",
+        "link": "DR-00234"
+      },
+      {
+        "part": "Service",
+        "article": "der",
+        "arabic": "خدمة",
+        "english": "service",
+        "link": "DR-00319"
+      }
+    ],
+    "rule": "The last part decides the article: der Service → der Telefonservice."
+  },
+  "DR-01245": {
+    "kind": "verb",
+    "parts": [
+      {
+        "part": "er",
+        "type": "prefix",
+        "arabic": "بادئة غير منفصلة",
+        "english": "inseparable prefix (here: reaching a result)",
+        "note": "inseparable prefix"
+      },
+      {
+        "part": "klären",
+        "arabic": "يوضّح",
+        "english": "to clarify"
+      }
+    ],
+    "separable": false
+  },
+  "DR-01253": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "groß",
+        "arabic": "كبير",
+        "english": "big / grand",
+        "link": "DR-00280"
+      },
+      {
+        "part": "Eltern",
+        "article": "die",
+        "arabic": "الوالدان",
+        "english": "parents",
+        "link": "DR-00217"
+      }
+    ],
+    "rule": "The last part decides the article: die Eltern → die Großeltern."
+  },
+  "DR-01265": {
+    "kind": "verb",
+    "parts": [
+      {
+        "part": "er",
+        "type": "prefix",
+        "arabic": "بادئة غير منفصلة",
+        "english": "inseparable prefix (here: reaching a result)",
+        "note": "inseparable prefix"
+      },
+      {
+        "part": "warten",
+        "arabic": "ينتظر",
+        "english": "to wait"
+      }
+    ],
+    "separable": false
+  },
+  "DR-01266": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Wetter",
+        "article": "das",
+        "arabic": "الطقس",
+        "english": "weather",
+        "link": "DR-01073"
+      },
+      {
+        "part": "Änderung",
+        "article": "die",
+        "arabic": "تغيير",
+        "english": "change"
+      }
+    ],
+    "rule": "The last part decides the article: die Änderung → die Wetteränderung."
+  },
+  "DR-01272": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Elektro",
+        "arabic": "كهربائي",
+        "english": "electric"
+      },
+      {
+        "part": "Grill",
+        "article": "der",
+        "arabic": "شوّاية",
+        "english": "grill"
+      }
+    ],
+    "rule": "The last part decides the article: der Grill → der Elektrogrill."
+  },
+  "DR-01273": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Sommer",
+        "article": "der",
+        "arabic": "الصيف",
+        "english": "summer",
+        "link": "DR-00080"
+      },
+      {
+        "part": "Party",
+        "article": "die",
+        "arabic": "حفلة",
+        "english": "party",
+        "link": "DR-00397"
+      }
+    ],
+    "rule": "The last part decides the article: die Party → die Sommerparty."
+  },
+  "DR-01274": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Party",
+        "article": "die",
+        "arabic": "حفلة",
+        "english": "party",
+        "link": "DR-00397"
+      },
+      {
+        "part": "Service",
+        "article": "der",
+        "arabic": "خدمة",
+        "english": "service",
+        "link": "DR-00319"
+      }
+    ],
+    "rule": "The last part decides the article: der Service → der Partyservice."
+  },
+  "DR-01275": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Secondhand",
+        "arabic": "مستعمل",
+        "english": "second-hand"
+      },
+      {
+        "part": "Möbel",
+        "article": "die",
+        "arabic": "أثاث",
+        "english": "furniture",
+        "link": "DR-00556"
+      }
+    ],
+    "rule": "The last part decides the article: die Möbel → die Secondhand-Möbel."
+  },
+  "DR-01279": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Show",
+        "article": "die",
+        "arabic": "عرض",
+        "english": "show"
+      },
+      {
+        "part": "Halle",
+        "article": "die",
+        "arabic": "قاعة",
+        "english": "hall"
+      }
+    ],
+    "rule": "The last part decides the article: die Halle → die Showhalle."
+  },
+  "DR-01281": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Kaffee",
+        "article": "der",
+        "arabic": "قهوة",
+        "english": "coffee",
+        "link": "DR-00005"
+      },
+      {
+        "part": "Haus",
+        "article": "das",
+        "arabic": "منزل",
+        "english": "house",
+        "link": "DR-00561"
+      }
+    ],
+    "rule": "The last part decides the article: das Haus → das Kaffeehaus."
+  },
+  "DR-01282": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Piano",
+        "article": "das",
+        "arabic": "بيانو",
+        "english": "piano"
+      },
+      {
+        "part": "Bar",
+        "article": "die",
+        "arabic": "بار / مكان تقديم المشروبات",
+        "english": "bar",
+        "link": "DR-00541"
+      }
+    ],
+    "rule": "The last part decides the article: die Bar → die Piano-Bar."
+  },
+  "DR-01286": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Kaffee",
+        "article": "der",
+        "arabic": "قهوة",
+        "english": "coffee",
+        "link": "DR-00005"
+      },
+      {
+        "part": "Sorte",
+        "article": "die",
+        "arabic": "نوع / صنف",
+        "english": "type / variety"
+      }
+    ],
+    "rule": "The last part decides the article: die Sorte → die Kaffeesorte."
+  },
+  "DR-01290": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Mozart",
+        "arabic": "موتسارت",
+        "english": "Mozart"
+      },
+      {
+        "part": "Torte",
+        "article": "die",
+        "arabic": "تورتة",
+        "english": "cake / gateau"
+      }
+    ],
+    "rule": "The last part decides the article: die Torte → die Mozarttorte."
+  },
+  "DR-01291": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Mittag",
+        "article": "der",
+        "arabic": "الظهر",
+        "english": "midday / noon",
+        "link": "DR-01632"
+      },
+      {
+        "part": "s",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Karte",
+        "article": "die",
+        "arabic": "قائمة الطعام",
+        "english": "menu",
+        "link": "DR-00862"
+      }
+    ],
+    "rule": "The last part decides the article: die Karte → die Mittagskarte."
+  },
+  "DR-01292": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Stadt",
+        "article": "die",
+        "arabic": "مدينة",
+        "english": "town / city",
+        "link": "DR-00059"
+      },
+      {
+        "part": "Zentrum",
+        "article": "das",
+        "arabic": "وسط المدينة / مركز",
+        "english": "center / city center",
+        "link": "DR-00425"
+      }
+    ],
+    "rule": "The last part decides the article: das Zentrum → das Stadtzentrum."
+  },
+  "DR-01293": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Wohn",
+        "base": "wohnen",
+        "arabic": "سكن",
+        "english": "living (to live)",
+        "link": "DR-00380"
+      },
+      {
+        "part": "Gemeinschaft",
+        "article": "die",
+        "arabic": "مجتمع / شراكة",
+        "english": "community"
+      }
+    ],
+    "rule": "The last part decides the article: die Gemeinschaft → die Wohngemeinschaft."
+  },
+  "DR-01298": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Wetter",
+        "article": "das",
+        "arabic": "الطقس",
+        "english": "weather",
+        "link": "DR-01073"
+      },
+      {
+        "part": "Bericht",
+        "article": "der",
+        "arabic": "تقرير",
+        "english": "report"
+      }
+    ],
+    "rule": "The last part decides the article: der Bericht → der Wetterbericht."
+  },
+  "DR-01308": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Koch",
+        "base": "kochen",
+        "arabic": "طبخ",
+        "english": "cooking (to cook)",
+        "link": "DR-00023"
+      },
+      {
+        "part": "Erlebnis",
+        "article": "das",
+        "arabic": "تجربة",
+        "english": "experience"
+      }
+    ],
+    "rule": "The last part decides the article: das Erlebnis → das Kocherlebnis."
+  },
+  "DR-01316": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Montag",
+        "article": "der",
+        "arabic": "الاثنين",
+        "english": "Monday",
+        "link": "DR-00345"
+      },
+      {
+        "part": "Mittag",
+        "article": "der",
+        "arabic": "الظهر",
+        "english": "midday / noon",
+        "link": "DR-01632"
+      }
+    ],
+    "rule": "The last part decides the article: der Mittag → der Montagmittag."
+  },
+  "DR-01318": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "um",
+        "arabic": "تغيير / حول",
+        "english": "re- / around",
+        "link": "DR-01222"
+      },
+      {
+        "part": "Bau",
+        "article": "der",
+        "arabic": "بناء / مبنى",
+        "english": "building / construction"
+      }
+    ],
+    "rule": "The last part decides the article: der Bau → der Umbau."
+  },
+  "DR-01323": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Freitag",
+        "article": "der",
+        "arabic": "الجمعة",
+        "english": "Friday",
+        "link": "DR-00333"
+      },
+      {
+        "part": "Abend",
+        "article": "der",
+        "arabic": "مساء",
+        "english": "evening",
+        "link": "DR-00566"
+      }
+    ],
+    "rule": "The last part decides the article: der Abend → der Freitagabend."
+  },
+  "DR-01333": {
+    "kind": "verb",
+    "parts": [
+      {
+        "part": "auf",
+        "type": "prefix",
+        "arabic": "فوق / إلى أعلى",
+        "english": "up / on",
+        "note": "separable prefix"
+      },
+      {
+        "part": "stehen",
+        "arabic": "يقف",
+        "english": "to stand"
+      }
+    ],
+    "separable": true
+  },
+  "DR-01335": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Süd",
+        "arabic": "جنوب",
+        "english": "south"
+      },
+      {
+        "part": "Deutschland",
+        "arabic": "ألمانيا",
+        "english": "Germany",
+        "link": "DR-01488"
+      }
+    ]
+  },
+  "DR-01337": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Traum",
+        "article": "der",
+        "arabic": "حلم",
+        "english": "dream"
+      },
+      {
+        "part": "Auto",
+        "article": "das",
+        "arabic": "سيارة",
+        "english": "car",
+        "link": "DR-00096"
+      }
+    ],
+    "rule": "The last part decides the article: das Auto → das Traumauto."
+  },
+  "DR-01338": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Probe",
+        "article": "die",
+        "arabic": "تجربة",
+        "english": "trial / test"
+      },
+      {
+        "part": "Fahrt",
+        "article": "die",
+        "arabic": "رحلة / مشوار",
+        "english": "ride / trip",
+        "link": "DR-01156"
+      }
+    ],
+    "rule": "The last part decides the article: die Fahrt → die Probefahrt."
+  },
+  "DR-01343": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Morgen",
+        "article": "der",
+        "arabic": "صباح",
+        "english": "morning",
+        "link": "DR-00195"
+      },
+      {
+        "part": "Sport",
+        "article": "der",
+        "arabic": "رياضة",
+        "english": "sport",
+        "link": "DR-00242"
+      }
+    ],
+    "rule": "The last part decides the article: der Sport → der Morgensport."
+  },
+  "DR-01344": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Tisch",
+        "article": "der",
+        "arabic": "طاولة",
+        "english": "table",
+        "link": "DR-00649"
+      },
+      {
+        "part": "Tennis",
+        "article": "das",
+        "arabic": "تنس",
+        "english": "tennis"
+      }
+    ],
+    "rule": "The last part decides the article: das Tennis → das Tischtennis."
+  },
+  "DR-01346": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Stadt",
+        "article": "die",
+        "arabic": "مدينة",
+        "english": "town / city",
+        "link": "DR-00059"
+      },
+      {
+        "part": "Park",
+        "article": "der",
+        "arabic": "حديقة عامة",
+        "english": "park",
+        "link": "DR-00256"
+      }
+    ],
+    "rule": "The last part decides the article: der Park → der Stadtpark."
+  },
+  "DR-01348": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Ping-Pong",
+        "article": "das",
+        "arabic": "تنس الطاولة",
+        "english": "ping-pong"
+      },
+      {
+        "part": "Spieler",
+        "article": "der",
+        "arabic": "لاعب",
+        "english": "player",
+        "link": "DR-01081"
+      }
+    ],
+    "rule": "The last part decides the article: der Spieler → der Ping-Pong-Spieler."
+  },
+  "DR-01349": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Ping-Pong",
+        "article": "das",
+        "arabic": "تنس الطاولة",
+        "english": "ping-pong"
+      },
+      {
+        "part": "Spielerin",
+        "article": "die",
+        "arabic": "لاعبة",
+        "english": "player (female)"
+      }
+    ],
+    "rule": "The last part decides the article: die Spielerin → die Ping-Pong-Spielerin."
+  },
+  "DR-01357": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Kind",
+        "article": "das",
+        "arabic": "طفل",
+        "english": "child",
+        "link": "DR-00232"
+      },
+      {
+        "part": "er",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Betreuung",
+        "article": "die",
+        "arabic": "رعاية",
+        "english": "care"
+      }
+    ],
+    "rule": "The last part decides the article: die Betreuung → die Kinderbetreuung."
+  },
+  "DR-01358": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Kind",
+        "article": "das",
+        "arabic": "طفل",
+        "english": "child",
+        "link": "DR-00232"
+      },
+      {
+        "part": "er",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Garten",
+        "article": "der",
+        "arabic": "حديقة",
+        "english": "garden",
+        "link": "DR-00410"
+      }
+    ],
+    "rule": "The last part decides the article: der Garten → der Kindergarten."
+  },
+  "DR-01359": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Freizeit",
+        "article": "die",
+        "arabic": "وقت الفراغ",
+        "english": "free time"
+      },
+      {
+        "part": "Partner",
+        "article": "der",
+        "arabic": "شريك",
+        "english": "partner",
+        "link": "DR-00594"
+      }
+    ],
+    "rule": "The last part decides the article: der Partner → der Freizeitpartner."
+  },
+  "DR-01362": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Sonntag",
+        "article": "der",
+        "arabic": "الأحد",
+        "english": "Sunday",
+        "link": "DR-00156"
+      },
+      {
+        "part": "Nachmittag",
+        "article": "der",
+        "arabic": "بعد الظهر",
+        "english": "afternoon",
+        "link": "DR-00413"
+      }
+    ],
+    "rule": "The last part decides the article: der Nachmittag → der Sonntagnachmittag."
+  },
+  "DR-01363": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Literatur",
+        "article": "die",
+        "arabic": "الأدب",
+        "english": "literature",
+        "link": "DR-01361"
+      },
+      {
+        "part": "Café",
+        "article": "das",
+        "arabic": "مقهى",
+        "english": "café",
+        "link": "DR-00258"
+      }
+    ],
+    "rule": "The last part decides the article: das Café → das Literaturcafé."
+  },
+  "DR-01364": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Liebling",
+        "article": "der",
+        "arabic": "المفضّل / الحبيب",
+        "english": "favourite / darling"
+      },
+      {
+        "part": "s",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Buch",
+        "article": "das",
+        "arabic": "كتاب",
+        "english": "book",
+        "link": "DR-00512"
+      }
+    ],
+    "rule": "The last part decides the article: das Buch → das Lieblingsbuch."
+  },
+  "DR-01366": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "ein",
+        "arabic": "واحد",
+        "english": "one"
+      },
+      {
+        "part": "mal",
+        "arabic": "مرة",
+        "english": "time(s)",
+        "link": "DR-01402"
+      }
+    ]
+  },
+  "DR-01368": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Donnerstag",
+        "article": "der",
+        "arabic": "الخميس",
+        "english": "Thursday",
+        "link": "DR-00462"
+      },
+      {
+        "part": "Abend",
+        "article": "der",
+        "arabic": "مساء",
+        "english": "evening",
+        "link": "DR-00566"
+      }
+    ],
+    "rule": "The last part decides the article: der Abend → der Donnerstagabend."
+  },
+  "DR-01369": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Theater",
+        "article": "das",
+        "arabic": "مسرح",
+        "english": "theater",
+        "link": "DR-00494"
+      },
+      {
+        "part": "Fan",
+        "article": "der",
+        "arabic": "معجب / مشجع",
+        "english": "fan"
+      }
+    ],
+    "rule": "The last part decides the article: der Fan → der Theater-Fan."
+  },
+  "DR-01370": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Theater",
+        "article": "das",
+        "arabic": "مسرح",
+        "english": "theater",
+        "link": "DR-00494"
+      },
+      {
+        "part": "Interessierte",
+        "article": "der / die",
+        "arabic": "شخص مهتم / الأشخاص المهتمون",
+        "english": "interested person / interested people",
+        "link": "DR-01200"
+      }
+    ],
+    "rule": "The last part decides the article: der / die Interessierte → der / die Theaterinteressierte."
+  },
+  "DR-01371": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Garten",
+        "article": "der",
+        "arabic": "حديقة",
+        "english": "garden",
+        "link": "DR-00410"
+      },
+      {
+        "part": "Stuhl",
+        "article": "der",
+        "arabic": "كرسي",
+        "english": "chair"
+      }
+    ],
+    "rule": "The last part decides the article: der Stuhl → der Gartenstuhl."
+  },
+  "DR-01373": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Garten",
+        "article": "der",
+        "arabic": "حديقة",
+        "english": "garden",
+        "link": "DR-00410"
+      },
+      {
+        "part": "Möbel",
+        "article": "die",
+        "arabic": "أثاث",
+        "english": "furniture",
+        "link": "DR-00556"
+      }
+    ],
+    "rule": "The last part decides the article: die Möbel → die Gartenmöbel."
+  },
+  "DR-01374": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Garten",
+        "article": "der",
+        "arabic": "حديقة",
+        "english": "garden",
+        "link": "DR-00410"
+      },
+      {
+        "part": "Tisch",
+        "article": "der",
+        "arabic": "طاولة",
+        "english": "table",
+        "link": "DR-00649"
+      }
+    ],
+    "rule": "The last part decides the article: der Tisch → der Gartentisch."
+  },
+  "DR-01375": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Hollywood",
+        "arabic": "هوليوود",
+        "english": "Hollywood"
+      },
+      {
+        "part": "Schaukel",
+        "article": "die",
+        "arabic": "أرجوحة",
+        "english": "swing"
+      }
+    ],
+    "rule": "The last part decides the article: die Schaukel → die Hollywoodschaukel."
+  },
+  "DR-01376": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Preis",
+        "article": "der",
+        "arabic": "سعر",
+        "english": "price",
+        "link": "DR-00117"
+      },
+      {
+        "part": "Nachlass",
+        "article": "der",
+        "arabic": "تخفيض",
+        "english": "reduction"
+      }
+    ],
+    "rule": "The last part decides the article: der Nachlass → der Preisnachlass."
+  },
+  "DR-01384": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Mittag",
+        "article": "der",
+        "arabic": "الظهر",
+        "english": "midday / noon",
+        "link": "DR-01632"
+      },
+      {
+        "part": "s",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Menü",
+        "article": "das",
+        "arabic": "وجبة من عدة أطباق / قائمة",
+        "english": "set meal / menu",
+        "link": "DR-01385"
+      }
+    ],
+    "rule": "The last part decides the article: das Menü → das Mittagsmenü."
+  },
+  "DR-01388": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Straße",
+        "article": "die",
+        "arabic": "شارع",
+        "english": "street",
+        "link": "DR-00644"
+      },
+      {
+        "part": "n",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Bahn",
+        "article": "die",
+        "arabic": "قطار / سكة حديد",
+        "english": "railway / train",
+        "link": "DR-00314"
+      }
+    ],
+    "rule": "The last part decides the article: die Bahn → die Straßenbahn."
+  },
+  "DR-01389": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Fahr",
+        "base": "fahren",
+        "arabic": "قيادة / سفر",
+        "english": "driving (to drive / travel)",
+        "link": "DR-00174"
+      },
+      {
+        "part": "Gast",
+        "article": "der",
+        "arabic": "ضيف",
+        "english": "guest",
+        "link": "DR-00407"
+      }
+    ],
+    "rule": "The last part decides the article: der Gast → der Fahrgast."
+  },
+  "DR-01390": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Straßenbahn",
+        "article": "die",
+        "arabic": "ترام",
+        "english": "tram",
+        "link": "DR-01388"
+      },
+      {
+        "part": "Linie",
+        "article": "die",
+        "arabic": "خط مواصلات",
+        "english": "line / route",
+        "link": "DR-00638"
+      }
+    ],
+    "rule": "The last part decides the article: die Linie → die Straßenbahnlinie."
+  },
+  "DR-01392": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Rathaus",
+        "article": "das",
+        "arabic": "مبنى البلدية",
+        "english": "town hall"
+      },
+      {
+        "part": "Platz",
+        "article": "der",
+        "arabic": "ميدان / مكان",
+        "english": "square / place",
+        "link": "DR-00476"
+      }
+    ],
+    "rule": "The last part decides the article: der Platz → der Rathausplatz."
+  },
+  "DR-01393": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Bus",
+        "article": "der",
+        "arabic": "حافلة",
+        "english": "bus",
+        "link": "DR-00313"
+      },
+      {
+        "part": "Linie",
+        "article": "die",
+        "arabic": "خط مواصلات",
+        "english": "line / route",
+        "link": "DR-00638"
+      }
+    ],
+    "rule": "The last part decides the article: die Linie → die Buslinie."
+  },
+  "DR-01396": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "allgemein",
+        "arabic": "عام",
+        "english": "general",
+        "link": "DR-00834"
+      },
+      {
+        "part": "Medizin",
+        "article": "die",
+        "arabic": "طب",
+        "english": "medicine"
+      }
+    ],
+    "rule": "The last part decides the article: die Medizin → die Allgemeinmedizin."
+  },
+  "DR-01397": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "vor",
+        "arabic": "قبل",
+        "english": "before"
+      },
+      {
+        "part": "Anmeldung",
+        "article": "die",
+        "arabic": "تسجيل",
+        "english": "registration",
+        "link": "DR-00711"
+      }
+    ],
+    "rule": "The last part decides the article: die Anmeldung → die Voranmeldung."
+  },
+  "DR-01410": {
+    "kind": "verb",
+    "parts": [
+      {
+        "part": "ab",
+        "type": "prefix",
+        "arabic": "بعيدًا / من",
+        "english": "off / away",
+        "note": "separable prefix"
+      },
+      {
+        "part": "sagen",
+        "arabic": "يقول",
+        "english": "to say",
+        "link": "DR-00219"
+      }
+    ],
+    "separable": true
+  },
+  "DR-01412": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "an",
+        "arabic": "إلى / وصول",
+        "english": "to / arriving"
+      },
+      {
+        "part": "Ruf",
+        "article": "der",
+        "arabic": "نداء",
+        "english": "call"
+      }
+    ],
+    "rule": "The last part decides the article: der Ruf → der Anruf."
+  },
+  "DR-01423": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Geschäft",
+        "article": "das",
+        "arabic": "متجر / محل",
+        "english": "shop / store",
+        "link": "DR-00645"
+      },
+      {
+        "part": "s",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Führerin",
+        "article": "die",
+        "arabic": "مديرة / قائدة",
+        "english": "leader / manager (female)"
+      }
+    ],
+    "rule": "The last part decides the article: die Führerin → die Geschäftsführerin."
+  },
+  "DR-01431": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "PC",
+        "article": "der",
+        "arabic": "كمبيوتر",
+        "english": "PC / computer",
+        "link": "DR-00292"
+      },
+      {
+        "part": "Kenntnisse",
+        "base": "Kenntnis",
+        "article": "die",
+        "arabic": "معارف / مهارات",
+        "english": "knowledge / skills (plural)"
+      }
+    ],
+    "rule": "The last part decides the article: die Kenntnisse → die PC-Kenntnisse."
+  },
+  "DR-01432": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "PKW",
+        "base": "Pkw",
+        "article": "der",
+        "arabic": "سيارة ركوب",
+        "english": "passenger car",
+        "link": "DR-01433"
+      },
+      {
+        "part": "Führerschein",
+        "article": "der",
+        "arabic": "رخصة قيادة",
+        "english": "driving licence",
+        "link": "DR-00419"
+      }
+    ],
+    "rule": "The last part decides the article: der Führerschein → der PKW-Führerschein."
+  },
+  "DR-01434": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Zeit",
+        "article": "die",
+        "arabic": "وقت",
+        "english": "time",
+        "link": "DR-00041"
+      },
+      {
+        "part": "Arbeit",
+        "article": "die",
+        "arabic": "عمل",
+        "english": "work / job",
+        "link": "DR-00006"
+      }
+    ],
+    "rule": "The last part decides the article: die Arbeit → die Zeitarbeit."
+  },
+  "DR-01436": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Schreib",
+        "base": "schreiben",
+        "arabic": "كتابة",
+        "english": "writing",
+        "link": "DR-00249"
+      },
+      {
+        "part": "Arbeit",
+        "article": "die",
+        "arabic": "عمل",
+        "english": "work / job",
+        "link": "DR-00006"
+      }
+    ],
+    "rule": "The last part decides the article: die Arbeit → die Schreibarbeit."
+  },
+  "DR-01437": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Übersetzung",
+        "article": "die",
+        "arabic": "ترجمة",
+        "english": "translation"
+      },
+      {
+        "part": "s",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Büro",
+        "article": "das",
+        "arabic": "مكتب",
+        "english": "office",
+        "link": "DR-00007"
+      }
+    ],
+    "rule": "The last part decides the article: das Büro → das Übersetzungsbüro."
+  },
+  "DR-01439": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Lande",
+        "base": "landen",
+        "arabic": "هبوط",
+        "english": "landing (landen = to land)"
+      },
+      {
+        "part": "Zeit",
+        "article": "die",
+        "arabic": "وقت",
+        "english": "time",
+        "link": "DR-00041"
+      }
+    ],
+    "rule": "The last part decides the article: die Zeit → die Landezeit."
+  },
+  "DR-01441": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Start",
+        "article": "der",
+        "arabic": "بداية / نقطة الانطلاق",
+        "english": "start",
+        "link": "DR-00489"
+      },
+      {
+        "part": "Zeit",
+        "article": "die",
+        "arabic": "وقت",
+        "english": "time",
+        "link": "DR-00041"
+      }
+    ],
+    "rule": "The last part decides the article: die Zeit → die Startzeit."
+  },
+  "DR-01442": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Sprachen",
+        "base": "Sprache",
+        "article": "die",
+        "arabic": "لغات",
+        "english": "languages (plural)",
+        "link": "DR-00710"
+      },
+      {
+        "part": "Assistent",
+        "article": "der",
+        "arabic": "مساعد",
+        "english": "assistant"
+      }
+    ],
+    "rule": "The last part decides the article: der Assistent → der Sprachen-Assistent."
+  },
+  "DR-01443": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "ab",
+        "arabic": "من / مغادرة",
+        "english": "off / away (from)",
+        "link": "DR-00416"
+      },
+      {
+        "part": "Reise",
+        "article": "die",
+        "arabic": "رحلة",
+        "english": "trip / journey",
+        "link": "DR-00715"
+      }
+    ],
+    "rule": "The last part decides the article: die Reise → die Abreise."
+  },
+  "DR-01445": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Stadt",
+        "article": "die",
+        "arabic": "مدينة",
+        "english": "town / city",
+        "link": "DR-00059"
+      },
+      {
+        "part": "Mitte",
+        "article": "die",
+        "arabic": "منتصف",
+        "english": "middle",
+        "link": "DR-00343"
+      }
+    ],
+    "rule": "The last part decides the article: die Mitte → die Stadtmitte."
+  },
+  "DR-01451": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "ein",
+        "arabic": "واحد",
+        "english": "one"
+      },
+      {
+        "part": "Familie",
+        "article": "die",
+        "arabic": "عائلة",
+        "english": "family",
+        "link": "DR-00373"
+      },
+      {
+        "part": "n",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Haus",
+        "article": "das",
+        "arabic": "منزل",
+        "english": "house",
+        "link": "DR-00561"
+      }
+    ],
+    "rule": "The last part decides the article: das Haus → das Einfamilienhaus."
+  },
+  "DR-01453": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Einbau",
+        "article": "der",
+        "arabic": "تركيب مدمج",
+        "english": "built-in (fitting)"
+      },
+      {
+        "part": "Küche",
+        "article": "die",
+        "arabic": "مطبخ",
+        "english": "kitchen",
+        "link": "DR-00115"
+      }
+    ],
+    "rule": "The last part decides the article: die Küche → die Einbauküche."
+  },
+  "DR-01457": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "4",
+        "arabic": "أربعة",
+        "english": "four"
+      },
+      {
+        "part": "Zimmer",
+        "article": "das",
+        "arabic": "غرفة",
+        "english": "room",
+        "link": "DR-00082"
+      },
+      {
+        "part": "Wohnung",
+        "article": "die",
+        "arabic": "شقة",
+        "english": "apartment",
+        "link": "DR-00086"
+      }
+    ],
+    "rule": "The last part decides the article: die Wohnung → die 4-Zimmer-Wohnung."
+  },
+  "DR-01458": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "5",
+        "arabic": "خمسة",
+        "english": "five"
+      },
+      {
+        "part": "Zimmer",
+        "article": "das",
+        "arabic": "غرفة",
+        "english": "room",
+        "link": "DR-00082"
+      },
+      {
+        "part": "Wohnung",
+        "article": "die",
+        "arabic": "شقة",
+        "english": "apartment",
+        "link": "DR-00086"
+      }
+    ],
+    "rule": "The last part decides the article: die Wohnung → die 5-Zimmer-Wohnung."
+  },
+  "DR-01459": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "vier",
+        "arabic": "أربعة",
+        "english": "four"
+      },
+      {
+        "part": "wöchig",
+        "base": "Woche",
+        "arabic": "...أسابيع",
+        "english": "-week",
+        "link": "DR-00040"
+      }
+    ]
+  },
+  "DR-01460": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Deutsch",
+        "article": "das",
+        "arabic": "اللغة الألمانية",
+        "english": "German (language)",
+        "link": "DR-01477"
+      },
+      {
+        "part": "Sprachkurs",
+        "article": "der",
+        "arabic": "دورة لغة",
+        "english": "language course",
+        "link": "DR-00139"
+      }
+    ],
+    "rule": "The last part decides the article: der Sprachkurs → der Deutsch-Sprachkurs."
+  },
+  "DR-01461": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Prüfung",
+        "article": "die",
+        "arabic": "امتحان",
+        "english": "exam",
+        "link": "DR-01468"
+      },
+      {
+        "part": "s",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Vorbereitung",
+        "article": "die",
+        "arabic": "تحضير / استعداد",
+        "english": "preparation",
+        "link": "DR-01471"
+      }
+    ],
+    "rule": "The last part decides the article: die Vorbereitung → die Prüfungsvorbereitung."
+  },
+  "DR-01462": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Sprachen",
+        "base": "Sprache",
+        "article": "die",
+        "arabic": "لغات",
+        "english": "languages (plural)",
+        "link": "DR-00710"
+      },
+      {
+        "part": "Zentrum",
+        "article": "das",
+        "arabic": "وسط المدينة / مركز",
+        "english": "center / city center",
+        "link": "DR-00425"
+      }
+    ],
+    "rule": "The last part decides the article: das Zentrum → das Sprachenzentrum."
+  },
+  "DR-01463": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Deutsch",
+        "article": "das",
+        "arabic": "اللغة الألمانية",
+        "english": "German (language)",
+        "link": "DR-01477"
+      },
+      {
+        "part": "Intensivkurs",
+        "article": "der",
+        "arabic": "دورة مكثفة",
+        "english": "intensive course",
+        "link": "DR-01464"
+      }
+    ],
+    "rule": "The last part decides the article: der Intensivkurs → der Deutsch-Intensivkurs."
+  },
+  "DR-01464": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "intensiv",
+        "arabic": "مكثّف",
+        "english": "intensive"
+      },
+      {
+        "part": "Kurs",
+        "article": "der",
+        "arabic": "دورة",
+        "english": "course",
+        "link": "DR-00652"
+      }
+    ],
+    "rule": "The last part decides the article: der Kurs → der Intensivkurs."
+  },
+  "DR-01466": {
+    "kind": "verb",
+    "parts": [
+      {
+        "part": "vor",
+        "type": "prefix",
+        "arabic": "أمام / قبل",
+        "english": "in front / before",
+        "note": "separable prefix"
+      },
+      {
+        "part": "bereiten",
+        "arabic": "يُعِدّ / يحضّر",
+        "english": "to prepare"
+      }
+    ],
+    "separable": true
+  },
+  "DR-01473": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "2",
+        "arabic": "اثنان",
+        "english": "two"
+      },
+      {
+        "part": "Monat",
+        "article": "der",
+        "arabic": "شهر",
+        "english": "month",
+        "link": "DR-00091"
+      },
+      {
+        "part": "s",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Kurs",
+        "article": "der",
+        "arabic": "دورة",
+        "english": "course",
+        "link": "DR-00652"
+      }
+    ],
+    "rule": "The last part decides the article: der Kurs → der 2-Monatskurs."
+  },
+  "DR-01474": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "fremd",
+        "arabic": "أجنبي / غريب",
+        "english": "foreign",
+        "link": "DR-00713"
+      },
+      {
+        "part": "Sprache",
+        "article": "die",
+        "arabic": "لغة",
+        "english": "language",
+        "link": "DR-00710"
+      }
+    ],
+    "rule": "The last part decides the article: die Sprache → die Fremdsprache."
+  },
+  "DR-01479": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Gruppe",
+        "article": "die",
+        "arabic": "مجموعة",
+        "english": "group",
+        "link": "DR-00444"
+      },
+      {
+        "part": "n",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Reise",
+        "article": "die",
+        "arabic": "رحلة",
+        "english": "trip / journey",
+        "link": "DR-00715"
+      }
+    ],
+    "rule": "The last part decides the article: die Reise → die Gruppenreise."
+  },
+  "DR-01480": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Individual",
+        "arabic": "فردي",
+        "english": "individual"
+      },
+      {
+        "part": "Reise",
+        "article": "die",
+        "arabic": "رحلة",
+        "english": "trip / journey",
+        "link": "DR-00715"
+      }
+    ],
+    "rule": "The last part decides the article: die Reise → die Individualreise."
+  },
+  "DR-01482": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Süd",
+        "arabic": "جنوب",
+        "english": "south"
+      },
+      {
+        "part": "Europa",
+        "arabic": "أوروبا",
+        "english": "Europe",
+        "link": "DR-01604"
+      }
+    ]
+  },
+  "DR-01484": {
+    "kind": "verb",
+    "parts": [
+      {
+        "part": "an",
+        "type": "prefix",
+        "arabic": "على / إلى",
+        "english": "on / at / to",
+        "note": "separable prefix"
+      },
+      {
+        "part": "fordern",
+        "arabic": "يطالب",
+        "english": "to demand"
+      }
+    ],
+    "separable": true
+  },
+  "DR-01486": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Saison",
+        "article": "die",
+        "arabic": "موسم",
+        "english": "season"
+      },
+      {
+        "part": "Angebot",
+        "article": "das",
+        "arabic": "عرض",
+        "english": "offer",
+        "link": "DR-00090"
+      }
+    ],
+    "rule": "The last part decides the article: das Angebot → das Saisonangebot."
+  },
+  "DR-01497": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "1,5",
+        "arabic": "واحد ونصف",
+        "english": "one and a half"
+      },
+      {
+        "part": "Zimmer",
+        "article": "das",
+        "arabic": "غرفة",
+        "english": "room",
+        "link": "DR-00082"
+      },
+      {
+        "part": "Wohnung",
+        "article": "die",
+        "arabic": "شقة",
+        "english": "apartment",
+        "link": "DR-00086"
+      }
+    ],
+    "rule": "The last part decides the article: die Wohnung → die 1,5-Zimmer-Wohnung."
+  },
+  "DR-01498": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Eingang",
+        "article": "der",
+        "arabic": "مدخل",
+        "english": "entrance",
+        "link": "DR-00427"
+      },
+      {
+        "part": "s",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Tür",
+        "article": "die",
+        "arabic": "باب",
+        "english": "door",
+        "link": "DR-00153"
+      }
+    ],
+    "rule": "The last part decides the article: die Tür → die Eingangstür."
+  },
+  "DR-01499": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Bauer",
+        "article": "der",
+        "arabic": "فلاح",
+        "english": "farmer"
+      },
+      {
+        "part": "n",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Schrank",
+        "article": "der",
+        "arabic": "خزانة",
+        "english": "cupboard",
+        "link": "DR-01380"
+      }
+    ],
+    "rule": "The last part decides the article: der Schrank → der Bauernschrank."
+  },
+  "DR-01504": {
+    "kind": "verb",
+    "parts": [
+      {
+        "part": "an",
+        "type": "prefix",
+        "arabic": "على / إلى",
+        "english": "on / at / to",
+        "note": "separable prefix"
+      },
+      {
+        "part": "schauen",
+        "arabic": "ينظر / يشاهد",
+        "english": "to look / watch",
+        "link": "DR-00720"
+      }
+    ],
+    "separable": true
+  },
+  "DR-01510": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Mutter",
+        "article": "die",
+        "arabic": "أم",
+        "english": "mother",
+        "link": "DR-00773"
+      },
+      {
+        "part": "Sprache",
+        "article": "die",
+        "arabic": "لغة",
+        "english": "language",
+        "link": "DR-00710"
+      }
+    ],
+    "rule": "The last part decides the article: die Sprache → die Muttersprache."
+  },
+  "DR-01511": {
+    "kind": "verb",
+    "parts": [
+      {
+        "part": "er",
+        "type": "prefix",
+        "arabic": "بادئة غير منفصلة",
+        "english": "inseparable prefix (here: reaching a result)",
+        "note": "inseparable prefix"
+      },
+      {
+        "part": "teilen",
+        "arabic": "يقسم / يشارك",
+        "english": "to share / divide"
+      }
+    ],
+    "separable": false
+  },
+  "DR-01517": {
+    "kind": "verb",
+    "parts": [
+      {
+        "part": "be",
+        "type": "prefix",
+        "arabic": "بادئة غير منفصلة",
+        "english": "inseparable prefix (verb takes a direct object)",
+        "note": "inseparable prefix"
+      },
+      {
+        "part": "achten",
+        "arabic": "ينتبه / يحترم",
+        "english": "to pay attention / respect"
+      }
+    ],
+    "separable": false
+  },
+  "DR-01520": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Notfall",
+        "article": "der",
+        "arabic": "حالة طارئة",
+        "english": "emergency",
+        "link": "DR-00332"
+      },
+      {
+        "part": "Sprechstunde",
+        "article": "die",
+        "arabic": "ساعات استقبال المرضى",
+        "english": "consultation hours",
+        "link": "DR-00147"
+      }
+    ],
+    "rule": "The last part decides the article: die Sprechstunde → die Notfallsprechstunde."
+  },
+  "DR-01521": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Samstag",
+        "article": "der",
+        "arabic": "السبت",
+        "english": "Saturday",
+        "link": "DR-00016"
+      },
+      {
+        "part": "vormittags",
+        "arabic": "في الفترة قبل الظهر",
+        "english": "in the mornings / before noon",
+        "link": "DR-00967"
+      }
+    ]
+  },
+  "DR-01522": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Praxis",
+        "article": "die",
+        "arabic": "عيادة",
+        "english": "medical practice",
+        "link": "DR-00148"
+      },
+      {
+        "part": "Team",
+        "article": "das",
+        "arabic": "فريق",
+        "english": "team"
+      }
+    ],
+    "rule": "The last part decides the article: das Team → das Praxisteam."
+  },
+  "DR-01523": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Telefon",
+        "article": "das",
+        "arabic": "هاتف",
+        "english": "telephone",
+        "link": "DR-00234"
+      },
+      {
+        "part": "Nummer",
+        "article": "die",
+        "arabic": "رقم",
+        "english": "number"
+      }
+    ],
+    "rule": "The last part decides the article: die Nummer → die Telefonnummer."
+  },
+  "DR-01533": {
+    "kind": "verb",
+    "parts": [
+      {
+        "part": "statt",
+        "type": "prefix",
+        "arabic": "مكان (كلمة قديمة)",
+        "english": "place (old word)",
+        "note": "separable prefix"
+      },
+      {
+        "part": "finden",
+        "arabic": "يجد / يرى أن",
+        "english": "to find / consider",
+        "link": "DR-00197"
+      }
+    ],
+    "separable": true,
+    "note": "\"statt\" is an old word for \"place\": something \"finds its place\" = takes place."
+  },
+  "DR-01536": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Süd",
+        "arabic": "جنوب",
+        "english": "south"
+      },
+      {
+        "part": "Amerika",
+        "arabic": "أمريكا",
+        "english": "America"
+      }
+    ]
+  },
+  "DR-01560": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Camping",
+        "article": "das",
+        "arabic": "تخييم",
+        "english": "camping"
+      },
+      {
+        "part": "Platz",
+        "article": "der",
+        "arabic": "ميدان / مكان",
+        "english": "square / place",
+        "link": "DR-00476"
+      }
+    ],
+    "rule": "The last part decides the article: der Platz → der Campingplatz."
+  },
+  "DR-01568": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Sonntag",
+        "article": "der",
+        "arabic": "الأحد",
+        "english": "Sunday",
+        "link": "DR-00156"
+      },
+      {
+        "part": "Abend",
+        "article": "der",
+        "arabic": "مساء",
+        "english": "evening",
+        "link": "DR-00566"
+      }
+    ],
+    "rule": "The last part decides the article: der Abend → der Sonntagabend."
+  },
+  "DR-01576": {
+    "kind": "verb",
+    "parts": [
+      {
+        "part": "aus",
+        "type": "prefix",
+        "arabic": "خارج",
+        "english": "out",
+        "note": "separable prefix"
+      },
+      {
+        "part": "gehen",
+        "arabic": "يذهب",
+        "english": "to go",
+        "link": "DR-00172"
+      }
+    ],
+    "separable": true
+  },
+  "DR-01579": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Haus",
+        "article": "das",
+        "arabic": "منزل",
+        "english": "house",
+        "link": "DR-00561"
+      },
+      {
+        "part": "Frau",
+        "article": "die",
+        "arabic": "امرأة",
+        "english": "woman",
+        "link": "DR-00469"
+      }
+    ],
+    "rule": "The last part decides the article: die Frau → die Hausfrau."
+  },
+  "DR-01580": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Fahr",
+        "base": "fahren",
+        "arabic": "قيادة / سفر",
+        "english": "driving (to drive / travel)",
+        "link": "DR-00174"
+      },
+      {
+        "part": "Karte",
+        "article": "die",
+        "arabic": "تذكرة / بطاقة",
+        "english": "ticket / card",
+        "link": "DR-00862"
+      }
+    ],
+    "rule": "The last part decides the article: die Karte → die Fahrkarte."
+  },
+  "DR-01582": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Spezial",
+        "arabic": "خاص",
+        "english": "special"
+      },
+      {
+        "part": "Preis",
+        "article": "der",
+        "arabic": "سعر",
+        "english": "price",
+        "link": "DR-00117"
+      }
+    ],
+    "rule": "The last part decides the article: der Preis → der Spezialpreis."
+  },
+  "DR-01583": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Städte",
+        "base": "Stadt",
+        "article": "die",
+        "arabic": "مدن",
+        "english": "cities (plural of die Stadt)",
+        "link": "DR-00059"
+      },
+      {
+        "part": "Reise",
+        "article": "die",
+        "arabic": "رحلة",
+        "english": "trip / journey",
+        "link": "DR-00715"
+      }
+    ],
+    "rule": "The last part decides the article: die Reise → die Städtereise."
+  },
+  "DR-01586": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "groß",
+        "arabic": "كبير",
+        "english": "big / grand",
+        "link": "DR-00280"
+      },
+      {
+        "part": "Stadt",
+        "article": "die",
+        "arabic": "مدينة",
+        "english": "town / city",
+        "link": "DR-00059"
+      }
+    ],
+    "rule": "The last part decides the article: die Stadt → die Großstadt."
+  },
+  "DR-01587": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Ost",
+        "arabic": "شرق / شرقي (في التسميات)",
+        "english": "east (direction label)",
+        "link": "DR-01347"
+      },
+      {
+        "part": "See",
+        "article": "die",
+        "arabic": "البحر",
+        "english": "sea",
+        "link": "DR-01596"
+      }
+    ]
+  },
+  "DR-01592": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Urlaub",
+        "article": "der",
+        "arabic": "إجازة",
+        "english": "holiday / vacation",
+        "link": "DR-00054"
+      },
+      {
+        "part": "s",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Kombination",
+        "article": "die",
+        "arabic": "تركيبة / دمج",
+        "english": "combination",
+        "link": "DR-00897"
+      }
+    ],
+    "rule": "The last part decides the article: die Kombination → die Urlaubskombination."
+  },
+  "DR-01594": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Ski",
+        "article": "der",
+        "arabic": "تزلج",
+        "english": "ski"
+      },
+      {
+        "part": "Lehrer",
+        "article": "der",
+        "arabic": "معلم / مدرس",
+        "english": "teacher",
+        "link": "DR-00736"
+      }
+    ],
+    "rule": "The last part decides the article: der Lehrer → der Skilehrer."
+  },
+  "DR-01595": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Ferien",
+        "article": "die",
+        "arabic": "إجازة دراسية",
+        "english": "holidays",
+        "link": "DR-00216"
+      },
+      {
+        "part": "Haus",
+        "article": "das",
+        "arabic": "منزل",
+        "english": "house",
+        "link": "DR-00561"
+      }
+    ],
+    "rule": "The last part decides the article: das Haus → das Ferienhaus."
+  },
+  "DR-01600": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Welt",
+        "article": "die",
+        "arabic": "عالم",
+        "english": "world",
+        "link": "DR-01601"
+      },
+      {
+        "part": "Sprache",
+        "article": "die",
+        "arabic": "لغة",
+        "english": "language",
+        "link": "DR-00710"
+      }
+    ],
+    "rule": "The last part decides the article: die Sprache → die Weltsprache."
+  },
+  "DR-01607": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Winter",
+        "article": "der",
+        "arabic": "شتاء",
+        "english": "winter"
+      },
+      {
+        "part": "Urlaub",
+        "article": "der",
+        "arabic": "إجازة",
+        "english": "holiday / vacation",
+        "link": "DR-00054"
+      }
+    ],
+    "rule": "The last part decides the article: der Urlaub → der Winterurlaub."
+  },
+  "DR-01608": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Alpen",
+        "article": "die",
+        "arabic": "جبال الألب",
+        "english": "Alps",
+        "link": "DR-01605"
+      },
+      {
+        "part": "Wetter",
+        "article": "das",
+        "arabic": "الطقس",
+        "english": "weather",
+        "link": "DR-01073"
+      }
+    ],
+    "rule": "The last part decides the article: das Wetter → das Alpenwetter."
+  },
+  "DR-01612": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Nord",
+        "arabic": "شمال",
+        "english": "north"
+      },
+      {
+        "part": "Amerika",
+        "arabic": "أمريكا",
+        "english": "America"
+      }
+    ]
+  },
+  "DR-01615": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Bio",
+        "arabic": "حيوي",
+        "english": "bio(logical)"
+      },
+      {
+        "part": "Wetter",
+        "article": "das",
+        "arabic": "الطقس",
+        "english": "weather",
+        "link": "DR-01073"
+      }
+    ],
+    "rule": "The last part decides the article: das Wetter → das Biowetter."
+  },
+  "DR-01616": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Satellit",
+        "article": "der",
+        "arabic": "قمر صناعي",
+        "english": "satellite"
+      },
+      {
+        "part": "en",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Bild",
+        "article": "das",
+        "arabic": "صورة",
+        "english": "picture / image"
+      }
+    ],
+    "rule": "The last part decides the article: das Bild → das Satellitenbild."
+  },
+  "DR-01617": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Wetter",
+        "article": "das",
+        "arabic": "الطقس",
+        "english": "weather",
+        "link": "DR-01073"
+      },
+      {
+        "part": "Trend",
+        "article": "der",
+        "arabic": "اتجاه",
+        "english": "trend"
+      }
+    ],
+    "rule": "The last part decides the article: der Trend → der Wettertrend."
+  },
+  "DR-01618": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Klasse",
+        "article": "die",
+        "arabic": "فصل دراسي",
+        "english": "class"
+      },
+      {
+        "part": "n",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Zimmer",
+        "article": "das",
+        "arabic": "غرفة",
+        "english": "room",
+        "link": "DR-00082"
+      }
+    ],
+    "rule": "The last part decides the article: das Zimmer → das Klassenzimmer."
+  },
+  "DR-01619": {
+    "kind": "verb",
+    "parts": [
+      {
+        "part": "aus",
+        "type": "prefix",
+        "arabic": "خارج",
+        "english": "out",
+        "note": "separable prefix"
+      },
+      {
+        "part": "fallen",
+        "arabic": "يسقط",
+        "english": "to fall"
+      }
+    ],
+    "separable": true
+  },
+  "DR-01623": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Visite",
+        "article": "die",
+        "arabic": "زيارة",
+        "english": "visit"
+      },
+      {
+        "part": "n",
+        "type": "linking",
+        "note": "linking letter, no meaning"
+      },
+      {
+        "part": "Karte",
+        "article": "die",
+        "arabic": "تذكرة / بطاقة",
+        "english": "ticket / card",
+        "link": "DR-00862"
+      }
+    ],
+    "rule": "The last part decides the article: die Karte → die Visitenkarte."
+  },
+  "DR-01624": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Deutsch",
+        "article": "das",
+        "arabic": "اللغة الألمانية",
+        "english": "German (language)",
+        "link": "DR-01477"
+      },
+      {
+        "part": "Lehrerin",
+        "article": "die",
+        "arabic": "معلمة",
+        "english": "teacher (female)"
+      }
+    ],
+    "rule": "The last part decides the article: die Lehrerin → die Deutschlehrerin."
+  },
+  "DR-01625": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Telefon",
+        "article": "das",
+        "arabic": "هاتف",
+        "english": "telephone",
+        "link": "DR-00234"
+      },
+      {
+        "part": "Sprechzeit",
+        "article": "die",
+        "arabic": "مواعيد استقبال المرضى",
+        "english": "consultation hours",
+        "link": "DR-00631"
+      }
+    ],
+    "rule": "The last part decides the article: die Sprechzeit → die Telefonsprechzeit."
+  },
+  "DR-01633": {
+    "kind": "compound",
+    "parts": [
+      {
+        "part": "Stadt",
+        "article": "die",
+        "arabic": "مدينة",
+        "english": "town / city",
+        "link": "DR-00059"
+      },
+      {
+        "part": "Führung",
+        "article": "die",
+        "arabic": "جولة إرشادية",
+        "english": "guided tour",
+        "link": "DR-00842"
+      }
+    ],
+    "rule": "The last part decides the article: die Führung → die Stadtführung."
   }
 }

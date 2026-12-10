@@ -41,7 +41,8 @@ export function statusCounts(words: Word[], cards: Map<string, StoredCard>, meta
 
 export function perTestProgress(words: Word[], cards: Map<string, StoredCard>, meta: Map<string, WordMeta>) {
   const out: { test: number; total: number; known: number; studied: number }[] = [];
-  for (let t = 1; t <= 10; t++) {
+  const all = [...new Set(words.flatMap((w) => w.tests))].sort((a, b) => a - b);
+  for (const t of all) {
     const ws = words.filter((w) => w.tests.includes(t));
     let known = 0, studied = 0;
     for (const w of ws) {

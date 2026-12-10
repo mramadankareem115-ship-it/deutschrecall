@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { formatSources, parseArticle, parseCsv, parseSources } from '../src/lib/csv';
+import { MASTER_CSV_PATH } from '../src/lib/master';
 
 const HEADER = 'id,lemma,article,plural,part_of_speech,arabic,english,example_de,level,sources,review_status,priority';
 
@@ -90,14 +91,20 @@ describe('parseArticle', () => {
   });
 });
 
-describe('master CSV (v10)', () => {
-  const { words, errors } = parseCsv(readFileSync('data/DeutschRecall_Vocabulary_Master_v10.csv', 'utf8'));
-  it('has 1,102 rows with unique ids and no parse errors', () => {
+describe('master CSV (v16_AR)', () => {
+  const { words, errors } = parseCsv(readFileSync(MASTER_CSV_PATH, 'utf8'));
+  it('has 1,635 rows with unique ids and no parse errors', () => {
     expect(errors).toEqual([]);
-    expect(words).toHaveLength(1102);
-    expect(new Set(words.map((w) => w.id)).size).toBe(1102);
+    expect(words).toHaveLength(1635);
+    expect(new Set(words.map((w) => w.id)).size).toBe(1635);
   });
-  it('every source parses to a test 1–10', () => {
-    for (const w of words) for (const s of w.sources) expect(s.test! >= 1 && s.test! <= 10).toBe(true);
+  it('every source parses to a test 1–16', () => {
+    for (const w of words) for (const s of w.sources) expect(s.test! >= 1 && s.test! <= 16).toBe(true);
+  });
+  it('every word has an Arabic translation of its example', () => {
+    for (const w of words) expect(w.exampleAr, w.id).toMatch(/[\u0600-\u06FF]/);
+  });
+  it('accepts "der/die" without spaces', () => {
+    expect(words.find((w) => w.lemma === 'Studierende')?.genders).toEqual(['der', 'die']);
   });
 });
