@@ -73,11 +73,11 @@ export function answer(f: FSRS, c: StoredCard | null, wordId: string, type: Card
 
 /**
  * A card for a word marked "I know it": goes straight to Review with a long first interval.
- * `jitter` in [0,1) spreads due dates ±25% so known words don't all come back on the same day.
+ * `jitter` in [0,1) spreads due dates over +0–40% so known words don't all come back on the same day.
  */
 export function knownCard(f: FSRS, wordId: string, type: CardType, now: number, days: number, jitter = Math.random()): StoredCard {
   const easy = f.next(createEmptyCard(new Date(now)), new Date(now), Rating.Easy).card;
-  const interval = Math.max(1, Math.round(days * (0.75 + 0.5 * jitter)));
+  const interval = Math.max(1, Math.round(days * (1 + 0.4 * jitter)));
   return {
     ...fromFsrsCard(easy, wordId, type),
     state: State.Review,

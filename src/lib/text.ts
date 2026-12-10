@@ -88,6 +88,57 @@ function stemOf(word: string): string {
   return w;
 }
 
+/** Irregular present-tense / past forms of common A1 verbs, so they get highlighted in examples. */
+export const IRREGULAR_FORMS: Record<string, string[]> = {
+  sein: ['bin', 'bist', 'ist', 'sind', 'seid', 'war', 'warst', 'waren', 'gewesen'],
+  haben: ['habe', 'hast', 'hat', 'habt', 'hatte', 'hatten', 'gehabt'],
+  werden: ['werde', 'wirst', 'wird', 'werdet', 'wurde', 'geworden'],
+  können: ['kann', 'kannst', 'könnt', 'konnte'],
+  müssen: ['muss', 'musst', 'müsst', 'musste'],
+  dürfen: ['darf', 'darfst', 'dürft', 'durfte'],
+  wollen: ['will', 'willst', 'wollt', 'wollte'],
+  sollen: ['soll', 'sollst', 'sollt', 'sollte'],
+  mögen: ['mag', 'magst', 'mögt', 'mochte'],
+  möchten: ['möchte', 'möchtest', 'möchtet'],
+  wissen: ['weiß', 'weißt', 'wisst', 'wusste'],
+  essen: ['isst', 'aß', 'gegessen'],
+  geben: ['gibt', 'gibst', 'gab', 'gegeben'],
+  nehmen: ['nimmt', 'nimmst', 'nahm', 'genommen'],
+  sehen: ['sieht', 'siehst', 'sah', 'gesehen'],
+  lesen: ['liest', 'las', 'gelesen'],
+  sprechen: ['spricht', 'sprichst', 'sprach', 'gesprochen'],
+  helfen: ['hilft', 'hilfst', 'half', 'geholfen'],
+  treffen: ['trifft', 'triffst', 'traf', 'getroffen'],
+  fahren: ['fährt', 'fährst', 'fuhr', 'gefahren'],
+  schlafen: ['schläft', 'schläfst', 'schlief', 'geschlafen'],
+  laufen: ['läuft', 'läufst', 'lief', 'gelaufen'],
+  gehen: ['ging', 'gegangen'],
+  kommen: ['kam', 'gekommen'],
+  finden: ['fand', 'gefunden'],
+  bringen: ['brachte', 'gebracht'],
+  schreiben: ['schrieb', 'geschrieben'],
+  trinken: ['trank', 'getrunken'],
+  bleiben: ['blieb', 'geblieben'],
+  fliegen: ['flog', 'geflogen'],
+  bieten: ['bot', 'geboten'],
+  tun: ['tut', 'tue', 'tat'],
+  gelten: ['gilt', 'galt'],
+  beginnen: ['begann', 'begonnen'],
+  scheinen: ['schien', 'geschienen'],
+  singen: ['sang', 'gesungen'],
+  sitzen: ['saß', 'gesessen'],
+  ziehen: ['zog', 'gezogen'],
+  bitten: ['bat', 'gebeten'],
+  denken: ['dachte', 'gedacht'],
+  kennen: ['kannte', 'gekannt'],
+  rufen: ['rief', 'gerufen'],
+  halten: ['hält', 'hielt'],
+  leihen: ['lieh', 'geliehen'],
+  laden: ['lädt', 'lud'],
+  steigen: ['stieg', 'gestiegen'],
+  stellen: [],
+};
+
 export interface Segment {
   text: string;
   hit: boolean;
@@ -97,8 +148,12 @@ export interface Segment {
  * Split an example sentence into segments, marking tokens that look like a form of the lemma
  * (or its plural). Heuristic: a token matches when its umlaut-folded form starts with the stem.
  */
-export function highlightExample(example: string, lemma: string, extra: string[] = []): Segment[] {
-  const sources = [...lemmaAlternatives(lemma), ...extra]
+export function highlightExample(example: string, lemma: string, extra: string[] = [], exact: string[] = []): Segment[] {
+  const exactSet = new Set(exact.map((e) => foldToBase(e)));
+  const alts = lemmaAlternatives(lemma);
+  const irregular = alts.flatMap((a) => IRREGULAR_FORMS[a.replace(/^sich\s+/, '').toLowerCase()] ?? []);
+  irregular.forEach((f) => exactSet.add(foldToBase(f)));
+  const sources = [...alts, ...extra]
     .flatMap((s) => s.split(/[\s/-]+/))
     .map((s) => s.replace(/[^\p{L}]/gu, ''))
     .filter((s) => s.length >= 2 && !ARTICLES.includes(s.toLowerCase()) && s.toLowerCase() !== 'sich');
@@ -109,9 +164,18 @@ export function highlightExample(example: string, lemma: string, extra: string[]
     if (!t) continue;
     const isWord = /^\p{L}+$/u.test(t);
     const f = foldToBase(t);
+    // Also try the word without a participle "ge-" (geändert → ändert, umgezogen → umzogen).
+    const forms = [f, f.replace(/^ge/, ''), f.replace(/^(\p{L}{2,5}?)ge/u, '$1')].filter((x) => x.length >= 2);
     const hit =
       isWord &&
-      stems.some((s) => (s.length <= 3 ? f === s || stemOf(t) === s : f.startsWith(s)));
+      (exactSet.has(f) ||
+        stems.some((s) =>
+          forms.some((g) =>
+            s.length <= 3
+              ? g === s || stemOf(g) === s || (g.startsWith(s) && g.length <= s.length + 4)
+              : g.startsWith(s) || (s.length >= 4 && g.endsWith(s)),
+          ),
+        ));
     const last = segs[segs.length - 1];
     if (last && last.hit === hit && !hit) last.text += t;
     else segs.push({ text: t, hit });

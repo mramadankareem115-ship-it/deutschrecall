@@ -34,13 +34,18 @@ describe('search normalization', () => {
 });
 
 describe('example highlighting', () => {
-  const hits = (ex: string, lemma: string, extra: string[] = []) =>
-    highlightExample(ex, lemma, extra).filter((s) => s.hit).map((s) => s.text);
+  const hits = (ex: string, lemma: string, extra: string[] = [], exact: string[] = []) =>
+    highlightExample(ex, lemma, extra, exact).filter((s) => s.hit).map((s) => s.text);
   it('marks inflected forms', () => {
     expect(hits('Ich esse eine Suppe.', 'essen')).toEqual(['esse']);
     expect(hits('Möchtest du einen Saft?', 'Saft')).toEqual(['Saft']);
     expect(hits('Ich kaufe zwei Brötchen.', 'Brötchen')).toEqual(['Brötchen']);
     expect(hits('Wir essen Säfte.', 'Saft', ['Säfte'])).toEqual(['Säfte']);
+  });
+  it('marks irregular forms and separable prefixes', () => {
+    expect(hits('Ich kann Deutsch sprechen.', 'können')).toEqual(['kann']);
+    expect(hits('Er isst gern Fisch.', 'essen')).toEqual(['isst']);
+    expect(hits('Ich rufe dich morgen an.', 'anrufen', ['rufen'], ['an'])).toEqual(['rufe', 'an']);
   });
 });
 

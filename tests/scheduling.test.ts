@@ -61,12 +61,13 @@ describe('FSRS answers and button intervals', () => {
     expect(formatInterval(45 * DAY)).toBe('1.5mo');
     expect(formatInterval(400 * DAY)).toBe('1.1y');
   });
-  it('known words get a long first interval (±25%)', () => {
+  it('known words get a long first interval (+0–40%)', () => {
     for (const j of [0, 0.5, 0.999]) {
       const c = knownCard(f, 'DR-1', 'meaning', NOW, 21, j);
       expect(c.state).toBe(State.Review);
-      expect(c.scheduled_days).toBeGreaterThanOrEqual(16);
-      expect(c.scheduled_days).toBeLessThanOrEqual(26);
+      expect(c.scheduled_days).toBeGreaterThanOrEqual(21);
+      expect(c.scheduled_days).toBeLessThanOrEqual(30);
+      expect(wordStatus(words[0], new Map([[c.key, c]]))).toBe('known');
       expect(c.due).toBe(NOW + c.scheduled_days * DAY);
     }
   });
